@@ -3,7 +3,7 @@
 **Place :** ETA-B    
    
 **Participants** 
-___    
+***
 +    Ömer Faruk Tayfur
 +    Ali Kireçligöl
 +    Işıl Kurt
