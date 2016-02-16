@@ -23,7 +23,7 @@
 #What Will Be Done ?     
 +    Each member will edit his/her own page
 +    Inspecting issue system 
--      -This will 
++    ..*his will 
  
 
 
