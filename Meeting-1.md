@@ -10,22 +10,20 @@
 +    Ali Kireçligöl
 +    Işıl Kurt
 +    Haluk Aydın
-+    Menaf Kasap
++    Abdulmenaf Kasap
 +    Seha Yiğit Güryol
 +    Mehmet Doğan
 
 #What We Have Done ?
-***
 +    We have met each other
 +    Voting for selecting the communicator of the group
 +    We shared our contact information
 +    We discussed about possible meeting times
 
-#What Will Be Done ?   
-***   
+#What Will Be Done ?     
 +    Each member will edit his/her own page
 +    Inspecting issue system 
--      This will 
+-      -This will 
  
 
 
