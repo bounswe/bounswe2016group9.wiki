@@ -6,7 +6,7 @@
 +    [Ali Kireçligöl] (Ali.Kirec)
 +    [Abdulmenaf Kasap] (Abdulmenaf Kasap)
 +    [Seha Yiğit Güryol] (Seha.Yigit)
-+    [Haluk Aydın] (Haluk Aydin)
++    [Haluk Aydın] (Haluk Aydın)
 
 ##Tutorials
 
