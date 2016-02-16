@@ -22,9 +22,12 @@
 
 #What Will Be Done ?     
 +    Each member will edit his/her own page
-+    Inspecting issue system 
-+    ..*his will 
- 
++    Inspecting issue system and will inform the other members via wiki
++    Abdulmenaf Kasap, Seha Yiğit Güryol Deadline: Wednesday 02/17 1:00 pm  
++    Inspecting Git Versioning System and will inform the other members via wiki
++    Ali Kireçligöl, Ömer Faruk Tayfur, Haluk Aydın Deadline: Wednesday 02/17 1:00 pm  
++    Editing wiki page and creating information about the group
++    Mehmet Doğan,Işıl Kurt Deadline: Wednesday 02/17 1:00 pm
 
 
 
