@@ -1,8 +1,9 @@
-**Time  : 02/16/16 - 1:15-3:00 pm**   
+**Time  :** 02/16/16 - 1:15-3:00 pm     
    
-**Place : ETA-B**   
+**Place :** ETA-B    
    
-**Participants**   
+**Participants** 
+___    
 +    Ömer Faruk Tayfur
 +    Ali Kireçligöl
 +    Işıl Kurt
@@ -10,6 +11,9 @@
 +    Menaf Kasap
 +    Seha Yiğit Güryol
 +    Mehmet Doğan
+
+
+
 
    
 
