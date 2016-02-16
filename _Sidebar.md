@@ -2,7 +2,7 @@
 ## Team Members
 +    [Mehmet Doğan](Mehmet Doğan)
 +    [Işıl Kurt](Işıl Kurt)
-+    [Ömer Faruk Tayfur] (Omer.Faruk.Tayfur)
++    [Ömer Faruk Tayfur] (Ömer Faruk Tayfur)
 +    [Ali Kireçligöl] (Ali.Kirec)
 +    [Abdulmenaf Kasap] (Abdulmenaf Kasap)
 +    [Seha Yiğit Güryol] (Seha.Yigit)
