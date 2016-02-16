@@ -1,1 +1,1 @@
-#Ömer Faruk Tayfur# 
+#Ömer Faruk Tayfur
