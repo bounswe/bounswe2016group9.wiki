@@ -13,5 +13,5 @@ W
 +    [Haluk Aydın] (Haluk Aydın)
 
 ## Meetings
-+    Week 1 Meeting - 02/16/16 Tuesday ETA/B  
++    [Week 1 Meeting - 02/16/16 Tuesday ETA/B] (Meeting1) 
 
