@@ -5,7 +5,7 @@
 +    [Ömer Faruk Tayfur] (Ömer Faruk Tayfur)
 +    [Ali Kireçligöl] (Ali Kireç)
 +    [Abdulmenaf Kasap] (Abdulmenaf Kasap)
-+    [Seha Yiğit Güryol] (Seha.Yigit)
++    [Seha Yiğit Güryol] (Seha Yiğit)
 +    [Haluk Aydın] (Haluk Aydın)
 
 ##Tutorials
