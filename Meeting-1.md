@@ -1,6 +1,8 @@
+####The time and Location for this meeting was decided via Whatsapp.
+
 **Time  :** 02/16/16 - 1:15-3:00 pm     
    
-**Place :** ETA-B    
+**Location :** ETA-B    
    
 **Subject:** Getting to know each other and assigning duties to members  
      
@@ -19,6 +21,7 @@
 +    Voting for selecting the communicator of the group
 +    We shared our contact information
 +    We discussed about possible meeting times
++    We decided to use [Telegram] (https://telegram.org) for team communication and file-sharing 
 
 #What Will Be Done ?     
 +    Each member will edit his/her own page
