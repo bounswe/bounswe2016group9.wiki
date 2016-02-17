@@ -11,4 +11,4 @@
 ##Tutorials
 
 +    [Git Versioning System] (Git Version)
-+    [Issue System] (Issue System)
++    [Issue System](https://guides.github.com/features/issues/)
