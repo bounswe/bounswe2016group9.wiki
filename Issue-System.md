@@ -23,18 +23,18 @@ GitHub’s issue tracking is special because of our focus on collaboration, refe
 * Comments allow anyone with access to the repository to provide feedback.
 
 
-Milestones, Labels, and Assignees
+####Milestones, Labels, and Assignees
 Once you’ve collected a lot of issues, you may find it hard to find the ones you care about. Milestones, labels, and assignees are great features to filter and categorize issues.
 
 You can change or add a milestone, an assignee, and labels by clicking their corresponding gears in the sidebar on the right.
 
-Viewing labels
+####Viewing labels
 
 If you don’t see edit buttons, that’s because you don’t have permission to edit the issue. You can ask the repository owner to add you as a collaborator to get access.
 
-Milestones
+####Milestones
 
-Viewing Milestones
+#####Viewing Milestones
 
 Milestones are groups of issues that correspond to a project, feature, or time period. People use them in many different ways in software development. Some examples of milestones on GitHub include:
 
@@ -44,37 +44,37 @@ October Sprint — File issues that you’d like to work on in October. A great 
 
 Redesign — File issues related to redesigning your project. A great way to collect ideas on what to work on.
 
-Labels
+####Labels
 
 Labels are a great way to organize different types of issues. Issues can have as many labels as you want, and you can filter by one or many labels at once.
 
-Viewing label listings
+#####Viewing label listings
 
-Assignees
+#####Assignees
 
 Each issue can have an assignee — one person that’s responsible for moving the issue forward. Assignees are selected the same way milestones are, through the grey bar at the top of the issue.
 
 
-Notifications, @mentions, and References
+#####Notifications, @mentions, and References
 By using @mentions and references inside of Issues, you can notify other GitHub users & teams, and cross-connect issues to each other. These provide a flexible way to get the right people involved to resolve issues effectively, and are easy to learn and use. They work across all text fields on GitHub — they’re a part of our text formatting syntax called GitHub Flavored Markdown.
 
-Example of Markdown
+#####Example of Markdown
 
 If you’d like to learn more, have a look at Mastering Markdown.
 
-Notifications
+####Notifications
 
 Notifications are GitHub’s way to keep up to date with your Issues. You can use them to find out about new issues on repositories, or just to know when someone needs your input to move forward on an issue.
 
 There are two ways to receive notifications: via email, and via the web. You can configure how you receive notifications in your settings. If you plan on receiving a lot of notifications, we like to recommend that you receive web + email notifications for Participating and web notifications for Watching.
 
-Screenshot of notifications
+######Screenshot of notifications
 
 With these settings, you receive emails when people specifically mention you, then visit the web-based interface to keep up to date with repositories you’re interested in.
 
 You can access your notifications through the notifications screen. This screen is nice for scanning many notifications at once and marking them as read or muting the thread. Try using keyboard shortcuts to speed up your workflow here — press ? on the page to see which shortcuts are available.
 
-Screenshot of an individual notification
+######Screenshot of an individual notification
 
 Muted threads won’t show up as unread again until you are specifically @mentioned again. This makes muting a great strategy for threads that you have little interest in (perhaps a sub-system that you aren’t familiar with). If you mark an issue as read, it will stay that way until someone comments on the thread again.
 
@@ -82,7 +82,7 @@ GitHub also syncs read/unread status for email notifications — if you read a n
 
 @mentions
 
-@mentions are the way that we reference other GitHub users inside of GitHub issues. Inside of the description or any comment of the issue, include the @username of another GitHub user to send them a notification. This works very similar to how Twitter uses @mentions.
+######@mentions are the way that we reference other GitHub users inside of GitHub issues. Inside of the description or any comment of the issue, include the @username of another GitHub user to send them a notification. This works very similar to how Twitter uses @mentions.
 
 We like to use the /cc syntax (an abbreviation for carbon copy) to include people in issues:
 
@@ -94,7 +94,7 @@ This works great if you know the specific users to include, but many times we’
 /cc @acmeinc/browser-bugs
 This will send notifications to every member of the browser-bugs team.
 
-References
+#####References
 
 Often times issues are dependent on other issues, or at least relate to them and you’d like to connect the two. You can reference issues by typing in a hashtag plus the issue number.
 
@@ -114,7 +114,7 @@ By prefacing your commits with “Fixes”, “Fixed”, “Fix”, “Closes”
 References make it possible to deeply connect the work being done with the bug being tracked, and are a great way to add visibility into the history of your project.
 
 
-Search
+####Search
 At the very top of each page is a search box that lets you search through issues.
 
 Screenshot of making a search
@@ -130,10 +130,10 @@ Assignee, such as, all issues mentioning the sidebar that were assigned to @mdo
 Our Help article on searching Issues can show you other ways to search: using created/updated dates, labels, authors, comment counts, by repository owner, and more.
 
 
-Overviews & Reports
+#####Overviews & Reports
 Outside of the Issues section, there are two other pages that help summarize what’s going on with Issues across your repository and across all of your repositories.
 
-The Issue Dashboard
+####The Issue Dashboard
 
 If you’re looking for a broader listing of all of your issues across many projects, the Issues Dashboard can be a great tool. The dashboard works very similar to the issues section, but collects issues differently:
 
@@ -142,16 +142,16 @@ Issues assigned to you
 Issues you’ve created
 If you use organizations, each one has its own Issues dashboard that separates out Issues within the organization.
 
-Pulse
+#####Pulse
 
 Underneath each repository is a section called Pulse — Pulse is a snapshot of everything that’s happened in the repository in the past week (or day, or past 3 months, etc).
 
-Screenshot of the Pulse feature
+######Screenshot of the Pulse feature
 
 It’s a great way to catch up with repositories when you’ve been away and don’t want the granularity notifications offer when watching a repository.
 
 
-Other Uses for Issues
+######Other Uses for Issues
 Issues are great for tracking all kinds of things — and GitHub is a great place to easily share and collaborate on your issues. Here’s some of our favorites:
 
 Bug tracker for your house including such gems as the door being hung incorrectly
@@ -160,5 +160,5 @@ Bug tracker for your open source projects
 
 Request for recipes (maybe you have a good gluten-free pizza dough recipe?)
 
-Fin
+######Fin
 Now congratulate yourself — that was a lot to read! Issue management is one of the most powerful tools at any developer’s disposal. I guess all that’s left is to actually fix the bugs now.
