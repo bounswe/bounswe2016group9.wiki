@@ -4,7 +4,7 @@
    
 **Location :** ETA-B    
    
-**Subject:** Getting to know each other and assigning duties to members  
+**Subject:** Getting to know each other and assigning duties among members  
      
 **Participants**    
 ---
