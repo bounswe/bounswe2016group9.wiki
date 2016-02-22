@@ -1,6 +1,6 @@
 ####The time and Location for this meeting was decided via Whatsapp.
 
-**Time  :** 02/16/16 - 1:15-3:00 pm     
+**Time  :** 02/16/16 - Tuesday, 1:15-3:00 pm     
    
 **Location :** ETA-B    
    
