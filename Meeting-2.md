@@ -1,10 +1,10 @@
 ####The time and Location for this meeting was decided via Issue System
 
-**Time  :** 02/22/16 - 7:15-8:30 pm     
+**Time  :** 02/22/16 - 7:15-9:30 pm     
    
 **Location :** BM-Çatı    
    
-**Subject:**  
+**Subject:**  The discussion about the fundamentals of Software Engineering
      
 **Participants**    
 ---
@@ -17,7 +17,8 @@
 +    Mehmet Doğan
 
 #What We Have Done ?
-
++    We shared our earlier information and some researches about Software Development Process.
++    We watched the videos  [(What is Scrum](https://www.youtube.com/watch?v=XU0llRltyFM)  (https://www.youtube.com/watch?v=XU0llRltyFM) , [Five Dysfunctions Of a Team](https://www.youtube.com/watch?v=6sqvWEI1CVg&spfreload=10) , [Toyota Production System](https://www.youtube.com/watch?v=kce2L23yLcw) , [The puzzle of motivation)](https://www.youtube.com/watch?v=rrkrvAUbU9Y)
 #What Will Be Done ?     
 
 
