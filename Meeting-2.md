@@ -1,4 +1,4 @@
-####The time and Location for this meeting was decided at Issue under -Meeting- Label
+####The time and Location for this meeting was decided via Issue System
 
 **Time  :** 02/22/16 - 7:15-8:30 pm     
    
