@@ -1,6 +1,6 @@
 ####The time and Location for this meeting was decided via Issue System
 
-**Time  :** 02/22/16 - 7:15-9:30 pm     
+**Time  :** 02/22/16 - Monday, 7:15-9:30 pm     
    
 **Location :** BM-Çatı    
    
