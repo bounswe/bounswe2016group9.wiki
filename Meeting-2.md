@@ -39,7 +39,7 @@
 +    The comments we declared about "the puzzle of motivation" shall be brought together at wikiPage             
    * Mustafa Haluk Aydın
    * Deadline: 02/23 23:59 pm
-+    Research, comment and find references about following subjects of Software Development 
++    Research, comment and find references about following subjects of Software Development by 02/23 23:59 pm 
    * Teamwork : Işıl Kurt
    * Communication : Ömer Faruk Tayfur
    * Lifecycle : Abdulmenaf Kasap
