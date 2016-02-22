@@ -11,4 +11,10 @@
 ##Tutorials
 
 +    [Git Versioning System] (Git Versioning System)
-+    [Issue System](https://guides.github.com/features/issues/)
++    [Issue System](https://guides.github.com/features/issues
+
+
+##Meetings
+
++    [Week 1 Meeting - 02/16/16 Tuesday ETA/B] (Meeting 1) 
++    [Week 2 Meeting - 02/22/16 Tuesday BM-Çatı] (Meeting 2) 
