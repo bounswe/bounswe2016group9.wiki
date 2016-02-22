@@ -18,7 +18,7 @@
 
 #What We Have Done ?
 +    We shared our earlier information and some researches about Software Development Process.
-+    We watched the videos \( [What is Scrum](https://www.youtube.com/watch?v=XU0llRltyFM)  (https://www.youtube.com/watch?v=XU0llRltyFM) , [Five Dysfunctions Of a Team](https://www.youtube.com/watch?v=6sqvWEI1CVg&spfreload=10) , [Toyota Production System](https://www.youtube.com/watch?v=kce2L23yLcw) , [The puzzle of motivation](https://www.youtube.com/watch?v=rrkrvAUbU9Y) \)
++    We watched the videos ( [What is Scrum](https://www.youtube.com/watch?v=XU0llRltyFM)  (https://www.youtube.com/watch?v=XU0llRltyFM) , [Five Dysfunctions Of a Team](https://www.youtube.com/watch?v=6sqvWEI1CVg&spfreload=10) , [Toyota Production System](https://www.youtube.com/watch?v=kce2L23yLcw) , [The puzzle of motivation](https://www.youtube.com/watch?v=rrkrvAUbU9Y) )
 #What Will Be Done ?     
 
 
