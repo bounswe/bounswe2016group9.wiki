@@ -24,8 +24,26 @@
 +    The tasks are assigned to each group member           
 
 #What Will Be Done ?
-+    a           
-
++    The report of meeting shall be explained in WikiPage 
+   * Mehmet Doğan
+   * Deadline: 02/23 2:00 am
++    The comments we declared about "Scrum" shall be brought together at wikiPage
+   * Seha Yiğit Güryol
+   * Deadline: 02/23 23:59 pm  
++    The comments we declared about "Dysfunctions of a team" shall be brought together at wikiPage
+   * Ömer Faruk Tayfur
+   * Deadline: 02/23 23:59 pm    
++    The comments we declared about "Toyota Production System" shall be brought together at wikiPage
+   * Mehmet Doğan
+   * Deadline: 02/23 23:59 pm
++    The comments we declared about "the puzzle of motivation" shall be brought together at wikiPage             
+   * Mustafa Haluk Aydın
+   * Deadline: 02/23 23:59 pm
++    Research, comment and find references about following subjects of Software Development 
+   * Teamwork : Işıl Kurt
+   * Communication : Ömer Faruk Tayfur
+   * Lifecycle : Abdulmenaf Kasap
+   * Good & bad practices : Ali Kireçligöl
 
 
 
