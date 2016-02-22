@@ -1,4 +1,0 @@
-**Scrum** is a methodology that widely used in software development. The aims of Scrum are reducing complexity about a project and make development process easier. First of all, people in development group holds different roles like Scrum Master and Product Owner. Generally there are four processes in a usual Scrum scheme; **product backlog, sprint backlog, sprint and scrum meetings.**
-
-Product backlog is a document which contains features of the project. Product owner has a key role in this process, he/she determines whether this property (user stories) take place or not. After that these features are prioritized by product owner. The list of features can be upgraded at the anytime on development period. Team members make estimates about each feature’s amount of work time.
-Next step is sprint backlog. Each task would be split into sprints. Usually sprints last about 30 days. Scrum master and scrum team determine which features will be done in a sprint. 
