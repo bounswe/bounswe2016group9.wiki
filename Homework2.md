@@ -13,7 +13,21 @@ In each day, scrum team do a **scrum meeting**. It takes 10-15 minutes per day a
 
 To summarize, Scrum methodology is useful in observing progress of a project and work distribution. Team members become aware of current development process in daily scrum meetings. I think, Scrum method works better with
   
-"Dysfunctions of a team" This part will be edited by Ömer Faruk Tayfur    
+##Dysfunctions of a Team    
+[The video](https://www.youtube.com/watch?v=6sqvWEI1CVg&spfreload=10) by Patrick Lencioni is mainly about how a leader should be and what are the basic problems among the team members especially with a focus on absence of trust. This video actually stems from the book by him with the same name [The Five Dysfunctions of a Team](http://www.amazon.com/gp/product/0470580461/ref=as_li_ss_tl?ie=UTF8&camp=1789&creative=390957&creativeASIN=0470580461&linkCode=as2&tag=nevletdowdotn-20). In this book he mentions 5 fundamental dysfunctions of a team and suggests solutions about how to overcome these problems. In each chapter he focuses on one of the five dysfunctions. These dysfunctions can be shown as in a form of a pyramid:
+<img src="http://2.bp.blogspot.com/-vLfskkKUQHg/UYaqS5Kcz2I/AAAAAAAAAu4/_peT5Qomlog/s1600/dysfunctions-pyramid.png" width="450">
+:)
+
+As you can also see that **absence of trust** is at the bottom of the pyramid this actually shows us that this one is the most important and essential one among others. So the video is also mainly about this part. He says that *people will follow a leader into a fire if they're human and they're honest and they're vulnerable*. Trust is the most important essence of being a team but how are we going to trust one another? Well, the person in front of you should be a human so that you can sympathize and trust him/her. Right at this point he mentions that *trust is based on vulnerability*. So what a leader or any other team member should basically do is to be a human not just act like one faking it but actually be one showing vulnerability and human like features. Moreover, even if only one person has some kind of trust issues this is a big problem for the entire team. Hence, each and every single team member should establish trust between one another. In that context one can say for example:
+ 
++ Sorry!
++ I was wrong!
++ I made a mistake.
++ I am bad at that, I need your help!
++ You are better than I am, I admire you.     
+   
+Once everyone at the team is mature and human enough to say these words and respect and trust one another that team can overcome any kind of problem and focus on their actual job rather than inside problems. 
+
 ##Toyota Production System 
 [Link to video] (https://www.youtube.com/watch?v=kce2L23yLcw)
 Toyota Motor Corporation, which is a Japanese automotive manufacturer, is the 13th-largest company in the world by revenue.[(Reference Link)] (https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue)
@@ -33,10 +47,12 @@ Clean and tidy work of team members creates an environment that everyone respect
  
 TPS creates a safe and responbsible system producing innovative safer products that benefits the customers and drivers. Safer products lead to improved productivity which creates lower overall cost for customer. In consequence, Tthe system provides manufacturing highest quality, cost efficient products, delivery to the client on time.   
 
-"The puzzle of motivation" This part will be edited by Mustafa Haluk Aydın    
-Teamwork at Software Development :  This part will be edited by Işıl Kurt     
-Communication at Software Development : This part will be edited by  Ömer Faruk Tayfur     
-Lifecycle at Software Development : This part will be edited by Abdulmenaf Kasap 
+##"The puzzle of motivation" This part will be edited by Mustafa Haluk Aydın    
+
+
+##Teamwork at Software Development :  This part will be edited by Işıl Kurt     
+##Communication at Software Development : This part will be edited by  Ömer Faruk Tayfur     
+##Lifecycle at Software Development : This part will be edited by Abdulmenaf Kasap 
   
 ##  Good & bad practices :        
 +    [Resource 1] (https://www.unf.edu/~broggio/cen6016/classnotes/1-SoftwareEngineeringandBestPractices.ppt)           
