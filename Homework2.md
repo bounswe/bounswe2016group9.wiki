@@ -87,7 +87,7 @@ As a summary of this vide, I could easily say that Dan Pink wants to emphasize t
 Teamwork is a cooperative or coordinated effort on the part of a group of persons acting together 
 as a team, each doing a clearly defined portion, to achieve a common goal. Teamwork is one of the essential part of software development, in order to produce meaningful outputs for the team members and the organisation. 
    
-### Some of the reasons for organizing a group of people as a team:
+#### Some of the reasons for organizing a group of people as a team:
 
 +    Teamwork creates synergy.
 +    Teamwork supports a more empowered way of working, removing constraints which may prevent someone doing their job properly.
@@ -98,7 +98,74 @@ as a team, each doing a clearly defined portion, to achieve a common goal. Teamw
 +    Teamwork promotes the sense of achievement, equity and camaraderie, essential for a motivated workplace.
 +    When managed properly, teamwork is a better way to work!
 
-###
+#### Some Features of Effective Teamwork:
+
++    **Good Leadership**
+
+The best leaders reliably follow through on their commitments.
+They are also willing to provide leadership whenever the team requires. 
+Employees want a leader who is always available and approachable.
+Leaders also decide quickly about problems.
+
++    **Right People**
+
+Successful teamwork consists of not only good leader but also the right mix of other team members. 
+Each member should have an established role and be equipped with the specific skills to fulfill it. 
+Once the team is up and running, members must build trust, and respect each other's place within the group. 
+
++    **Clear Goal**
+
+Team members must have a clear objective and a shared commitment to the team goal. 
+Without a specific outcome in mind, members may lose motivation to fulfill their parts of the project. 
+Thanks to a clear goal, ways that team follows to reach main goal can be chosen easily.
+
++    **Participation**
+
+In order for a team everyone must be participating in the creation of a solution. 
+Each member of a team is essential to the team's success, and when the group is given a task, 
+each member knows what their job is and sets out to put in their fair share of the effort.
+
++    **Diversity**
+
+Most members bring a diversity of thought, experience and skills to a team. 
+Leaders who recognize and encourage this will be rewarded with new and inventive ways to accomplish a job. 
+Effective teams are willing to try a new solution to an old problem or open to new or unusual suggestions.
+
++    **Open Communication**
+
+A team is able to communicate effectively and there is a feeling of open communication between all members of the group. 
+Issues within a team are handled by face-to-face communication. 
+
++    **Decision-Making**
+
+A team has a hierarchy and a built-in decision-making system that helps it to react quickly and effectively to all situations. 
+
++    **Efficient Use of Ideas**
+
+Brainstorming is one way that groups come up with the solution to a problem. 
+An effective team is able to gather information from each member and formulate that information into a response. 
+
++    **Effective Communication**
+
+Interactions across team members as well as to and from team leaders are all necessary. 
+In the most effective teams, communication happens regularly. 
+Regular team meetings are a good way to discuss ongoing activities and new assignments.
+Email, impromptu meetings and conference calls are quick ways to respond when a problem occurs. 
+
++    **Skilled Conflict Management**
+
+Conflict happens, even in the most synergistic teams. 
+Often new ideas and solutions can come from differences of opinion, so they shouldn’t be discouraged. 
+Decide as a team how to handle conflicts. 
+
+
+Moreover, there is a enjoyable and instructive [video about teamwork](https://www.youtube.com/watch?v=Pxf6EtskpRs).
+
+Referances:
++    [why is teamwork](http://www.the-happy-manager.com/articles/why-is-teamwork-important/)
++    [characteristics effective teamwork](http://smallbusiness.chron.com/characteristics-effective-teamwork-691.html)
++    [effective teamwork](http://smallbusiness.chron.com/teamwork-effective-694.html)
++    [keys teamwork](http://smallbusiness.chron.com/keys-teamwork-34398.html)
 
 
 ##Communication at Software Development
