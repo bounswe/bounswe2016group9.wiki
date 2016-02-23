@@ -7,7 +7,7 @@
 
 [Toyota Production System](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#toyota-production-system)
 
-[The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#the-puzzle-of-motivation-this-part-will-be-edited-by-mustafa-haluk-aydın)
+[The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#the-puzzle-of-motivation)
 
 [Teamwork at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#teamwork-at-software-development---this-part-will-be-edited-by-işıl-kurt)
 
