@@ -11,7 +11,7 @@
 
 [Teamwork at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#teamwork-at-software-development---this-part-will-be-edited-by-işıl-kurt)
 
-[Communication at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#communication-at-software-development--this-part-will-be-edited-by--Ömer-faruk-tayfur)
+[Communication at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#communication-at-software-development)
 
 [Lifecycle at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#lifecycle-at-software-development--this-part-will-be-edited-by-abdulmenaf-kasap)
 
@@ -83,8 +83,17 @@ After speaking about where extrinsic motivator works and where it does not work,
 
 As a summary of this vide, I could easily say that Dan Pink wants to emphasize the mismatch between business model and business type. This mismatch causes to lower performance than expected. It can be cured by choosing appropriate business model
 
-##Teamwork at Software Development :  This part will be edited by Işıl Kurt     
-##Communication at Software Development : This part will be edited by  Ömer Faruk Tayfur     
+##Teamwork at Software Development :  This part will be edited by Işıl Kurt  
+   
+##Communication at Software Development
+
+First, I would like to share an article by Donnie Flood who used to be the co-finder and CTO of Bizo which was acquired by LinkedIn for $175 Million in 2014 and who is now the director of software engineering at LinkedIn [(Link)](https://www.linkedin.com/pulse/communication-key-software-engineering-donnie-flood). He talks about the importance of communication in software engineering and the ways of improving it in a quite sincere and funny way. He mentions that contrary to what is believed, software engineers don't code all the time but they rather spend their time communicating with product management, account management, support, operations, sales, customers and of course with the peers and managers. So even though you are a great coder you need to be a good communicator to become a successful software engineer.
+
+Another resource that I found quite interesting but a little bit long is from a blog written by Steve Schwarz, owner of Alfa Jango [(Link)](https://www.alfajango.com/blog/communicating-with-engineers-and-contributing-to-open-source/). As I said, this is a little bit long read so I focus on two parts of his writing namely, communication and software engineering and Communicating with engineers. Here he mentions another aspect of communication. He argues that software engineers should communicate in a clear and exact manner. Especially when it comes to a project, if everybody understands everybody else very well then we may say that the project will be fine. Likewise if you want something from a software engineer your demand should be unambiguous and clear because we as software engineers need to know exactly what is wanted so that we can operate.
+
+Last but not least, I would like to share a link with you particularly on communication on agile software teams [(Link)](http://www.agilemodeling.com/essays/communication.htm#FactorsEffectingCommunication). Here the author, Scott Ambler, talks about different modes of communication and suggests that one should choose the right technique according to the project and team etc. He also mentions the factors that effect communication and here the motto is *Teams that pair together stay together*. For an effective communication, he sums up, a team should be willing to work together, share correct and trusty information, use the correct mode of communication and a good documentation regardless if it's paper, video or audio documentation.     
+
+     
 ##Lifecycle at Software Development : This part will be edited by Abdulmenaf Kasap 
   
 ##  Good & bad practices :        
