@@ -3,7 +3,7 @@
 "Dysfunctions of a team" This part will be edited by Ömer Faruk Tayfur    
 ##Toyota Production System 
 [Link to video] (https://www.youtube.com/watch?v=kce2L23yLcw)
-Toyota Motor Corporation, which is a Japanese automotive manufacturer, is the 13th-largest company in the world by revenue.[1] (https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue)
+Toyota Motor Corporation, which is a Japanese automotive manufacturer, is the 13th-largest company in the world by revenue.[(Reference Link)] (https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue)
 The specific way of Toyota's manufacturing system namely TPS(Toyota Production System) shows us how to produce high quality products. The TPS was created to benefit customers , employees and products. TPS contains 5 core values: 
 +    Genchi Genbutsu
 +    Kaizen 
