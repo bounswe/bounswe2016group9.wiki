@@ -161,7 +161,7 @@ Decide as a team how to handle conflicts.
 
 Moreover, there is a enjoyable and instructive [video about teamwork](https://www.youtube.com/watch?v=Pxf6EtskpRs).
 
-Referances:
+References:
 +    [why is teamwork](http://www.the-happy-manager.com/articles/why-is-teamwork-important/)
 +    [characteristics effective teamwork](http://smallbusiness.chron.com/characteristics-effective-teamwork-691.html)
 +    [effective teamwork](http://smallbusiness.chron.com/teamwork-effective-694.html)
