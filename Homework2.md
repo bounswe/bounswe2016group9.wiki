@@ -24,8 +24,9 @@ Lifecycle at Software Development : This part will be edited by Abdulmenaf Kasap
 ##  Good & bad practices :        
 +    https://www.unf.edu/~broggio/cen6016/classnotes/1-SoftwareEngineeringandBestPractices.ppt             
 +    https://www.unf.edu/~broggio/cen6016/classnotes/2-SoftwareEngineeringandBestPractices.ppt            
-+    https://www.unf.edu/~broggio/cen6016/classnotes/3-SoftwareEngineeringandBestPractices.ppt                                          
-+    Three resources mentioned above contain information about good practices in software engineering.                       
++    https://www.unf.edu/~broggio/cen6016/classnotes/3-SoftwareEngineeringandBestPractices.ppt  
+                                          
+Three resources mentioned above contain information about good practices in software engineering.                       
 In these materials, good practices are told in six main titles.                      
 *Developing Iteratively*               
 *Managing Requirements*              
