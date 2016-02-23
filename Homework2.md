@@ -83,8 +83,24 @@ After speaking about where extrinsic motivator works and where it does not work,
 
 As a summary of this vide, I could easily say that Dan Pink wants to emphasize the mismatch between business model and business type. This mismatch causes to lower performance than expected. It can be cured by choosing appropriate business model
 
-##Teamwork at Software Development :  This part will be edited by Işıl Kurt  
+##Teamwork at Software Development
+Teamwork is a cooperative or coordinated effort on the part of a group of persons acting together 
+as a team, each doing a clearly defined portion, to achieve a common goal. Teamwork is one of the essential part of software development, in order to produce meaningful outputs for the team members and the organisation. 
    
+### Some of the reasons for organizing a group of people as a team:
+
++    Teamwork creates synergy.
++    Teamwork supports a more empowered way of working, removing constraints which may prevent someone doing their job properly.
++    Teamwork promotes flatter and leaner structures, with less hierarchy.
++    Teamwork encourages multi-disciplinary work.
++    Teamwork fosters flexibility and responsiveness, especially the ability to respond to change.
++    Teamwork pleases customers who like working with good teams.
++    Teamwork promotes the sense of achievement, equity and camaraderie, essential for a motivated workplace.
++    When managed properly, teamwork is a better way to work!
+
+###
+
+
 ##Communication at Software Development
 
 First, I would like to share an article by Donnie Flood who used to be the co-finder and CTO of Bizo which was acquired by LinkedIn for $175 Million in 2014 and who is now the director of software engineering at LinkedIn [(Link)](https://www.linkedin.com/pulse/communication-key-software-engineering-donnie-flood). He talks about the importance of communication in software engineering and the ways of improving it in a quite sincere and funny way. He mentions that contrary to what is believed, software engineers don't code all the time but they rather spend their time communicating with product management, account management, support, operations, sales, customers and of course with the peers and managers. So even though you are a great coder you need to be a good communicator to become a successful software engineer.
