@@ -13,4 +13,4 @@
 ## Contact Me
 * [Linked In](https://www.linkedin.com/in/abdulmenaf-kasap-42b78185)
 * [Github](https://github.com/menafkasap)
-* [E-mail](mailto:abdulmenaf.kasap@boun.edu.tr)
+* E-mail: [abdulmenaf.kasap@boun.edu.tr](mailto:abdulmenaf.kasap@boun.edu.tr)
