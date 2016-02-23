@@ -17,15 +17,15 @@ One of the core values of TPS is Kaizen. It seems the most magnificent one. At r
 Clean and tidy work of team members creates an environment that everyone respects each other. Creating the sense of safety is also another factor that improves production. While using high technologies, it tries to have minimum impact on the environment. 
 TPS creates a safe and responbsible system producing innovative safer products that benefits the customers and drivers. Safer products lead to improved productivity which creates lower overall cost for customer. Manufactor highest quality cost efficient delivery on time .
 Benefiting toyota's products customers and teammembers
-+    "The puzzle of motivation" This part will be edited by Mustafa Haluk Aydın
-+    Teamwork at Software Development :  This part will be edited by Işıl Kurt 
-+    Communication at Software Development : This part will be edited by  Ömer Faruk Tayfur
-+    Lifecycle at Software Development : This part will be edited by Abdulmenaf Kasap
+"The puzzle of motivation" This part will be edited by Mustafa Haluk Aydın
+Teamwork at Software Development :  This part will be edited by Işıl Kurt 
+Communication at Software Development : This part will be edited by  Ömer Faruk Tayfur
+Lifecycle at Software Development : This part will be edited by Abdulmenaf Kasap
 ##  Good & bad practices :       
-https://www.unf.edu/~broggio/cen6016/classnotes/1-SoftwareEngineeringandBestPractices.ppt             
-https://www.unf.edu/~broggio/cen6016/classnotes/2-SoftwareEngineeringandBestPractices.ppt            
-https://www.unf.edu/~broggio/cen6016/classnotes/3-SoftwareEngineeringandBestPractices.ppt                                          
-Three resources mentioned above contain information about good practices in software engineering.                       
++    https://www.unf.edu/~broggio/cen6016/classnotes/1-SoftwareEngineeringandBestPractices.ppt             
++    https://www.unf.edu/~broggio/cen6016/classnotes/2-SoftwareEngineeringandBestPractices.ppt            
++    https://www.unf.edu/~broggio/cen6016/classnotes/3-SoftwareEngineeringandBestPractices.ppt                                          
++    Three resources mentioned above contain information about good practices in software engineering.                       
 In these materials, good practices are told in six main titles.                      
 *Developing Iteratively*               
 *Managing Requirements*              
