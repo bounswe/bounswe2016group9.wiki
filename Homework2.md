@@ -1,5 +1,5 @@
 #Agile Software Development 
-[What is Scrum?](What is Scrum?) This part will be edited by Seha Yiğit Güryol
+[What is Scrum?](What is Scrum?) This part will be edited by Seha Yiğit Güryol    
 "Dysfunctions of a team" This part will be edited by Ömer Faruk Tayfur    
 ##Toyota Production System 
 Toyota Motor Corporation, which is a Japanese automotive manufacturer, is the 13th-largest company in the world by revenue.[1] (https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue)
