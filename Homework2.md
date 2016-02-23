@@ -11,7 +11,7 @@ https://www.unf.edu/~broggio/cen6016/classnotes/1-SoftwareEngineeringandBestPrac
 https://www.unf.edu/~broggio/cen6016/classnotes/2-SoftwareEngineeringandBestPractices.ppt            
 https://www.unf.edu/~broggio/cen6016/classnotes/3-SoftwareEngineeringandBestPractices.ppt                                          
 Three resources mentioned above contain information about good practices in software engineering.                       
-In these materials, good practices are told in six main title.                      
+In these materials, good practices are told in six main titles.                      
 *Developing Iteratively*               
 *Managing Requirements*              
 *Using Component Architecture*                  
@@ -20,5 +20,5 @@ In these materials, good practices are told in six main title.
 *Controlling Changes*               
 The resource mentioned below contains information about bad practices in software engineering.              
 http://www.infoworld.com/article/2615765/application-development/10-practices-of-highly-ineffective-software-developers.html                          
-Bad practices are told in ten main title in that material.                
+Bad practices are told in ten main titles in that material.                
 Precisely, it tells us what we should avoid during development process.                   
