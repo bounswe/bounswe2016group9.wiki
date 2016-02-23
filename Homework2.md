@@ -11,12 +11,15 @@ The specific way of Toyota's manufacturing system namely TPS(Toyota Production S
 +    Teamwork
 +    Respect    
     
-Today the way of commerce is changed. The production process only starts after the customer has placed the order, and this is known as Lean production. In lean production manufacturer must produce the product in exactly given time by the client. One of the Toyota's supporting role of the system is the idea of just-in-time. They use kan ban cards to see when the stocks are low, they records the time (takt-time) that takes during production process. These times are monitored then coordinated using a Scheduler called Hujinka and ideologically it's similar to burndown chart in Scrum. It increases the efficiency in productivity and make workers concentrate on their tasks.
+Today the way of commerce is changed. The production process only starts after the customer has placed the order, and this is known as Lean production. In lean production manufacturer must produce the product in exactly given time by the client. One of the Toyota's supporting role of the system is the idea of just-in-time. They use kan ban cards to see when the stocks are low, they records the time (takt-time) that takes during production process. These times are monitored then coordinated using a Scheduler called Hujinka and ideologically it's similar to burndown chart in Scrum. It increases the efficiency in productivity and make workers concentrate on their tasks.   
+
 One of the amazing facts about process is that all members of team could stop production when a potential fault is detected. By using boards on floors, any problem is visible at factory floor. The team goes to the root of the problem and handles it. That provides reliable, durable and high quality products. 
 One of the core values of TPS is Kaizen. It seems the most magnificent one. At regular meetings, team members are invited to give their opinion and share their suggestions for any improvement. These meetings encourage and create teamwork. More than 3 000 proposals are suggested in a typical year by team members in Europe. Since the production is relied on total commitment from everyone involved, the process is called also Thinking People System.    
-Clean and tidy work of team members creates an environment that everyone respects each other. Creating the sense of safety is also another factor that improves production. While using high technologies, it tries to have minimum impact on the environment.    
-TPS creates a safe and responbsible system producing innovative safer products that benefits the customers and drivers. Safer products lead to improved productivity which creates lower overall cost for customer. Manufactor highest quality cost efficient delivery on time .
-Benefiting toyota's products customers and teammembers
+   
+Clean and tidy work of team members creates an environment that everyone respects each other. Creating the sense of safety is also another factor that improves production. While using high technologies, it tries to have minimum impact on the environment.      
+ 
+TPS creates a safe and responbsible system producing innovative safer products that benefits the customers and drivers. Safer products lead to improved productivity which creates lower overall cost for customer. In consequence, Tthe system provides manufacturing highest quality, cost efficient products, delivery to the client on time.   
+
 "The puzzle of motivation" This part will be edited by Mustafa Haluk Aydın    
 Teamwork at Software Development :  This part will be edited by Işıl Kurt     
 Communication at Software Development : This part will be edited by  Ömer Faruk Tayfur     
