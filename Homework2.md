@@ -5,11 +5,11 @@
 [Link to video] (https://www.youtube.com/watch?v=kce2L23yLcw)
 Toyota Motor Corporation, which is a Japanese automotive manufacturer, is the 13th-largest company in the world by revenue.[1] (https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue)
 The specific way of Toyota's manufacturing system namely TPS(Toyota Production System) shows us how to produce high quality products. The TPS was created to benefit customers , employees and products. TPS contains 5 core values: 
-+Genchi Genbutsu
-+Kaizen 
-+Challenge
-+Teamwork
-+Respect
++    Genchi Genbutsu
++    Kaizen 
++    Challenge
++    Teamwork
++    Respect    
 Today the way of commerce is changed. The production process only starts after the customer has placed the order, and this is known as Lean production. In lean production manufacturer must produce the product in exactly given time by the client. One of the Toyota's supporting role of the system is the idea of just-in-time. They use kan ban cards to see when the stocks are low, they records the time (takt-time) that takes during production process. These times are monitored then coordinated using a Scheduler called Hujinka and ideologically it's similar to burndown chart in Scrum. It increases the efficiency in productivity and make workers concentrate on their tasks.
 One of the amazing facts about process is that all members of team could stop production when a potential fault is detected. By using boards on floors, any problem is visible at factory floor. The team goes to the root of the problem and handles it. That provides reliable, durable and high quality products. 
 One of the core values of TPS is Kaizen. It seems the most magnificent one. At regular meetings, team members are invited to give their opinion and share their suggestions for any improvement. These meetings encourage and create teamwork. More than 3 000 proposals are suggested in a typical year by team members in Europe. Since the production is relied on total commitment from everyone involved, the process is called also Thinking People System. 
