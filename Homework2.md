@@ -1,5 +1,18 @@
 #Agile Software Development 
-[What is Scrum?](What is Scrum?) This part will be edited by Seha Yiğit Güryol    
+
+##What is Scrum?
+**Scrum** is a methodology that widely used in software development. The aims of Scrum are reducing complexity about a project and make development process easier. First of all, people in development group holds different roles like **Scrum Master**  and **Product Owner**. Generally there are four processes in a usual Scrum scheme; **product backlog, sprint backlog, sprint and scrum meetings.**
+
+**Product backlog** is a document which contains features of the project. Product owner has a key role in this process, he/she determines whether this property (user stories) take place or not. After that these features are prioritized by product owner. The list of features can be upgraded at the anytime on development period. Team members make estimates about each feature’s amount of work time.
+
+Next step is **sprint backlog**. Each task would be split into sprints. Usually sprints last about 30 days. Scrum master and scrum team determine which features will be done in a sprint and assign tasks to people. 
+
+**Sprint** is the cyclic development part of Scrum methodology. In regular basis, development team do tasks in current sprint and after each day amount of work is recorded in **burnout chart**. Burnout chart is useful about whether team is on correct way or not. Moreover, estimates about end time of a sprint can be done according to burnout chart data. 
+
+In each day, scrum team do a **scrum meeting**. It takes 10-15 minutes per day and every member of team indicate what've done previous day, what'll be done today and some problematic issues that a member encountered. 
+
+To summarize, Scrum methodology is useful in observing progress of a project and work distribution. Team members become aware of current development process in daily scrum meetings. I think, Scrum method works better with
+  
 "Dysfunctions of a team" This part will be edited by Ömer Faruk Tayfur    
 ##Toyota Production System 
 [Link to video] (https://www.youtube.com/watch?v=kce2L23yLcw)
@@ -23,11 +36,12 @@ TPS creates a safe and responbsible system producing innovative safer products t
 "The puzzle of motivation" This part will be edited by Mustafa Haluk Aydın    
 Teamwork at Software Development :  This part will be edited by Işıl Kurt     
 Communication at Software Development : This part will be edited by  Ömer Faruk Tayfur     
-Lifecycle at Software Development : This part will be edited by Abdulmenaf Kasap   
+Lifecycle at Software Development : This part will be edited by Abdulmenaf Kasap 
+  
 ##  Good & bad practices :        
-+    https://www.unf.edu/~broggio/cen6016/classnotes/1-SoftwareEngineeringandBestPractices.ppt             
-+    https://www.unf.edu/~broggio/cen6016/classnotes/2-SoftwareEngineeringandBestPractices.ppt            
-+    https://www.unf.edu/~broggio/cen6016/classnotes/3-SoftwareEngineeringandBestPractices.ppt  
++    [Resource 1] (https://www.unf.edu/~broggio/cen6016/classnotes/1-SoftwareEngineeringandBestPractices.ppt)           
++    [Resource 2] (https://www.unf.edu/~broggio/cen6016/classnotes/2-SoftwareEngineeringandBestPractices.ppt)           
++    [Resource 3] (https://www.unf.edu/~broggio/cen6016/classnotes/3-SoftwareEngineeringandBestPractices.ppt) 
                                           
 Three resources mentioned above contain information about good practices in software engineering.                       
 In these materials, good practices are told in six main titles.                      
@@ -37,7 +51,9 @@ In these materials, good practices are told in six main titles.
 *Modelling Visually*                
 *Verifying Quality*                
 *Controlling Changes*               
+
 The resource mentioned below contains information about bad practices in software engineering.              
-http://www.infoworld.com/article/2615765/application-development/10-practices-of-highly-ineffective-software-developers.html                          
+[Practices of Highly Ineffective Software Developers](http://www.infoworld.com/article/2615765/application-development/10-practices-of-highly-ineffective-software-developers.html)
+                       
 Bad practices are told in ten main titles in that material.                
 Precisely, it tells us what we should avoid during development process.                   
