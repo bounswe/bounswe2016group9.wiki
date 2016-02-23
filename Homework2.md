@@ -71,8 +71,17 @@ Clean and tidy work of team members creates an environment that everyone respect
  
 TPS creates a safe and responbsible system producing innovative safer products that benefits the customers and drivers. Safer products lead to improved productivity which creates lower overall cost for customer. In consequence, Tthe system provides manufacturing highest quality, cost efficient products, delivery to the client on time.   
 
-##"The puzzle of motivation" This part will be edited by Mustafa Haluk Aydın    
+##The Puzzle of Motivation    
+[In this video](https://www.youtube.com/watch?v=rrkrvAUbU9Y), Dan Pink , who is the author of five books about business, work and management that have sold two million copies worldwide and have been translated into 34 languages, is giving a speech about the relationship between motivation and business in today's world.
+In order to explain the relationship, he mentioned some terms, facts and experiments.
 
+Dank Pink introduces **'The Candle Problem'** - attaching the candle to the wall so the wax doesn't drip onto the table. Two groups of people are asked to solve this problem. To solve problem faster, first group is given **incentives** like that if you solve it faster or fastest then you get something valuable. The result of this experiment shows us that rewarding causes to block creativity and thinking. And he says that this kind of motivators does not work for a lot of tasks. Then Dan Pink brings up an issue that there is a **mismatch** between what science knows and what business does.
+
+He says **extrinsic motivators** like rewarding work for tasks of 20th century. But they do not work well for tasks of 21st century. Because tasks are getting more complicated and have no simple solutions. He also cited that the higher the pay, the better performance for tasks that involved only mechanical skills. 
+
+After speaking about where extrinsic motivator works and where it does not work, he addresses the term **intrinsic motivator** which increases performance for tasks involved creativity and thinking. He says scientist who have been studying motivation have given us a new approach which is built much more intrinsic motivation. This approach revolves around **autonomy** -the urge to direct our own lives, **mastery** -the desire to get better and better at something that matters, **purpose** -the yearning to do what we do in the service of something larger than ourselves. In the video he explains the word autonomy and gives examples about it. 
+
+As a summary of this vide, I could easily say that Dan Pink wants to emphasize the mismatch between business model and business type. This mismatch causes to lower performance than expected. It can be cured by choosing appropriate business model
 
 ##Teamwork at Software Development :  This part will be edited by Işıl Kurt     
 ##Communication at Software Development : This part will be edited by  Ömer Faruk Tayfur     
