@@ -6,4 +6,19 @@
 +    Teamwork at Software Development :  This part will be edited by Işıl Kurt 
 +    Communication at Software Development : This part will be edited by  Ömer Faruk Tayfur
 +    Lifecycle at Software Development : This part will be edited by Abdulmenaf Kasap
-+    Good & bad practices : This part will be edited by Ali Kireçligöl
++    Good & bad practices :       
+https://www.unf.edu/~broggio/cen6016/classnotes/1-SoftwareEngineeringandBestPractices.ppt             
+https://www.unf.edu/~broggio/cen6016/classnotes/2-SoftwareEngineeringandBestPractices.ppt            
+https://www.unf.edu/~broggio/cen6016/classnotes/3-SoftwareEngineeringandBestPractices.ppt                                          
+Three resources mentioned above contain information about good practices in software engineering.                       
+In these materials, good practices are told in six main title.                      
+*Developing Iteratively*               
+*Managing Requirements*              
+*Using Component Architecture*                  
+*Modelling Visually*                
+*Verifying Quality*                
+*Controlling Changes*               
+The resource mentioned below contains information about bad practices in software engineering.              
+http://www.infoworld.com/article/2615765/application-development/10-practices-of-highly-ineffective-software-developers.html                          
+Bad practices are told in ten main title in that material.                
+Precisely, it tells us what we should avoid during development process.                   
