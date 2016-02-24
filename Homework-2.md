@@ -1,14 +1,14 @@
 #Agile Software Development 
 
 ####Table of Contents
-- [What is Scrum?](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#what-is-scrum)
-- [Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#dysfunctions-of-a-team)
-- [Toyota Production System](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#toyota-production-system)
-- [The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#the-puzzle-of-motivation)
-- [Teamwork at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#teamwork-at-software-development)
-- [Communication at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#communication-at-software-development)
-- [Software Development Life Cycle](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#software-development-life-cycle)
-- [Good Practices & Bad Practices](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#good-practices--bad-practices)
+- [What is Scrum?](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#what-is-scrum)
+- [Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#dysfunctions-of-a-team)
+- [Toyota Production System](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#toyota-production-system)
+- [The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#the-puzzle-of-motivation)
+- [Teamwork at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#teamwork-at-software-development)
+- [Communication at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#communication-at-software-development)
+- [Software Development Life Cycle](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#software-development-life-cycle)
+- [Good Practices & Bad Practices](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#good-practices--bad-practices)
 
 ##What is Scrum?
 **Scrum** is a methodology that widely used in software development. The aims of Scrum are reducing complexity about a project and make development process easier. First of all, people in development group holds different roles like **Scrum Master**  and **Product Owner**. Generally there are four processes in a usual Scrum scheme; **product backlog, sprint backlog, sprint and scrum meetings.**
