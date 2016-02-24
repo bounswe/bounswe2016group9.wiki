@@ -1,21 +1,14 @@
 #Agile Software Development 
 
 ####Table of Contents
-[What is Scrum](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#what-is-scrum)
-
-[Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#dysfunctions-of-a-team)
-
-[Toyota Production System](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#toyota-production-system)
-
-[The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#the-puzzle-of-motivation)
-
-[Teamwork at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#teamwork-at-software-development)
-
-[Communication at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#communication-at-software-development)
-
-[Lifecycle at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#lifecycle-at-software-development--this-part-will-be-edited-by-abdulmenaf-kasap)
-
-[Good & bad practices](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#good--bad-practices-)
+- [What is Scrum?](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#what-is-scrum)
+- [Dysfunctions of a Team](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#dysfunctions-of-a-team)
+- [Toyota Production System](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#toyota-production-system)
+- [The Puzzle of Motivation](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#the-puzzle-of-motivation)
+- [Teamwork at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#teamwork-at-software-development)
+- [Communication at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#communication-at-software-development)
+- [Software Development Life Cycle](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#software-development-life-cycle)
+- [Good Practices & Bad Practices](https://github.com/bounswe/bounswe2016group9/wiki/Homework2#good-practices--bad-practices)
 
 ##What is Scrum?
 **Scrum** is a methodology that widely used in software development. The aims of Scrum are reducing complexity about a project and make development process easier. First of all, people in development group holds different roles like **Scrum Master**  and **Product Owner**. Generally there are four processes in a usual Scrum scheme; **product backlog, sprint backlog, sprint and scrum meetings.**
@@ -174,12 +167,35 @@ First, I would like to share an article by Donnie Flood who used to be the co-fi
 
 Another resource that I found quite interesting but a little bit long is from a blog written by Steve Schwarz, owner of Alfa Jango [(Link)](https://www.alfajango.com/blog/communicating-with-engineers-and-contributing-to-open-source/). As I said, this is a little bit long read so I focus on two parts of his writing namely, communication and software engineering and Communicating with engineers. Here he mentions another aspect of communication. He argues that software engineers should communicate in a clear and exact manner. Especially when it comes to a project, if everybody understands everybody else very well then we may say that the project will be fine. Likewise if you want something from a software engineer your demand should be unambiguous and clear because we as software engineers need to know exactly what is wanted so that we can operate.
 
-Last but not least, I would like to share a link with you particularly on communication on agile software teams [(Link)](http://www.agilemodeling.com/essays/communication.htm#FactorsEffectingCommunication). Here the author, Scott Ambler, talks about different modes of communication and suggests that one should choose the right technique according to the project and team etc. He also mentions the factors that effect communication and here the motto is *Teams that pair together stay together*. For an effective communication, he sums up, a team should be willing to work together, share correct and trusty information, use the correct mode of communication and a good documentation regardless if it's paper, video or audio documentation.     
+Last but not least, I would like to share a link with you particularly on communication on agile software teams [(Link)](http://www.agilemodeling.com/essays/communication.htm#FactorsEffectingCommunication). Here the author, Scott Ambler, talks about different modes of communication and suggests that one should choose the right technique according to the project and team etc. He also mentions the factors that effect communication and here the motto is *Teams that pair together stay together*. For an effective communication, he sums up, a team should be willing to work together, share correct and trusty information, use the correct mode of communication and a good documentation regardless if it's paper, video or audio documentation.  
 
-     
-##Lifecycle at Software Development : This part will be edited by Abdulmenaf Kasap 
-  
-##  Good & bad practices :        
+   
+##Software Development Life Cycle
+
+Software Development Life Cycle (also as known as Software Development Methodology), SDLC for short, is a well-defined, structured sequence of stages in software engineering to develop the intended software product.
+
+###SDLC Activities
+SDLC framework steps are:
+
+![SDLC](http://www.tutorialspoint.com/software_engineering/images/sdlc.png)
+
+###Software Development Paradigm
+Software development paradigms help developers to select a strategy to develop the software. Here are some paradigms:
+
+Model Name | Diagram
+--- | ---
+**Waterfall Model** | ![waterfall](http://www.tutorialspoint.com/software_engineering/images/sdlc_waterfall.png)
+**Iterative Model** | ![iterative](http://www.tutorialspoint.com/software_engineering/images/sdlc_iterative.png)
+**Spiral Model** | ![spiral](http://www.tutorialspoint.com/software_engineering/images/sdlc_spiral.png)
+**V – model** | ![v](http://www.tutorialspoint.com/software_engineering/images/sdlc_vmodel.png)
+**Big Bang Model** | ![bigbang](http://www.tutorialspoint.com/software_engineering/images/sdlc_bigbang.png)
+
+####References:
+http://www.tutorialspoint.com/software_engineering/software_development_life_cycle.htm
+https://en.wikipedia.org/wiki/Software_development_process
+
+
+##  Good Practices & Bad Practices :        
 +    [Resource 1] (https://www.unf.edu/~broggio/cen6016/classnotes/1-SoftwareEngineeringandBestPractices.ppt)           
 +    [Resource 2] (https://www.unf.edu/~broggio/cen6016/classnotes/2-SoftwareEngineeringandBestPractices.ppt)           
 +    [Resource 3] (https://www.unf.edu/~broggio/cen6016/classnotes/3-SoftwareEngineeringandBestPractices.ppt) 
