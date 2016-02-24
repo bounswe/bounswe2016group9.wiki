@@ -191,8 +191,8 @@ Model Name | Diagram
 **Big Bang Model** | ![bigbang](http://www.tutorialspoint.com/software_engineering/images/sdlc_bigbang.png)
 
 ####References:
-Diagrams [from](http://www.tutorialspoint.com/software_engineering/software_development_life_cycle.htm)
-Wikipedia [link](https://en.wikipedia.org/wiki/Software_development_process)
++   Diagrams [from](http://www.tutorialspoint.com/software_engineering/software_development_life_cycle.htm)
++   Wikipedia [link](https://en.wikipedia.org/wiki/Software_development_process)
 
 
 ##  Good Practices & Bad Practices :        
