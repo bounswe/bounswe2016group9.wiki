@@ -8,7 +8,7 @@
 - [Teamwork at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#teamwork-at-software-development)
 - [Communication at Software Development](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#communication-at-software-development)
 - [Software Development Life Cycle](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#software-development-life-cycle)
-- [Good Practices & Bad Practices](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#good-practices--bad-practices)
+- [Good Practices & Bad Practices](https://github.com/bounswe/bounswe2016group9/wiki/Homework%202#good-practices--bad-practices-)
 
 ##What is Scrum?
 **Scrum** is a methodology that widely used in software development. The aims of Scrum are reducing complexity about a project and make development process easier. First of all, people in development group holds different roles like **Scrum Master**  and **Product Owner**. Generally there are four processes in a usual Scrum scheme; **product backlog, sprint backlog, sprint and scrum meetings.**
@@ -47,7 +47,7 @@ Once everyone at the team is mature and human enough to say these words and resp
 
 ##Toyota Production System 
 [Link to video] (https://www.youtube.com/watch?v=kce2L23yLcw)
-Toyota Motor Corporation, which is a Japanese automotive manufacturer, is the 13th-largest company in the world by revenue.[(Reference Link)] (https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue)
+Toyota Motor Corporation, which is a Japanese automotive manufacturer, is the 13th-largest company in the world by revenue.([Reference Link] (https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue))
 The specific way of Toyota's manufacturing system namely TPS(Toyota Production System) shows us how to produce high quality products. The TPS was created to benefit customers , employees and products. TPS contains 5 core values: 
 +    Genchi Genbutsu
 +    Kaizen 
@@ -155,10 +155,10 @@ Decide as a team how to handle conflicts.
 Moreover, there is a enjoyable and instructive [video about teamwork](https://www.youtube.com/watch?v=Pxf6EtskpRs).
 
 References:
-+    [why is teamwork](http://www.the-happy-manager.com/articles/why-is-teamwork-important/)
-+    [characteristics effective teamwork](http://smallbusiness.chron.com/characteristics-effective-teamwork-691.html)
-+    [effective teamwork](http://smallbusiness.chron.com/teamwork-effective-694.html)
-+    [keys teamwork](http://smallbusiness.chron.com/keys-teamwork-34398.html)
++    [Why is Teamwork Important?](http://www.the-happy-manager.com/articles/why-is-teamwork-important/)
++    [Characteristics Effective Teamwork](http://smallbusiness.chron.com/characteristics-effective-teamwork-691.html)
++    [Effective Teamwork](http://smallbusiness.chron.com/teamwork-effective-694.html)
++    [The Keys to Teamwork](http://smallbusiness.chron.com/keys-teamwork-34398.html)
 
 
 ##Communication at Software Development
@@ -191,8 +191,8 @@ Model Name | Diagram
 **Big Bang Model** | ![bigbang](http://www.tutorialspoint.com/software_engineering/images/sdlc_bigbang.png)
 
 ####References:
-http://www.tutorialspoint.com/software_engineering/software_development_life_cycle.htm
-https://en.wikipedia.org/wiki/Software_development_process
+Diagrams [from](http://www.tutorialspoint.com/software_engineering/software_development_life_cycle.htm)
+Wikipedia [link](https://en.wikipedia.org/wiki/Software_development_process)
 
 
 ##  Good Practices & Bad Practices :        
