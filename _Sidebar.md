@@ -18,7 +18,7 @@
 
 +    [Week 1 Meeting - 02/16/16 ] (Meeting 1) 
 +    [Week 2 Meeting - 02/22/16 ] (Meeting 2) 
-
++    [Week 3 Meeting - 03/04/16 ] (Meeting3) 
 ##Documents
 
 +    [Homework 2] (Homework 2)
