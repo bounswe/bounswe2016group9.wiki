@@ -19,7 +19,7 @@
 ## Meeting Objectives
 ---
 + Discussion about Crowdsourcing Platforms     
-+ Surfing on some pages like ** Quora, Twitter, Ekşiduyuru, Banjo, Medium, Stackoverflow ** similar to our application regarding features such as localization, tagging
++ Surfing on some pages like **Quora, Twitter, Ekşiduyuru, Banjo, Medium, Stackoverflow** similar to our application regarding features such as localization, tagging
 + Gathering information about themes and user stories
 + Review of the last lecture       
 + Comments about potential themes and user stories for our project 
