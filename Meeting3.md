@@ -1,16 +1,29 @@
-+ Discussion about Crowdsourcing Platforms
-+ Surfing on some pages like Quora, Twitter, EkşiDuyuru similar to our application regarding features such as localization, tagging     
-+ Comments about potential themes and user stories   
-+ Contribute information    
-+ Ask questions    
-+ Answer questions    
-+ Rate contributions in terms of accuracy    
-+ Emotional reaction     
-+ Clarity     
-+ Semantic tag content     
-+ Summarize and relate content    
-+ Follow topics and people.     
-+ Semantic search      
-+ Subject tracking     
-+ Recommendation (users and content) are critical functionality that enables people interested in a topic to contribute and expand their knowledge through collaborative content.       
-+ People, locations, and concepts are particularly important to get your mind around topics. So, they must be especially visible when presented. For locations, people should be able to see locations on the map.   
+####
+---
++ Discussion about Crowdsourcing Platforms     
++ Surfing on some pages like ** Quora, Twitter, Ekşiduyuru, Banjo, Medium, Stackoverflow ** similar to our application regarding features such as localization, tagging
++ Gathering information about themes and user stories
++ Review of the last lecture       
++ Comments about potential themes and user stories for our project 
+
+#### What will be done ? 
+---
++ User stories, themes and acceptance criteria of user stories for the following topics will be handled until Monday's meeting.     
+ * Contribute information - Mehmet Doğan & Ömer Faruk Tayfur    
+ * Ask questions - Işıl Kurt & Haluk Aydın    
+ * Answer questions - Seha Yiğit Güryol & Işıl Kurt     
+ * Rate contributions - Ali Kireçligöl & Abdulmenaf Kasap
+ * Semantic tag content - Ali Kireçligöl & Ömer Faruk Tayfur
+ * Summarize and relate content - Mehmet Doğan & Abdulmenaf Kasap
+ * Follow topics and people - Seha Yiğit Güryol & Haluk Aydın
+ * Semantic search  - Ali Kireçligöl & Ömer Faruk Tayfur    
+ * Subject tracking - Ali Kireçligöl & Mehmet Doğan  
+ * Recommendation  - Işıl Kurt & Abdulmenaf Kasap
+ * Specification of time feed according to location, followed people and interests - Seha Yiğit Güryol & Haluk Aydın
+
++ To prepare wiki page about Crowdsourcing platforms     
+ * Mehmet Doğan    
++ Compare our platform with existing crowdsourcing platforms
+ * Ömer Faruk Tayfur  
++ How to write theme & user stories
+ * Işıl Kurt 
