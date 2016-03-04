@@ -16,16 +16,14 @@
 +    Seha Yiğit Güryol
 +    Mehmet Doğan
 
-## Meeting Objectives
----
-+ Discussion about Crowdsourcing Platforms     
-+ Surfing on some pages like **Quora, Twitter, Ekşiduyuru, Banjo, Medium, Stackoverflow** similar to our application regarding features such as localization, tagging
+## Meeting Objectives 
++    Discussion about Crowdsourcing Platforms     
++    Surfing on some pages like **Quora, Twitter, Ekşiduyuru, Banjo, Medium, Stackoverflow** similar to our application regarding features such as localization, tagging
 + Gathering information about themes and user stories
 + Review of the last lecture       
 + Comments about potential themes and user stories for our project 
 
 ## What will be done ? 
----
 + User stories, themes and acceptance criteria of user stories for the following topics will be handled until Monday's meeting.     
  * Contribute information - Mehmet Doğan & Ömer Faruk Tayfur    
  * Ask questions - Işıl Kurt & Haluk Aydın    
@@ -38,10 +36,9 @@
  * Subject tracking - Ali Kireçligöl & Mehmet Doğan  
  * Recommendation  - Işıl Kurt & Abdulmenaf Kasap
  * Specification of time feed according to location, followed people and interests - Seha Yiğit Güryol & Haluk Aydın
-
-+ To prepare wiki page about Crowdsourcing platforms     
++    To prepare wiki page about Crowdsourcing platforms 
  * Mehmet Doğan    
-+ Compare our platform with existing crowdsourcing platforms
++    Compare our platform with existing crowdsourcing platforms
  * Ömer Faruk Tayfur  
-+ How to write theme & user stories
++    How to write theme & user stories
  * Işıl Kurt 
