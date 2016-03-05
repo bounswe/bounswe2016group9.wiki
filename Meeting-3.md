@@ -1,4 +1,4 @@
-####The time and Location for this meeting was decided via Issue System
+####The time and Location for this meeting was decided via Telegram
 
 **Time  :** 04/03/16 - Friday, 7:15-8:45 pm     
    
