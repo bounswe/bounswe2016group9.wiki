@@ -15,4 +15,4 @@ We are the team of CMPE Junior students who come together to develop a project f
 ## Meetings
 +    [Week 1 Meeting - 02/16/16 Tuesday ETA/B] (Meeting 1) 
 +    [Week 2 Meeting - 02/22/16 Tuesday BM-Çatı] (Meeting 2) 
-+    [Week 2 Meeting - 03/04/16 Friday BM-Çatı] (Meeting 3) 
++    [Week 3 Meeting - 03/04/16 Friday BM-Çatı] (Meeting 3) 
