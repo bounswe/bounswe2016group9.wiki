@@ -24,7 +24,7 @@
 + Comments about potential themes and user stories for our project 
 
 ## What will be done ? 
-+ User stories, themes and acceptance criteria of user stories for the following topics will be handled until Monday's meeting.     
++ User stories, themes and acceptance criteria of user stories for the following topics will be handled until Monday Meeting (07.03.2016)
  * Contribute information - Mehmet Doğan & Ömer Faruk Tayfur    
  * Ask questions - Işıl Kurt & Haluk Aydın    
  * Answer questions - Seha Yiğit Güryol & Işıl Kurt     
