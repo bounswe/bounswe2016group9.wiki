@@ -12,7 +12,7 @@
 
 +    [Git Versioning System] (Git Versioning System)
 +    [Issue System] (https://guides.github.com/features/issues)
-
++    [Crowdsourcing] (Crowdsourcing)
 
 ##Meetings
 
