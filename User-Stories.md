@@ -25,6 +25,7 @@
 
 * As an admin, I want to close or delete one of the same questions so that it may increases the potential of achieving correct answer.
 * As a user, I want to search questions that have asked previously so that I may achieve answer quickly and I don't double same question.
+ * The answers having higher rating should be at the top of the recommendation list.  
 * As a user, I want to mark my question as a solved if I found an answer of my question so that other users don't waste time to answer. 
 * As an admin, I want a tutorial that help users to learn how to ask a question and to give an answer, so that questions and answers may be more clearly and useful.
 * As a user, I want to classify my question as urgent, comprehensive collective so that users that answer my question know my expectations from answers.
@@ -33,6 +34,7 @@
 ##Answer Question
 
 * As a user, I want to answer pre-asked questions, so that I could share my information about these questions and help people to understand specific topics.
+ * The questions having no accepted answer should have higher priority.
 * As a user, I want to comment on answers or other posts, so I that can critique about them and increase the user experience of the website.
 *  As a user, I want to mark the answer that helps me to solve my question so that the solution is clearly seen by users.
 * As a user, I want to improve an answer if it isn't sufficient or correctly completely so that users may benefit more efficiently.
