@@ -1,6 +1,6 @@
 ####The time and Location for this meeting was decided via Telegram
 
-**Time  :** 08/03/16 - Friday, 6:15-9:45 pm     
+**Time  :** 08/03/16 - Tuesday, 6:15 pm - 09/03/16 - Wednesday, 0:00 am     
    
 **Location :** BM-Çatı    
    
