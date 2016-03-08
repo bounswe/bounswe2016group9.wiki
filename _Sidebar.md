@@ -17,6 +17,7 @@
 +    [Git Versioning System] (Git Versioning System)
 +    [Issue System] (https://guides.github.com/features/issues)
 +    [Crowdsourcing] (Crowdsourcing)
++    [How to Write User Stories] (UserStoryWriting)
 
 ##Meetings
 
