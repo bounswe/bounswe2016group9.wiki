@@ -17,7 +17,7 @@ Famous Example: Wikipedia. Instead of Wikipedia creating an encyclopedia on thei
 #Similar Applications
 
 ###**REDDIT** 
-<img src="http://www.wired.com/wp-content/uploads/2015/07/reddit-alien-red.jpg" width="150">
+<a href="facebook.com" < img src="http://www.wired.com/wp-content/uploads/2015/07/reddit-alien-red.jpg" width="150"> >
 
 ####Description:
 A crowdsourcing web page and application for new and popular stories, links, discussions, questions, and media on internet. 
