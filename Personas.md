@@ -27,3 +27,12 @@ John M'bamba is an African computer programmer, entrepreneur, writer, and Intern
 ![](http://galeri2.uludagsozluk.com/331/macerac%C4%B1-program%C4%B1ndaki-adam_444926.jpg) 
                 
 Şemsetting Göbekli is a Turkish gourmet. He is 32 years old. He makes a TV porgram about regional cuisines. Only thing   that he can do is eating and commenting about meals. He has tasted almost all kind of meals in Turkey.He is now looking for other countries that have rich cuisines. He is planning to search for countries to travel and rate the regions of Turkey according to their cuisines. 
+
+
+##Pelin Sağduyu: A Women Rights Activist
+
+![](http://d.aktifhaber.com/news/869811.jpg) 
+
+Pelin is 21 years old currently studying at Sociology department at Boğaziçi University. She is a human rights activist, especially on women's right. She wants to be informed about all women rights violation around Turkey, so that she can create a campaign against these incidents and build awareness. Moreover, she can join current discussions about human rights and contribute in order to  turn heads this topic.
+
+  
