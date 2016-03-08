@@ -4,7 +4,7 @@
    
 **Location :** BM-Çatı    
    
-**Subject:**  The discussion about the fundamentals of our project
+**Subject:**  Putting together the user stories, themes and editing the wikipage
      
 **Participants**    
 ---
