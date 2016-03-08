@@ -10,4 +10,9 @@
 
 He is 18 years old salesperson. He is known with his impressive property of questioning. He even answers the question with a question. He would be glad to use a platform where he could ask infinitely many questions and making people think. He sells religious materials. He wants the reach the knowledge of the location where religion is popular, so that his sales would increase.
 
+## Ceren Dilekçi : A Teacher
+
+![](http://www.egitimbulten.com/wp-content/uploads/2012-eylul-ogretmen-atamalari-300x300.jpg)
+
+She is 27 years old. She is a young teacher. She spends her time with her students and researcing some source about her busy. She want to develop herself about child development and training.She want to find source related to her busy and help to children by searcing article or videos about children and training.She want share these with their friends to improve consciousness. She also , as a typical user, want to be informed trend topics or news without wasting her time. 
 
