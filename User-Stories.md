@@ -1,7 +1,7 @@
 ##Login
 
 * As a new user, I want to open an account so that I can get some followers, contribute to topics and get informed about what's going on around me. 
- * The username is unique.
+ * The username must be unique.
  * The mail-address can be bounded to just one account.
  * The number of followers is set to zero.
 * As a typical user, I want to either get my old password or change it in case I forget it, so that I can login again. 
@@ -24,11 +24,12 @@
 ##Ask Question
 
 * As an admin, I want to close or delete one of the same questions so that it may increases the potential of achieving correct answer.
+ * Verify that a reference link of related question has given to closed question.
 * As a user, I want to search questions that have asked previously so that I may achieve answer quickly and I don't double same question.
  * The answers having higher rating should be at the top of the recommendation list.  
 * As a user, I want to mark my question as a solved if I found an answer of my question so that other users don't waste time to answer. 
 * As an admin, I want a tutorial that help users to learn how to ask a question and to give an answer, so that questions and answers may be more clearly and useful.
-* As a user, I want to classify my question as urgent, comprehensive collective so that users that answer my question know my expectations from answers.
+* As a user, I want to classify my question as urgent or comprehensive collective so that users that answer my question know my expectations from answers.
 * As a user, I want to add a media or a picture to question or answer so that questions and answers may be understood more clearly.
 
 ##Answer Question
@@ -37,19 +38,21 @@
  * The questions having no accepted answer should have higher priority.
 * As a user, I want to comment on answers or other posts, so I that can critique about them and increase the user experience of the website.
 *  As a user, I want to mark the answer that helps me to solve my question so that the solution is clearly seen by users.
+ * Verify that user is selected close option.
 * As a user, I want to improve an answer if it isn't sufficient or correctly completely so that users may benefit more efficiently.
+ * Verify that user is stated why he/she updating answer (i.e typo, insufficent information).
 * As a user, I want to see answers with regard to their votes so that I may see considerable answers with priority.
+
 
 ##Rate Contribution
 
 * As a user, I want to rate answers to my questions so that other users having the same questions with me can find solutions for thir problems faster. 
- * Verify that user can rate answers in point of zero to five.
-* As a user, I want to rate tags in order to state the quality of inforation included in those tags.
-* As a user, I want to comment about information that can make a conribution better. 
-* As a user, I want to rate important subjects in the current time so that everyone can easily reach the popular subjects 
+ * Verify that user can rate answers in the range of zero to five.
+* As a user, I want to rate tags so that the quality of information included in those tags is ensured.
+* As a user, I want to rate important subjects in the current time so that everyone can easily reach the popular subjects. 
 * As a user, I want to rate emergent subjects so that I have a quick action on it.
-* As a user, I want to rate events so I can meet my friends who attend the same events with me.
-* As a user, I want to report topics or content so that inappropriate contents are be removed.
+* As a user, I want to rate events, so that I can meet my friends who attend the same events with me.
+* As a user, I want to report topics or content, so that inappropriate contents can be removed.
  * Verify that user is stated his/her purpose of report.
 * As a user, I want to express my emotions about a post, so that others can understand people's feelings about a post and have a brief opinion.
  * Verify that user is selected his/her feelings in a given list (i.e. sad, frustrated, happy). 
@@ -57,13 +60,15 @@
 
 ##Semantic Tag Content
 
-* As an admin, I want to manage tags accorrding to whether the content is related to those tags.
-* As a user, I want to add tags to the entry I provide.
-* As a user, I want to add and change tags to a content.
+* As an admin, I want to manage tags, so that according to whether the content is related to those tags or not.
+* As a user, I want to add tags to the entry I provide, so that other people could reach my entry easily.
+* As a user, I want to add and change tags of a content, so that the posts can be related to more accurate meaning .
  * The user must read the content. 
  * The user must have a higher rating than the creator of the tag.
-* As a user, I want to get notification about the tag I am interested when a new post is added.  
-* As a user I want to see a gallery consisting of photos about a sapecial tag. 
+* As a user, I want to get notification about the tag I am interested when a new post is added, so that if I want a quick information about a specific topic.
+  * Verify that user is enabled notification.
+  * Verify that user is selected interested tags.
+* As a user I want to see a gallery consisting of photos about a special tag, so that I could get brief information about the tag. 
 
 ##Follow Topics And People
 
