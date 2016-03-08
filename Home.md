@@ -19,6 +19,7 @@ We are the team of CMPE Junior students who come together to develop a project f
 
 ## Assignment 2
 
++    [Project Description] (Project Description)
 +    [Themes] (Themes)
 +    [User Stories and Acceptance Criterias] (User Stories and Acceptance Criterias)
 +    [Personas] (Personas)
