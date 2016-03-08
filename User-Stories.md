@@ -63,9 +63,8 @@
 ##Follow Topics And People
 
 * As a user, I want to follow people, so I that could reach their posts easily and I could learn more information from them.
-
 * As a user, I want to recommend about the subjects that I have an expertise on it.
-  *User should have commented on those subjects before.
+ * User should have commented on those subjects before.
 * As a user , I want to have recommended topics according to my personal information and interests so that I could spend my time efficiently.
 * As a user, I want to see news and trend topics on my timeline as a recommendation
 so that these may be interested me.
