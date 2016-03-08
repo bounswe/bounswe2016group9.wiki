@@ -43,12 +43,17 @@
 ##Rate Contribution
 
 * As a user, I want to rate answers to my questions so that other users having the same questions with me can find solutions for thir problems faster. 
+ * Verify that user can rate answers in point of zero to five.
 * As a user, I want to rate tags in order to state the quality of inforation included in those tags.
 * As a user, I want to comment about information that can make a conribution better. 
 * As a user, I want to rate important subjects in the current time so that everyone can easily reach the popular subjects 
 * As a user, I want to rate emergent subjects so that I have a quick action on it.
 * As a user, I want to rate events so I can meet my friends who attend the same events with me.
 * As a user, I want to report topics or content so that inappropriate contents are be removed.
+ * Verify that user is stated his/her purpose of report.
+* As a user, I want to express my emotions about a post, so that others can understand people's feelings about a post and have a brief opinion.
+ * Verify that user is selected his/her feelings in a given list (i.e. sad, frustrated, happy). 
+
 
 ##Semantic Tag Content
 
