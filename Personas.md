@@ -18,6 +18,6 @@ She is 27 years old. She is a young teacher. She spends her time with her studen
 
 ##John M'bamba: A hacker 
 
-![](http://static3.businessinsider.com/image/554ce87e69bedd9438d97cdd-480/happy-programmer-work.jpg)
+![](http://arttechz.com/newsandtips/wp-content/uploads/2014/07/moron-nerd-hacker-300x2181.jpg)
 
 John M'bamba is an African computer programmer, entrepreneur, writer, and Internet hacktivist. He is 27 years old. He works as a freelancer. He is experienced in web-design and wants to follow daily advances in web programming languages. He travels so much in his leisure time. He has experienced that some comments on websites like tripadvisor are highly dependent to the tourism firms. So he wants to have objective comments about where to go, where to stay.  
