@@ -86,6 +86,8 @@ so that these may be interested me.
 
 * As a typical user, I want to get list of all of my contributions in website, so that I could see my past posts, answers and questions and when I want to reach one of them I could retrieve easily.
 * As a typical user, I want to personalize my profile, so that I could represent myself more accurately.
+ * Verify that user has a profile picture.
+ * Verify that user can change his/her information besides the username.
 * As a typical user, I want to see other's profile in order to learn their contributions, personality and ratings, so that I could understand whether a user's entries are reliable or not
 * As a typical user, I want to be introduced how the application is used when I signed up, so that I could be able to use all features of the application..
 * As a typical user, I want to be able to like or share relations about topics, so that It could be seen by my friends. 
@@ -107,6 +109,7 @@ so that these may be interested me.
 ##Specification Of Time Feed According To Location , Followed People And Interest
 
 * As a user, I want to see recent posts nearby in my time feed , so I that could learn interests and topics that people talk around me.
+ * Verify that location information is enabled.
 * As a user, I want to specify my time feed according to my interest (i.e. photography, economy) , so I that could get more specific information related with my hobbies and enjoy with them.
 * As a user, I want to search posts in a specific location, so I that could learn which events recently happened and thoughts of people who are living there.
  * The user should use his gps or state his location manually on application.
@@ -114,5 +117,6 @@ so that these may be interested me.
  * The user must state his location.
  * Also, he must check that option on his profile page.
 * As a university student, I want the topics related to my college have priority, so that I could follow the social agenda of the college. 
+ * Verify that user is selected his/her university.
 
 
