@@ -16,3 +16,8 @@ He is 18 years old salesperson. He is known with his impressive property of ques
 
 She is 27 years old. She is a young teacher. She spends her time with her students and researcing some source about her busy. She want to develop herself about child development and training.She want to find source related to her busy and help to children by searcing article or videos about children and training.She want share these with their friends to improve consciousness. She also , as a typical user, want to be informed trend topics or news without wasting her time. 
 
+##John M'bamba: A hacker 
+
+![](http://static3.businessinsider.com/image/554ce87e69bedd9438d97cdd-480/happy-programmer-work.jpg)
+
+John M'bamba is an African computer programmer, entrepreneur, writer, and Internet hacktivist. He is 27 years old. He works as a freelancer. He is experienced in web-design and wants to follow daily advances in web programming languages. He travels so much in his leisure time. He has experienced that some comments on websites like tripadvisor are highly dependent to the tourism firms. So he wants to have objective comments about where to go, where to stay.  
