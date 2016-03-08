@@ -17,13 +17,17 @@
 +    Mehmet Doğan
 
 ## Meeting Objectives 
-+    Discussion about Crowdsourcing Platforms     
-+    Surfing on some pages like **Quora, Twitter, Ekşiduyuru, Banjo, Medium, Stackoverflow** similar to our application regarding features such as localization, tagging
-+ Gathering information about themes and user stories
-+ Review of the last lecture       
-+ Comments about potential themes and user stories for our project 
++    Gathering themes and user stories that each member wrote together. 
++    Discussion about acceptance criterias and user stories.        
++    Editing wikipage of the group.
++    Compare our product with similar applicatins.
++    Discuss the possible features of our project
++    
 
 ## What will be done ? 
+
++    Each member should think a possible name for project
++    Each member should think about possible features.
 
 
  
