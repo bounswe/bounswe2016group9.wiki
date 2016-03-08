@@ -14,32 +14,6 @@ Clear instructions are essential in crowdsourcing. You could potentially be sear
 
 Famous Example: Wikipedia. Instead of Wikipedia creating an encyclopedia on their own, hiring writers and editors, they gave a crowd the ability to create the information on their own. The result? The most comprehensive encyclopedia this world has ever seen.
 
-
-####Different Types of Crowdsourcing
-
-#####Crowdsource Design
-
-If you’re looking for a logo design, you can tell a crowd of designers what you want, how much you will pay, and your deadline. All interested designers will create a finished design specifically for you. You’ll receive 50-300+ different finished logo designs, and you can keep whichever design you like the best. By doing design this way, crowdsourcing actually increases the quality & decreases the price, compared to online freelancing.
-
-
-#####Crowdfunding
-
-Crowdfunding involves asking a crowd of people to donate money to your project. For example, if you want to raise $10,000 to pay for studio time to record a new CD, crowdfunding can help you raise that money.. You find a crowdfunding platform, set the goal amount, deadline, and any rewards offered to donors. You must raise 100% of your goal before the deadline, or all the donations are returned to the donors. 
-
-
-
-#####Microtasks
-
-Microtasking involves breaking work up into tiny tasks and sending the work to a crowd of people. If you have 1,000 photos on your website that need captions, you can ask 1,000 individual people to each add a caption to one photo. Break up the work and decide the payment for each completed task . With microtasking, you can expect to see results within minutes. Microtasking can involve tasks such as scanning images, proofreading, database correction and transcribing audio files.
-
-Work is done faster, cheaper, and usually with less errors (when validation systems are in place). Additionally, microtasks can often be performed by people in less fortunate countries, including those with SMS capabilities but without computers. Read more about microtasks or browse microtasks sites.
-
-#####Open Innovation
-
-If you are unsure of where to begin with an idea for a business opportunity, whether it’s product design or perhaps a marketing firm, crowdsourcing can help through open innovation. Open innovation allows people from all aspects of business such as investors, designers, inventors, and marketers to collaborate into a functional profit making reality. This can be done either through a dedicated web platform to gain outside perspective, or used with only internal employees.
-
-Open innovation brings together people from different parts of the world and different sectors of business to work together on a project. This is effectively a collection of different fields and levels of expertise that would not otherwise be available to any budding entrepreneur. It also elevates previously considered uninvolved parties, such as investors, to roll up their sleeves and impart their knowledge, essentially becoming more than just a cash cow.
-
 ##Similar Applications
 
 ###**REDDIT**
