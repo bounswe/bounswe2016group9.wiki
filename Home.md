@@ -21,6 +21,6 @@ We are the team of CMPE Junior students who come together to develop a project f
 
 +    [Project Description] (Project Description)
 +    [Themes] (Themes)
-+    [User Stories and Acceptance Criterias] (User Stories and Acceptance Criterias)
++    [User Stories and Acceptance Criterias] (User Stories)
 +    [Personas] (Personas)
 +    [Domain Analysis] (Domain Analysis)
