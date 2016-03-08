@@ -52,8 +52,9 @@
 
 * As an admin, I want to manage tags accorrding to whether the content is related to those tags.
 * As a user, I want to add tags to the entry I provide.
-* As an admin I do not want the users ,who did not read the content, to change the tag of the content. 
-* As an admin, I do not want users ,who has less rating than the creator of tag, to change the tag.
+* As a user, I want to add and change tags to a content.
+ * The user must read the content. 
+ * The user must have a higher rating than the creator of the tag.
 * As a user, I want to get notification about the tag I am interested when a new post is added.  
 * As a user I want to see a gallery consisting of photos about a sapecial tag. 
 
@@ -96,14 +97,16 @@ so that these may be interested me.
 * As a user, I want to search the contributions by a specific user. 
 * As an administrator, I want to be able to record the users' trace all the way around topics, so that by providing related topics I could make user spend more time on the applicaiton. 
 
-##Timeline
 
 ##Specification Of Time Feed According To Location , Followed People And Interest
 
 * As a user, I want to see recent posts nearby in my time feed , so I that could learn interests and topics that people talk around me.
 * As a user, I want to specify my time feed according to my interest (i.e. photography, economy) , so I that could get more specific information related with my hobbies and enjoy with them.
 * As a user, I want to search posts in a specific location, so I that could learn which events recently happened and thoughts of people who are living there.
+ * The user should use his gps or state his location manually on application.
 * As a user, I want to get notification about recent crucial events around me (like a terrorist attack or an earthquake), so that from these notifications I’d be informed possible threats and I could take precautions about that event.
+ * The user must state his location.
+ * Also, he must check that option on his profile page.
 * As a university student, I want the topics related to my college have priority, so that I could follow the social agenda of the college. 
 
 
