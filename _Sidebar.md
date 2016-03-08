@@ -10,7 +10,7 @@
 
 ##Project
 
-+    [Project Description] (ProjectDescription)
++    [Project Description] (Project Description)
 
 ##Tutorials
 
