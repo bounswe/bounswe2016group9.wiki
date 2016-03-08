@@ -1,0 +1,114 @@
+##Login
+
+* As a new user, I want to open an +  ACcount so that I can get some followers, contribute to topics and get informed about what's going on around me. 
++  AC: Unique username and e-mail address
+* As a typical user, I want to either get my old password or change it in case I forget it, so that I can login again. 
++  AC: The user should remember his/her username or e-mail address.
+* As a typical user, I want to set a new password, so that no one else can enter with my user name. 
++  AC: User must know his/her username and the password must be at least 8 char long and include at least one uppercase letter.
+
+##Contribution To Subject
+
+* As a typical user, I want to be able to create a topic and relate it to earlier topics so that one can go from one topic to another related one.
+* As a typical user, I want to create a discussion topic so that people can exchange information and experience about it.
+ +  AC: Has the same discussion topic created before?
+*As a typical user, I want to add my comments and share my knowledge about a topic so that people can learn about it.
+ +  AC: Does this comment fit the topic?
+* As an administrator, I want to approve the topics before they are posted so that I can make sure they are appropriate.
+* As a typical user, I want to be able to create a topic and relate it to earlier topics so that I provide information about it and others could relate with other topics and answer questions.
+
+##Ask Question
+
+* As an admin, I want to close or delete one of the same questions so that it may increases the potantial of +  AChieving correct answer.
+* As a user, I want to search questions that have asked previously so that I may +  AChieve answer quickly and I don't double same question.
+* As a user, I want to mark my question as a solved if I found an answer of my question so that other users don't waste time to answer. 
+* As an admin, I want a tutorial that help users to learn how to ask a question and to give an answer, so that questions and answers may be more clearly and useful.
+* As a user, I want to classify my question as urgent, comprehensive collective so that users that answer my question know my expectations from answers.
+* As a user, I want to add a media or a picture to question or answer so that questions and answers may be understood more clearly.
+
+##Answer Question
+
+* As a user, I want to answer pre-asked questions, so that I could share my information about these questions and help people to understand specific topics.
+* As a user, I want to comment on answers or other posts, so I that can critique about them and increase the user experience of the website.
+*  As a user, I want to mark the answer that helps me to solve my question so that the solution is clearly seen by users.
+* As a user, I want to improve an answer if it isn't sufficient or correctly completely so that users may benefit more efficiently.
+* As a user, I want to see answers with regard to their votes so that I may see considerable answers with priority.
+
+##Rate Contribution
+
+* As a user, I want to rate answers to my questions so that other users having the same questions with me can find solutions for thir problems faster. 
+* As a user, I want to rate tags in order to state the quality of inforation included in those tags.
+* As a user, I want to comment about information that can make a conribution better. 
+* As a user, I want to rate important subjects in the current time so that everyone can easily re+  ACh the popular subjects 
+* As a user, I want to rate emergent subjects so that I have a quick +  ACtion on it.
+* As a user, I want to rate events so I can meet my friends who attend the same events with me.
+* As a user, I want to report topics or content so that inappropriate contents are be removed.
+
+##Semantic Tag Content
+
+* As an admin, I want to manage tags +  ACcorrding to whether the content is related to those tags.
+* As a user, I want to add tags to the entry I provide.
+* As an admin I do not want the users ,who did not read the content, to change the tag of the content. 
+* As an admin, I do not want users ,who has less rating than the creator of tag, to change the tag.
+* As a user, I want to get notification about the tag I am interested when a new post is added.  
+* As a user I want to see a gallery consisting of photos about a sapecial tag. 
+
+##Follow Topics And People
+
+* As a user, I want to follow people, so I that could re+  ACh their posts easily and I could learn more information from them.
+
+##Recommendation
+
+* As a user, I want to recommend about the subjects that I have an expertise on it.
+* As a user , I want to have recommended topics +  ACcording to my personal information and interests so that I could spend my time efficiently.
+* As a user, I want to see news and trend topics on my timeline as a recommendation
+so that these may be interested me.
+
+##Summarize and Relate Content
+
+* As a user, I want to re+  ACh the contents of the topics in a quick way so I can use my time efficiently.
+* As a user, I want to read related contents about the subject to have opinions of people who are professional and popular about the subject.
+* As an administrator, I want that the content of topics could be previewed by guests, so that they could register to read completely and related topics.
+
+##Subject Tr+  ACking
+
+* As an admin I want to collect the related contents in a group.
+* As a user I want to see the other realted topics included in the same subject
+* As an admin I want to provide a content under mulitple subjects since it can be related more than one subjects.
+* As a subject creator, I want to see the statistics of the topic I created, so that I could have detailed research about the topic if it's seen or shared by hundreds of people.
+
+##Profil Page
+
+* As a typical user, I want to get list of all of my contributions in website, so that I could see my past posts, answers and questions and when I want to re+  ACh one of them I could retrieve easily.
+* As a typical user, I want to personalize my profile, so that I could represent myself more +  ACcurately.
+* As a typical user, I want to see other's profile in order to learn their contributions, personality and ratings, so that I could understand whether a user's entries are reliable or not
+* As a typical user, I want to be introduced how the application is used when I signed up, so that I could be able to use all features of the application..
+* As a typical user, I want to be able to like or share relations about topics, so that It could be seen by my friends. 
+
+##Search Topics And Users
+
+* As a user, I do not want to see the content that is not similar to topic I was looking for.
+* As a user, I want to see recomendations that I can interseted.
+* As a user, I want to +  ACcess contents with tags so that i can find information about the topic I am studying.  
+* As a user I want the applicatinon to check spelling of the word while i am searching.
+* As a user, I want to search the contributions by a specific user. 
+* As an administrator, I want to be able to record the users' tr+  ACe all the way around topics, so that by providing related topics I could make user spend more time on the applicaiton. 
+
+##Timeline
+
+##Specification Of Time Feed +  ACcording To Location , Followed People And Interest
+
+* As a user, I want to see recent posts nearby in my time feed , so I that could learn interests and topics that people talk around me.
+* As a user, I want to specify my time feed +  ACcording to my interest (i.e. photography, economy) , so I that could get more specific information related with my hobbies and enjoy with them.
+* As a user, I want to search posts in a specific location, so I that could learn which events recently happened and thoughts of people who are living there.
+* As a user, I want to get notification about recent crucial events around me (like a terrorist att+  ACk or an earthquake), so that from these notifications I’d be informed possible threats and I could take precautions about that event.
+* As a university student, I want the topics related to my college have priority, so that I could follow the social agenda of the college. 
+
+##Responsive Design 
+
+
+
+
+
+
+
