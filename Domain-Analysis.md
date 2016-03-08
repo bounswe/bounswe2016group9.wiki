@@ -16,7 +16,8 @@ Famous Example: Wikipedia. Instead of Wikipedia creating an encyclopedia on thei
 
 ##Similar Applications
 
-###**REDDIT**
+###**REDDIT** 
+<img src="http://www.wired.com/wp-content/uploads/2015/07/reddit-alien-red.jpg" width="150">
 
 ####Description:
 A crowdsourcing web page and application for new and popular stories, links, discussions, questions, and media on internet. 
@@ -26,10 +27,11 @@ A crowdsourcing web page and application for new and popular stories, links, dis
 * Users can vote a post and determine where that post is going to appear on the website or in the application.
 * Made up of individual communities which are called subreddits.
 
-####Differences and 'Why Our Project'
+####Differences and 'Why You Need Our Project'
 Regarding the above features this application may look similar to ours. However, in our application we will have a stronger connection or say annotation between related posts. In our application one will also be able to see locations related to posts on the map.
 
 ###**QUORA**
+<img src="https://pbs.twimg.com/profile_images/615648367943651328/51pM5n5v.png" width="150">
 
 ####Description:
 Quora is a question-and-answer based website where people who have knowledge about a topic are connected to those who need it.
@@ -39,10 +41,11 @@ Quora is a question-and-answer based website where people who have knowledge abo
 * Users can rate the posts
 * Follow-up questions and comments 
 
-####Differences and 'Why Our Project'
+####Differences and 'Why You Need Our Project'
 This website is mainly focused on question and answer, whereas in our application one can post anything without waiting for an answer. Again we also have a strong connection between related topics, links, discussions etc. Location issue is another aspect that would make our project unique.
 
-###**Facebook**
+###**FACEBOOK**
+<img src="https://www.facebook.com/images/fb_icon_325x325.png" width="150">
 
 ####Description:
 
@@ -54,8 +57,29 @@ Facebook is a social networking website that allows registered users to create p
 * Allows you to check is there any event near you or your friends are going.    
 * When someone shared photo, it locates from where it's posted.    
 
-####Differences and 'Why Our Project'
+####Differences and 'Why You Need Our Project'
 
 * By moving among relations, users can have deep analysis about a topic.
 * User can surf through recommendations on their interests whereas timeline of facebook shows unrelated photos,events etc.
 
+
+###**WIKIPEDIA**
+<img src="http://webrazzi.com/wp-content/uploads/2012/12/wikipedia1.png" width="150">
+
+####Description:
+
+Wikipedia is a free encyclopedia that anyone can edit.
+
+####Key Features
+
+* It has users who can create, edit, discuss a topic.
+* It has a timeline which is EasyTimeline.
+* It has tutorials for beginners.
+* It shows related topics.
+* It supports media files.
+
+####Differences and 'Why You Need Our Project'
+
+* It does not have a rating system, whereas in our project users can vote and rank the posts.
+* Wikipedia has different user access levels, whereas any user has the same level.
+* Wikipedia is mostly used to share information but not for entertainment or social purposes, although our project can offer them both.
