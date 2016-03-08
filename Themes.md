@@ -12,3 +12,17 @@
 * As a typical user, I want to search for users topics so that I could reach the information I need  easily
 * As a typical user, I want to have a newsfeed, so that when I open the website, I could learn what happened around me and new posts about followed topics and people.
 * As a typical user, I want the same design for different devices so that I could use the application practically.
+
+##Features
+* Login/sign up
+* Contributing information 
+* Ask or answer question
+* Rate contribution
+* Semantig tag content
+* Follow topics and people
+* Recommendation topics
+* Profile page
+* Search for users topics interests
+* Newsfeed
+* Localization
+* Responsive Design for different
