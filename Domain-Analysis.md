@@ -17,8 +17,7 @@ Famous Example: Wikipedia. Instead of Wikipedia creating an encyclopedia on thei
 #Similar Applications
 
 ###**REDDIT** 
-<p>
-<a href="facebook.com" > < img src="http://www.wired.com/wp-content/uploads/2015/07/reddit-alien-red.jpg" width="150"> </a> </p>
+ <a href="reddit.com"> <img src="http://www.wired.com/wp-content/uploads/2015/07/reddit-alien-red.jpg" width="150"> </a>
 
 ####Description:
 A crowdsourcing web page and application for new and popular stories, links, discussions, questions, and media on internet. 
@@ -32,7 +31,7 @@ A crowdsourcing web page and application for new and popular stories, links, dis
 Regarding the above features this application may look similar to ours. However, in our application we will have a stronger connection or say annotation between related posts. In our application one will also be able to see locations related to posts on the map.
 
 ###**QUORA**
-<img src="https://pbs.twimg.com/profile_images/615648367943651328/51pM5n5v.png" width="150">
+<a href="quora.com"> <img src="https://pbs.twimg.com/profile_images/615648367943651328/51pM5n5v.png" width="150"> </a>
 
 ####Description:
 Quora is a question-and-answer based website where people who have knowledge about a topic are connected to those who need it.
@@ -46,7 +45,7 @@ Quora is a question-and-answer based website where people who have knowledge abo
 This website is mainly focused on question and answer, whereas in our application one can post anything without waiting for an answer. Again we also have a strong connection between related topics, links, discussions etc. Location issue is another aspect that would make our project unique.
 
 ###**FACEBOOK**
-<img src="https://www.facebook.com/images/fb_icon_325x325.png" width="150">
+<a href="facebook.com"> <img src="https://www.facebook.com/images/fb_icon_325x325.png" width="150"> </a>
 
 ####Description:
 
@@ -65,7 +64,7 @@ Facebook is a social networking website that allows registered users to create p
 
 
 ###**WIKIPEDIA**
-<img src="http://webrazzi.com/wp-content/uploads/2012/12/wikipedia1.png" width="150">
+<a href="https://tr.wikipedia.org/wiki/Ana_Sayfa"> <img src="http://webrazzi.com/wp-content/uploads/2012/12/wikipedia1.png" width="150"> </a>
 
 ####Description:
 
@@ -87,7 +86,7 @@ Wikipedia is a free encyclopedia that anyone can edit.
 
 
 ###**EKSISOZLUK**
-<img src="http://www.mebpersonelleri.net/images/haberler/eksi_sozluk_neden_acilmiyor_girilmiyor_kapatildi_mi_h15726.jpg" width="150">
+<a href="https://eksisozluk.com"> <img src="http://www.mebpersonelleri.net/images/haberler/eksi_sozluk_neden_acilmiyor_girilmiyor_kapatildi_mi_h15726.jpg" width="150"> </a>
 
 ####Description:
 
