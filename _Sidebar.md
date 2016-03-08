@@ -31,6 +31,7 @@
 +    [Week 2 Meeting - 02/22/16 ] (Meeting 2) 
 +    [Week 3 Meeting - 03/04/16 ] (Meeting 3)
 +    [Week 4 Meeting - 03/08/16 ] (Meeting 4)
+
 ##Documents
 
 +    [Homework 2] (Homework 2)
