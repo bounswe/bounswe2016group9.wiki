@@ -92,12 +92,16 @@ so that these may be interested me.
 
 ##Search Topics And Users
 
-* As a user, I do not want to see the content that is not similar to topic I was looking for.
-* As a user, I want to see recomendations that I can interseted.
-* As a user, I want to access contents with tags so that i can find information about the topic I am studying.  
-* As a user I want the applicatinon to check spelling of the word while i am searching.
-* As a user, I want to search the contributions by a specific user. 
-* As an administrator, I want to be able to record the users' trace all the way around topics, so that by providing related topics I could make user spend more time on the applicaiton. 
+* As a user, I want to see recommendations tab on the right sidebar so that I quickly look at the topic.
+  * After I surf on the site, check if on the sidebar related topics are seen or not
+  * Verify that the topics are relevant/irrelevant
+* As a user, I want to access contents with tags so that i can find information about the topic I am studying.
+* As a user, I want the application to check spelling of the word while i make search
+* As a user, I want to search the contributions of a specific user so that I can follow that user without trace.
+ * Verify that is it possible to search according to name.
+ * Verify that any content of others not seen.
+* As an administrator, I want to be able to record the users' trace all the way around topics, so that by providing related topics I could make user spend more time on the application.
+
 
 
 ##Specification Of Time Feed According To Location , Followed People And Interest
