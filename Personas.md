@@ -8,7 +8,7 @@
 
 ![](https://pbs.twimg.com/profile_images/662277521455599616/fRsxH6D5.jpg)
 
-He is 18 years old salesperson. He is known with his impressive property of questioning. He even answers the question with a question. He would be glad to use a platform where he could ask infinitely many questions and making people think. He sells religious materials. He wants the reach the knowledge of the location where religion is popular, so that his sales would increase.
+He is 18 years old salesperson. He is known with his impressive property of questioning. He even answers the question with a question. He would be glad to use a platform where he could ask infinitely many questions and making people think. He sells religious materials. He wants to know where religion is popular, so that his sales would increase.
 
 ## Ceren Dilekçi : A Teacher
 
