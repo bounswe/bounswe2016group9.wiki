@@ -16,14 +16,14 @@
  * Has the same discussion topic created before?
 * As a typical user, I want to add my comments and share my knowledge about a topic so that people can learn about it.
  * Comments are shown under topic
- * Comments are arranged according to occurrence time
- * 
+ * Comments are arranged according to post time
+ * If the topic is closed, user can not comment
 * As an administrator, I want to approve the topics before they are posted so that I can make sure they are appropriate.
 * As a typical user, I want to be able to create a topic and relate it to earlier topics so that I provide information about it and others could relate with other topics and answer questions.
 
 ##Ask Question
 
-* As an admin, I want to close or delete one of the same questions so that it may increases the potantial of achieving correct answer.
+* As an admin, I want to close or delete one of the same questions so that it may increases the potential of achieving correct answer.
 * As a user, I want to search questions that have asked previously so that I may achieve answer quickly and I don't double same question.
 * As a user, I want to mark my question as a solved if I found an answer of my question so that other users don't waste time to answer. 
 * As an admin, I want a tutorial that help users to learn how to ask a question and to give an answer, so that questions and answers may be more clearly and useful.
