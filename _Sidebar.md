@@ -8,6 +8,10 @@
 +    [Seha Yiğit Güryol] (Seha Yiğit)
 +    [Haluk Aydın] (Haluk Aydın)
 
+##Project
+
++    [Project Description] (ProjectDescription)
+
 ##Tutorials
 
 +    [Git Versioning System] (Git Versioning System)
