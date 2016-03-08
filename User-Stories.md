@@ -14,7 +14,7 @@
 * As a typical user, I want to be able to create a topic and relate it to earlier topics so that one can go from one topic to another related one.
 * As a typical user, I want to create a discussion topic so that people can exchange information and experience about it.
  * Has the same discussion topic created before?
-*As a typical user, I want to add my comments and share my knowledge about a topic so that people can learn about it.
+* As a typical user, I want to add my comments and share my knowledge about a topic so that people can learn about it.
  * The comments is shown under topic
  * The comments is arranged according to occurence time
 * As an administrator, I want to approve the topics before they are posted so that I can make sure they are appropriate.
