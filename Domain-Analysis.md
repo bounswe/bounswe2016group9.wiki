@@ -32,7 +32,7 @@ Regarding the above features this application may look similar to ours. However,
 ###**QUORA**
 
 ####Description:
-Quora is a question-and-answer based website where people who have knowledge about a topic are related to those who need it.
+Quora is a question-and-answer based website where people who have knowledge about a topic are connected to those who need it.
 
 ####Key Features
 * Users can contribute by asking or answering questions
@@ -41,3 +41,21 @@ Quora is a question-and-answer based website where people who have knowledge abo
 
 ####Differences and 'Why Our Project'
 This website is mainly focused on question and answer, whereas in our application one can post anything without waiting for an answer. Again we also have a strong connection between related topics, links, discussions etc. Location issue is another aspect that would make our project unique.
+
+###**Facebook**
+
+####Description:
+
+Facebook is a social networking website that allows registered users to create profiles, upload photos and video, send messages and keep in touch with friends, family and colleagues. 
+
+####Key Features
+* People can share their opinions,news,photos or locations instanly.    
+* People can follow each other, comment others' post and have conversations directly.    
+* Allows you to check is there any event near you or your friends are going.    
+* When someone shared photo, it locates from where it's posted.    
+
+####Differences and 'Why Our Project'
+
+* By moving among relations, users can have deep analysis about a topic.
+* User can surf through recommendations on their interests whereas timeline of facebook shows unrelated photos,events etc.
+
