@@ -1,11 +1,14 @@
 ##Login
 
 * As a new user, I want to open an account so that I can get some followers, contribute to topics and get informed about what's going on around me. 
- * Unique username and e-mail address
+ * The username is unique.
+ * The mail-address can be bounded to just one account.
+ * The number of followers is set to zero.
 * As a typical user, I want to either get my old password or change it in case I forget it, so that I can login again. 
  * The user should remember his/her username or e-mail address.
 * As a typical user, I want to set a new password, so that no one else can enter with my user name. 
- * User must know his/her username and the password must be at least 8 char long and include at least one uppercase letter.
+ * Password must be 8-32 char long.
+ * Password include at least one uppercase letter and a special character.
 
 ##Contribution To Subject
 
