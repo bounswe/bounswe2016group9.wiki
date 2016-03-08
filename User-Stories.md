@@ -1,19 +1,19 @@
 ##Login
 
 * As a new user, I want to open an +  ACcount so that I can get some followers, contribute to topics and get informed about what's going on around me. 
-+  AC: Unique username and e-mail address
++   AC: Unique username and e-mail address
 * As a typical user, I want to either get my old password or change it in case I forget it, so that I can login again. 
-+  AC: The user should remember his/her username or e-mail address.
++   AC: The user should remember his/her username or e-mail address.
 * As a typical user, I want to set a new password, so that no one else can enter with my user name. 
-+  AC: User must know his/her username and the password must be at least 8 char long and include at least one uppercase letter.
++   AC: User must know his/her username and the password must be at least 8 char long and include at least one uppercase letter.
 
 ##Contribution To Subject
 
 * As a typical user, I want to be able to create a topic and relate it to earlier topics so that one can go from one topic to another related one.
 * As a typical user, I want to create a discussion topic so that people can exchange information and experience about it.
- +  AC: Has the same discussion topic created before?
+ +   AC: Has the same discussion topic created before?
 *As a typical user, I want to add my comments and share my knowledge about a topic so that people can learn about it.
- +  AC: Does this comment fit the topic?
+ +   AC: Does this comment fit the topic?
 * As an administrator, I want to approve the topics before they are posted so that I can make sure they are appropriate.
 * As a typical user, I want to be able to create a topic and relate it to earlier topics so that I provide information about it and others could relate with other topics and answer questions.
 
