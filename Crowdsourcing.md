@@ -39,3 +39,31 @@ Work is done faster, cheaper, and usually with less errors (when validation syst
 If you are unsure of where to begin with an idea for a business opportunity, whether it’s product design or perhaps a marketing firm, crowdsourcing can help through open innovation. Open innovation allows people from all aspects of business such as investors, designers, inventors, and marketers to collaborate into a functional profit making reality. This can be done either through a dedicated web platform to gain outside perspective, or used with only internal employees.
 
 Open innovation brings together people from different parts of the world and different sectors of business to work together on a project. This is effectively a collection of different fields and levels of expertise that would not otherwise be available to any budding entrepreneur. It also elevates previously considered uninvolved parties, such as investors, to roll up their sleeves and impart their knowledge, essentially becoming more than just a cash cow.
+
+##Similar Applications
+
+###**REDDIT**
+
+####Description:
+A crowdsourcing web page and application for new and popular stories, links, discussions, questions, and media on internet. 
+
+####Key Features
+* Users can contribute by creating a post
+* Users can vote a post and determine where that post is going to appear on the website or in the application.
+* Made up of individual communities which are called subreddits.
+
+####Differences and 'Why Our Project'
+Regarding the above features this application may look similar to ours. However, in our application we will have a stronger connection or say annotation between related posts. In our application one will also be able to see locations related to posts on the map.
+
+###**QUORA**
+
+####Description:
+Quora is a question-and-answer based website where people who have knowledge about a topic are related to those who need it.
+
+####Key Features
+* Users can contribute by asking or answering questions
+* Users can rate the posts
+* Follow-up questions and comments 
+
+####Differences and 'Why Our Project'
+This website is mainly focused on question and answer, whereas in our application one can post anything without waiting for an answer. Again we also have a strong connection between related topics, links, discussions etc. Location issue is another aspect that would make our project unique.
