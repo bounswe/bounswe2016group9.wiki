@@ -21,8 +21,7 @@
 +    Discussion about acceptance criterias and user stories.        
 +    Editing wikipage of the group.
 +    Compare our product with similar applicatins.
-+    Discuss the possible features of our project
-+    
++    Discuss the possible features of our project 
 
 ## What will be done ? 
 
