@@ -15,7 +15,8 @@
 * As a typical user, I want to create a discussion topic so that people can exchange information and experience about it.
  * Has the same discussion topic created before?
 *As a typical user, I want to add my comments and share my knowledge about a topic so that people can learn about it.
- * AC: Does this comment fit the topic?
+ * The comments is shown under topic
+ * The comments is arranged according to occurence time
 * As an administrator, I want to approve the topics before they are posted so that I can make sure they are appropriate.
 * As a typical user, I want to be able to create a topic and relate it to earlier topics so that I provide information about it and others could relate with other topics and answer questions.
 
@@ -58,8 +59,6 @@
 ##Follow Topics And People
 
 * As a user, I want to follow people, so I that could reach their posts easily and I could learn more information from them.
-
-##Recommendation
 
 * As a user, I want to recommend about the subjects that I have an expertise on it.
 * As a user , I want to have recommended topics according to my personal information and interests so that I could spend my time efficiently.
@@ -106,6 +105,5 @@ so that these may be interested me.
 * As a user, I want to get notification about recent crucial events around me (like a terrorist attack or an earthquake), so that from these notifications I’d be informed possible threats and I could take precautions about that event.
 * As a university student, I want the topics related to my college have priority, so that I could follow the social agenda of the college. 
 
-##Responsive Design 
 
 
