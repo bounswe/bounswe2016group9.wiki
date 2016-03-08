@@ -16,6 +16,13 @@ He is 18 years old salesperson. He is known with his impressive property of ques
 
 She is 27 years old. She is a young teacher. She spends her time with her students and researcing some source about her job. She wants to develop herself about child development and training.She wants to find source related to her busy and help to children by searcing article or videos about children and training. She wants share these with their friends to improve consciousness. She also wants to have information about trend topics or news without wasting her time. 
 
+## Gaspçı Çomar: A bad boy
+
+![](https://pbs.twimg.com/profile_images/662277521455599616/fRsxH6D5.jpg)
+
+He is 18 years old salesperson. He is known with his impressive property of questioning. He even answers the question with a question. He would be glad to use a platform where he could ask infinitely many questions and making people think. He sells religious materials. He wants to know where religion is popular, so that his sales would increase.
+
+
 ##Rachit M'bamba: A hacker 
 
 ![](http://arttechz.com/newsandtips/wp-content/uploads/2014/07/moron-nerd-hacker-300x2181.jpg)
@@ -27,6 +34,12 @@ Rachit M'bamba is an Indian computer programmer, entrepreneur, writer, and Inter
 ![](http://galeri2.uludagsozluk.com/331/macerac%C4%B1-program%C4%B1ndaki-adam_444926.jpg) 
                 
 Şemsetting Göbekli is a Turkish gourmet. He is 32 years old. He makes a TV porgram about regional cuisines. Only thing   that he can do is eating and commenting about meals. He has tasted almost all kind of meals in Turkey.He is now looking for other countries that have rich cuisines. He is planning to search for countries to travel and rate the regions of Turkey according to their cuisines. 
+
+## Gaspçı Çomar: A bad boy
+
+![](https://pbs.twimg.com/profile_images/662277521455599616/fRsxH6D5.jpg)
+
+He is 18 years old salesperson. He is known with his impressive property of questioning. He even answers the question with a question. He would be glad to use a platform where he could ask infinitely many questions and making people think. He sells religious materials. He wants to know where religion is popular, so that his sales would increase.
 
 
 ##Pelin Sağduyu: A Women Rights Activist
@@ -47,18 +60,6 @@ Yıldız Tilbe is a Turkish pop folk singer and one of the best-selling musical 
 
 Şükrü Abbas Çaysever is 55 years old. He drinks 4 liters tea in a week day and 5.5 liters tea in a weekend day. He is very upset because he can't travel to China to drink green tea because tea can spoil his shirt when he is in the plane. He wants to know where the best tea grow in the world. He wants to ask questions about tea to Chinese people. 
   
-## Gaspçı Çomar: A bad boy
-
-![](https://pbs.twimg.com/profile_images/662277521455599616/fRsxH6D5.jpg)
-
-He is 18 years old salesperson. He is known with his impressive property of questioning. He even answers the question with a question. He would be glad to use a platform where he could ask infinitely many questions and making people think. He sells religious materials. He wants to know where religion is popular, so that his sales would increase.
-
-## Gaspçı Çomar: A bad boy
-
-![](https://pbs.twimg.com/profile_images/662277521455599616/fRsxH6D5.jpg)
-
-He is 18 years old salesperson. He is known with his impressive property of questioning. He even answers the question with a question. He would be glad to use a platform where he could ask infinitely many questions and making people think. He sells religious materials. He wants to know where religion is popular, so that his sales would increase.
-
 ## Gaspçı Çomar: A bad boy
 
 ![](https://pbs.twimg.com/profile_images/662277521455599616/fRsxH6D5.jpg)
