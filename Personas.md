@@ -22,7 +22,8 @@ She is 27 years old. She is a young teacher. She spends her time with her studen
 
 John M'bamba is an African computer programmer, entrepreneur, writer, and Internet hacktivist. He is 27 years old. He works as a freelancer. He is experienced in web-design and wants to follow daily advances in web programming languages. He travels so much in his leisure time. He has experienced that some comments on websites like tripadvisor are highly dependent to the tourism firms. So he wants to have objective comments about where to go, where to stay.  
 
-##Şemsettin Göbekli : A Gourmet            
+##Şemsettin Göbekli: A Gourmet      
+      
 ![](http://galeri2.uludagsozluk.com/331/macerac%C4%B1-program%C4%B1ndaki-adam_444926.jpg) 
                 
-Şemsetting Göbekli is a Turkish gourmet. He is 32 years old. He makes a TV porgram about regional cuisines. Only thing   that he can do is eating and commenting about meals. He has tasted almost all meals in Turkey.He is now looking for other countries that have rich cuisines. He thinks to searching for countries to travel and rate the regions of Turkey according to their cuisines. 
+Şemsetting Göbekli is a Turkish gourmet. He is 32 years old. He makes a TV porgram about regional cuisines. Only thing   that he can do is eating and commenting about meals. He has tasted almost all meals in Turkey.He is now looking for other countries that have rich cuisines. He is planning to search for countries to travel and rate the regions of Turkey according to their cuisines. 
