@@ -14,7 +14,7 @@ Clear instructions are essential in crowdsourcing. You could potentially be sear
 
 Famous Example: Wikipedia. Instead of Wikipedia creating an encyclopedia on their own, hiring writers and editors, they gave a crowd the ability to create the information on their own. The result? The most comprehensive encyclopedia this world has ever seen.
 
-##Similar Applications
+#Similar Applications
 
 ###**REDDIT** 
 <img src="http://www.wired.com/wp-content/uploads/2015/07/reddit-alien-red.jpg" width="150">
@@ -83,3 +83,24 @@ Wikipedia is a free encyclopedia that anyone can edit.
 * It does not have a rating system, whereas in our project users can vote and rank the posts.
 * Wikipedia has different user access levels, whereas any user has the same level.
 * Wikipedia is mostly used to share information but not for entertainment or social purposes, although our project can offer them both.
+
+
+###**EKSISOZLUK**
+<img src="http://www.mebpersonelleri.net/images/haberler/eksi_sozluk_neden_acilmiyor_girilmiyor_kapatildi_mi_h15726.jpg" width="150">
+
+####Description:
+
+Eksisozluk is a holy information resource.
+
+####Key Features
+
+* Users have profiles that can be edited.
+* Users can create topics and contribute to these topics via "entries".
+* Users can rate the entries.
+* Trending topics can be seen on newsfeed.
+
+####Differences and 'Why You Need Our Project'
+
+* It has a membership system that blocks new users to write an entry under a topic for a while.
+* Users can not use media files on their entries but only share links to them. 
+* It does not support localization and recommendation system.
