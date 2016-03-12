@@ -57,7 +57,7 @@ characteristic, or quality [3]
  * The email must not already exist in the system 
 
 ####The practice we have experienced in the Problem Session
-**We can use this as a template**
+**We can use this as a template**   
 1. Functional Requirements    
  1.1.  Sign In - Sign Up    
   1.1.1. The system shall let guest user register     
