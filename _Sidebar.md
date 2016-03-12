@@ -23,6 +23,7 @@
 +    [Git Versioning System] (Git Versioning System)
 +    [Issue System] (https://guides.github.com/features/issues)
 +    [How to Write User Stories] (UserStoryWriting)
++    [Requirements: What & How ?] (HowToRequirements)
 
 ##Meetings
 
