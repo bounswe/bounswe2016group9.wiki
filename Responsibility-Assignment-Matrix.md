@@ -7,7 +7,7 @@
 * **N**one
 
 ##RAM
-RAM|Mehmet|---Işıl---|Mustafa|-Menaf-|---Ali---|-Ömer-|--Seha--
+RAM|Mehmet|---Işıl---|Mustafa|-Menaf-|---Ali---|-Ömer-|-Seha-
 ---|---|---|---|---|---|---|---|
 Review Documents|  R  |  R  |  R  |  R  |  R  |  R  |  R  |
 Project Requirements|S|L|S|L|S|L|A
