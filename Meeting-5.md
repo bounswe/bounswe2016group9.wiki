@@ -1,4 +1,4 @@
-**Time  :** 14/03/16 - Monday, 8:00 pm - 10:00 pm     
+**Time  :** 14/03/16 - Monday, 8:00 pm - 11:00 pm     
    
 **Location :** Coffee Land    
    
@@ -15,16 +15,18 @@
 +    Mehmet Doğan
 
 ## Meeting Objectives 
-+    Gat
-+    D    
-+    E
-+    C
-+    D
++    Requirements are written
++    ProjectLibre is installed and is used for project planning
++    Communication plan is prepared
++    Responsibility Assignment Matrix is created
++    Review of the documents and project description
++    Discussion about the semantic tagging engines
 
 ## What will be done ? 
 
-+    E
-+    E
++    Research technical problem of requirements
++    Checking the requirements if they are valid or not
+
 
 
  
