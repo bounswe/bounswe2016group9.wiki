@@ -1,5 +1,3 @@
-####The time and Location for this meeting was decided via Telegram
-
 **Time  :** 14/03/16 - Monday, 8:00 pm - 10:00 pm     
    
 **Location :** Coffee Land    
