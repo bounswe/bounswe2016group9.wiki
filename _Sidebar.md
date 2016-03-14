@@ -15,7 +15,7 @@
 +    [Themes/Features] (Themes)
 +    [Personas] (Personas)
 +    [User Stories] (User Stories)
-
++    [Communication Plan] (Communication Plan)
 
 
 ##Tutorials
