@@ -1,14 +1,29 @@
+#Glossary	
+**System:** The software project that we are developing.	
+**User:** A person that uses this system.	
+**Member:** A user that is registered to the system.	
+**Guest User:**  A user that is not registered to the system.	
+**Sign In:** Providing a correct username and password will be accepted as a member by the system.	
+**Sign Up:** Providing an unregistered e-mail address and a proper password with at least 6 character 	
+**Topic:** A subject that you talk or write about	
+**Rate:** Judging the quality or ability of someone or something	
+**Relationship:** A connection between two or more topics.	
+**Answer and Comment:** Adding an opinion or information related to a topic or a question under that post.	
+**Profile Page:** Section that includes a user's personal information, profile picture and contribution of his\her.  	
+**Emotion :** A button that included set of feelings in order to express.	
+
+
 # REQUIREMENTS
 ## 1 FUNCTIONAL REQUIREMENTS 
-###  1.1 SIGN IN-UP		
+###  1.1 Sign In-Up		
 ```  		
-  * 1.1 The system shall let guest user register with an unregistered e-mail and a proper password    
-  * 1.2 The system shall let registered users sign in providing her\his correct username and password				
-  * 1.3 The system shall let user have an option to request a new password in case of that s/he forgets her/his password
+  * 1.1.1 The system shall let guest user register with an unregistered e-mail and a proper password    
+  * 1.1.2 The system shall let registered users sign in providing her\his correct username and password				
+  * 1.1.3 The system shall let user have an option to request a new password in case of that s/he forgets her/his password
 ```
     				
 					
-###  1.2 RATING					
+###  1.2 Rating				
 ```					
   * 1.2.1. Members shall be able to rate any posts.					
     ** 1.2.1.1. Members and guests shall be able to see rating of any post.					
@@ -19,7 +34,7 @@
   * 1.2.5. Members shall be able to mark topics as important.					
 ```					
 					
-###  1.3 CONTRIBUTION
+###  1.3 Contribution
 ```					
    * 1.3.1. The system shall let registered user create a topic.					
      ** 1.3.1.1. The system shall let registered user approve the topics before they are posted. 				
@@ -30,7 +45,7 @@
      ** 1.3.3.2. The system shall show comments according to post time.				
      ** 1.3.3.3. The system shan't let registered user comment to closed topic.
 ```
-###  1.4 SEARCH TOPICS AND USERS
+###  1.4 Search Topics And Users
 ```
    * 1.4.1. The system shall provide a searching algorithm.					
      ** 1.4.1.1. Searching algorithm could process according to the topic's header					
@@ -44,14 +59,14 @@
      ** 1.4.4.2. The system shall provide filtering from the most related to least related, vice versa.					
 ```
 					
-###  1.5 ANSWER QUESTION
+###  1.5 Answer Question
 ```					
    * 1.5.1. A registered user shall be able to provide an answer to a question asked before.					
    * 1.5.2. A registered user shall be able to provide comments about an answer given by another user.						
    * 1.5.3. A registered user shall be able to vote for an answer which, s/he thinks, answers the question most properly.					
 ```
 					
-###  1.6 PROFIL PAGE
+###  1.6 Profil Page
 ```
    * 1.6.1. A registered user shall have a profile page.					
      ** 1.6.1.1. A registered user shall have a profile picture in his/her profile page.				
@@ -59,7 +74,7 @@
    * 1.6.2. A registered user shall be able to see his/her activity history such as his/her past answers, questions, posts.	
    * 1.6.3. Any user shall be able to see others’ profile pages.					
 ```
-###  1.7 ASKING QUESTION					
+###  1.7 Asking Question					
 ```
    * 1.7.1. A registered user shall be able to ask questions on topics.					
      ** 1.7.1.1 A registered user shall be able to add a media to the question.					
@@ -69,7 +84,7 @@
    * 1.7.3. A registered user shall be able to mark his/her question as solved					
 ```					
 					
-###  1.8 VISUALIZATION					
+###  1.8 Visualization					
 ```
    * 1.8.1. The application should look like a great graph which related topics are connected with strings.					
      ** 1.8.1.1 Topics should look like a giant dot, unless clicking on it. 					
@@ -78,8 +93,28 @@
    * 1.8.2. Contributor, rating and emotions of a post should connected to post with strings. 					
 ```					
 					
+##2. NONFUNCTIONAL
+###2.1. Security
+```					
+   * 2.1.1 Information of users shall not be shared with any person or third party companies.
+   * 2.1.2 Password of users shall be stored as encrypted
+```	
+###2.2. Availability
+```	
+   * 2.2.1 The system shall be implemented as both web and Android application.
+   * 2.2.2 The system shall be supported by latest versions of Mozilla Firefox, Google Chrome, Internet Explorer, Opera and Safari. 
+```	
+
+###2.3. Languages
+```	
+   * 2.3.1 Default language of the system shall be English
+   * 2.3.2 The system shall suggest a language that depends on user's location. 
+   * 2.3.3 The system shall provide a language selection section to user.
+```	
+###2.4. Usability
+```	
+   * 2.4.1 The system shall provide a well structured user manual for newcomers.
+   * 2.4.2 The interface of system shall be not complex for the sake of simplicity.				
 					
-					
-					
-					
+```					
 					
