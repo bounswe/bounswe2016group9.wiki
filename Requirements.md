@@ -91,7 +91,31 @@
      ** 1.8.1.2 If a user clicks on a topic, the system shall show its related content.					
      ** 1.8.1.3 Each relation should be in different HEX color depeding on relation type.				
    * 1.8.2. Contributor, rating and emotions of a post should connected to post with strings. 					
-```					
+```		
+###  1.9 Semantic Tag Content		
+```  		
+  * 1.9.1 The system shell semantically tag the contents.    
+    ** 1.9.1.1 The system shell use a semantic tagging engine to add semantic tags to contents.				
+  * 1.9.2 The system shell relate the contents ,having common semantic tags, in the database.
+```	
+
+### 1.10 Tag Content
+```
+   * 1.10.1 The System shell let users add tags to contents.
+     ** 1.10.1.1 The system shell let owner of a post tag the post.
+     ** 1.10.1.2 The system shell let users reading content tag content.
+     ** 1.10.1.3 The system shell let administrators tag contents.
+   * 1.10.2 The system shell recommend tags to the users who want tag a content.
+```
+### 1.11 Subject Tracking
+```
+   * 1.11.1 The system shell keep the contents in subjects.
+     ** 1.11.1.1 The system shell collect contents corresponding the same subject in a group.
+     ** 1.11.1.2 The system shell let a content being in different subjects.
+   * 1.11.2 The system shell keep information about statistics about subjects.
+   * 1.11.3 The system shell let creator of a subject see statistics about the subject.
+```
+
 					
 ##2. NONFUNCTIONAL REQUIREMENTS
 ###2.1. Security
