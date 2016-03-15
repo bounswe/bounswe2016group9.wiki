@@ -66,7 +66,7 @@
    * 1.5.3. A registered user shall be able to vote for an answer which, s/he thinks, answers the question most properly.					
 ```
 					
-###  1.6 Profil Page
+###  1.6 Profile Page
 ```
    * 1.6.1. A registered user shall have a profile page.					
      ** 1.6.1.1. A registered user shall have a profile picture in his/her profile page.				
@@ -93,7 +93,7 @@
    * 1.8.2. Contributor, rating and emotions of a post should connected to post with strings. 					
 ```					
 					
-##2. NONFUNCTIONAL
+##2. NONFUNCTIONAL REQUIREMENTS
 ###2.1. Security
 ```					
    * 2.1.1 Information of users shall not be shared with any person or third party companies.
