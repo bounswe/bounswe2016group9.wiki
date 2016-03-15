@@ -17,7 +17,7 @@
 +    [User Stories] (User Stories)
 +    [Communication Plan] (Communication Plan)
 +    [Requirements] (Requirements)
-
++    [Responsibility Assignment Matrix] (Responsibility Assignment Matrix)
 
 ##Tutorials
 
