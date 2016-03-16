@@ -3,10 +3,10 @@
 **User:** A person that uses this system.	
 **Member:** A user that is registered to the system.	
 **Guest User:**  A user that is not registered to the system.	
-**Sign In:** Providing a correct username and password will be accepted as a member by the system.	
-**Sign Up:** Providing an unregistered e-mail address and a proper password with at least 6 character 	
-**Topic:** A subject that you talk or write about	
-**Rate:** Judging the quality or ability of someone or something	
+**Sign In:** Entering the system as a member with a correct username or e-mail address and a password.	
+**Sign Up:** Registering the system as a member by providing an unregistered e-mail address and a proper password with at least 6 character. 	
+**Topic:** A subject that you talk or write about.	
+**Rate:** Judging the quality or ability of someone or something.	
 **Relationship:** A connection between two or more topics.	
 **Answer and Comment:** Adding an opinion or information related to a topic or a question under that post.	
 **Profile Page:** Section that includes a user's personal information, profile picture and contribution of his\her.  	
