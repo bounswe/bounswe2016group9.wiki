@@ -4,7 +4,7 @@
 **Member:** A user that is registered to the system.	
 **Guest User:**  A user that is not registered to the system.	
 **Sign In:** Entering the system as a member with a correct username or e-mail address and a password.	
-**Sign Up:** Registering the system as a member by providing an unregistered e-mail address and a proper password with at least 6 character. 	
+**Sign Up:** Registering the system as a member by providing an unregistered e-mail address and a proper password with 6-127 characters. 	
 **Topic:** A subject that you talk or write about.	
 **Rate:** Judging the quality or ability of someone or something.	
 **Relationship:** A connection between two or more topics.	
