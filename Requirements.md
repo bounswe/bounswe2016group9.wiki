@@ -122,7 +122,7 @@
 ###2.1. Security
 ```					
    * 2.1.1 Information of users shall not be shared with any person or third party companies.
-   * 2.1.2 Password of users shall be stored as encrypted
+   * 2.1.2 Password of users shall be stored as encrypted using RSA crypto system. 
 ```	
 ###2.2. Availability
 ```	
@@ -139,7 +139,8 @@
 ###2.4. Usability
 ```	
    * 2.4.1 The system shall provide a well structured user manual for newcomers.
-   * 2.4.2 The interface of system shall be not complex for the sake of simplicity.				
+   * 2.4.2 The system shall have an interface in which the system elements within the system including human elements interact with each other easily according to **IEEE 9.4.7** 
+   	
 					
 ```					
 					
