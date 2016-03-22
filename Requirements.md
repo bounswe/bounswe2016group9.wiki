@@ -48,15 +48,16 @@
 ###  1.4 Search Topics And Users
 ```
    * 1.4.1. The system shall provide a searching algorithm.					
-     ** 1.4.1.1. Searching algorithm could process according to the topic's header					
-     ** 1.4.1.2. Searching algorithm could process according to the users					
-     ** 1.4.1.3. Searching algorithm could process according to the content of the topics					
-     ** 1.4.1.4. Searching algorithm could be accesable for both guests and users					
+     ** 1.4.1.1. Searching algorithm should be able to process according to the topic's title					
+     ** 1.4.1.2. Searching algorithm should be able to process according to the users					
+     ** 1.4.1.3. Searching algorithm should be able to process according to the content of the topics					
+     ** 1.4.1.4. Searching algorithm should be accessible for both guests and users					
+     ** 1.4.1.5. Searching algorithm should show the results according to similarity such as if bmw is searced, mercedes should be shown above dogs. 
    * 1.4.2. The system shall suggest related topics according to the query if the content is not found					
    * 1.4.3. The system shall record the searches that have done by users					
    * 1.4.4. The system shall show the search results with filters					
      ** 1.4.4.1. The system shall provide filtering according to update date of topics 					
-     ** 1.4.4.2. The system shall provide filtering from the most related to least related, vice versa.					
+     ** 1.4.4.2. The system shall provide filtering from the most related to least related, vice versa.	 
 ```
 					
 ###  1.5 Answer Question
