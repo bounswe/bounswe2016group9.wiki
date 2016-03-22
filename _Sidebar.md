@@ -33,7 +33,7 @@
 +    [Week 4 Meeting - 03/04/16 ] (Meeting 3)
 +    [Week 4 Meeting-2 - 03/08/16 ] (Meeting 4)
 +    [Week 5 Meeting - 03/14/16] (Meeting 5)
-
++    [Week 6 Meeting - 03/22/16] (Meeting 6)
 ##Documents
 
 +    [Homework 2] (Homework 2)
