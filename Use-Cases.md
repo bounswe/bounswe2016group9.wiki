@@ -11,8 +11,9 @@
  * User must not be registered earlier with an e-mail address which exists in database.   
 
 **Basic Flow:**
- * User enters an e-mail address.
- * User enters name and surname
+ * User provides a user name and a password 
+ * User provides an e-mail address.
+ * User enters name and surname (optional)
  * User selects gender, nation, country and age (optional)
  * User selects interest areas (optional)
  * User must confirm general terms and conditions of agreement
@@ -43,13 +44,19 @@
  * If there are too many results, the system shall sort and group these results with some parameters (like popularity, rating or relevance).
 
 ##Use Case 3    
-**Name:**     
-**Description:**    
-**Actor:**    
-**Pre-conditions:**    
-**Basic Flow:**    
-**Post-conditions:**    
-**Alternate Flows :**    
+**Name:**  Sign-in   
+**Description:**  Logging into the system  
+**Actor:** Member 
+**Pre-conditions:** No pre-condition  
+**Basic Flow:**  
+ * Member enters the log-in panel and types e-mail address/user name and password.
+ * Member clicks sign - in button or hit enter button on keyboard. 
+ * The system checks if the information which is provided by user matches in database.
+**Post-conditions:** 
+ * If given information is valid, the system enables user get into the system as member.
+ * If given user name/ e-mail address doesn't exist in the database, the system returns with a message saying that not registered user name/ e-mail address 
+ * If given user name/ e-mail address exists in the system but the password is not matched , the system returns with a message saying wrong password.
+  
 
 ##Use Case 4   
 **Name:**     
