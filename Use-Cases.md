@@ -24,13 +24,23 @@
  * User can log in the system via e-mail address and password 
 
 ##Use Case 2    
-**Name:**     
-**Description:**    
-**Actor:**    
-**Pre-conditions:**    
+**Name:** Search 
+
+**Description:** Searching by topic, member or tag. 
+
+**Actor:** Member or Guest User
+
+**Pre-conditions:** No pre-conditions
+
 **Basic Flow:**    
+ * User types a string in the search box.
+ * User selects from topic, member or tag options.
+ * User clicks on search button or hit enter button on keyboard.
+
 **Post-conditions:**    
-**Alternate Flows :**    
+ * If the system finds any related results, it shall show the content to user.
+ * If the system couldn't find any result, the system shall return an error message that there is no such a content.
+ * If there are too many results, the system shall sort and group these results with some parameters (like popularity, rating or relevance).
 
 ##Use Case 3    
 **Name:**     
