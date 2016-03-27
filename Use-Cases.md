@@ -55,8 +55,7 @@
 **Post-conditions:** 
  * If given information is valid, the system enables user get into the system as member.
  * If given user name/ e-mail address doesn't exist in the database, the system returns with a message saying that not registered user name/ e-mail address 
- * If given user name/ e-mail address exists in the system but the password is not matched , the system returns with a message saying wrong password.
-  
+ * If given user name/ e-mail address exists in the system but the password is not matched , the system returns with a message saying not  
 
 ##Use Case 4   
 **Name:**     
