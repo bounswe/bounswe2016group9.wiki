@@ -24,7 +24,29 @@
  * Guest becomes a member.   
  * User can log in the system via e-mail address and password 
 
+
 ##Use Case 2    
+**Name:**  Sign-in   
+
+**Description:**  Logging into the system  
+
+**Actor:** Member 
+
+**Pre-conditions:** No pre-condition 
+
+**Basic Flow:** 
+ 
+ * Member enters the log-in panel and types e-mail address/user name and password.
+ * Member clicks sign - in button or hit enter button on keyboard. 
+ * The system checks if the information which is provided by user matches in database.
+
+**Post-conditions:** 
+
+ * If given information is valid, the system enables user get into the system as member.
+ * If given user name/ e-mail address doesn't exist in the database, the system returns with a message saying that not registered user name/ e-mail address 
+ * If given user name/ e-mail address exists in the system but the password is not matched , the system returns with a message saying not  
+
+##Use Case 3    
 **Name:** Search 
 
 **Description:** Searching by topic, member or tag. 
@@ -43,19 +65,6 @@
  * If the system couldn't find any result, the system shall return an error message that there is no such a content.
  * If there are too many results, the system shall sort and group these results with some parameters (like popularity, rating or relevance).
 
-##Use Case 3    
-**Name:**  Sign-in   
-**Description:**  Logging into the system  
-**Actor:** Member 
-**Pre-conditions:** No pre-condition  
-**Basic Flow:**  
- * Member enters the log-in panel and types e-mail address/user name and password.
- * Member clicks sign - in button or hit enter button on keyboard. 
- * The system checks if the information which is provided by user matches in database.
-**Post-conditions:** 
- * If given information is valid, the system enables user get into the system as member.
- * If given user name/ e-mail address doesn't exist in the database, the system returns with a message saying that not registered user name/ e-mail address 
- * If given user name/ e-mail address exists in the system but the password is not matched , the system returns with a message saying not  
 
 ##Use Case 4   
 **Name:**     
