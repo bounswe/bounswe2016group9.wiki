@@ -30,5 +30,5 @@ We are the team of CMPE Junior students who come together to develop a project f
 
 ## Assignment 3 
 +    [Requirements] (Requirements)
-+    [Project Plan]  (../blob/master/CrowdSourcing.pod?raw="true")
++    [Project Plan]  (../blob/master/InfoGrappo.pod?raw="true")
 +    [Communication Plan] (Communication Plan)
