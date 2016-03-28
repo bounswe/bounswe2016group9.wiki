@@ -8,5 +8,5 @@
 
 ###Login / Sign Up *
 
-[![image](http://i.hizliresim.com/YkdB4k.jpg)](http://hizliresim.com/YkdB4k)
+[![image](http://i.hizliresim.com/LAvaN1.jpg)](http://hizliresim.com/LAvaN1)
 
