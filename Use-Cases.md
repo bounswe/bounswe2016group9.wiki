@@ -67,7 +67,7 @@
 
 
 ##Use Case 4    
-**Name:** Asking Questions     
+**Name:** Asking Question     
 
 **Description:** Asking questions under a specific topic.
        
@@ -79,7 +79,7 @@
  * User must select ask-question button.
 
 **Basic Flow:**
- * User types the question on the blank box.  
+ * User types the question on the provided blank box.  
  * User provides media(picture, video, sound etc...)(optional)
  * User adds tags(optional)
  * User labels his/her question as urgent, collective, or comprehensive(optional)
@@ -92,10 +92,26 @@
     
 
 ##Use Case 5    
-**Name:**     
-**Description:**    
-**Actor:**    
-**Pre-conditions:**    
-**Basic Flow:**    
-**Post-conditions:**    
-**Alternate Flows :**    
+**Name:** Answering Question     
+
+**Description:** Answering a specific question
+       
+**Actor:** Member
+    
+**Pre-conditions:**  The user must have logged in.
+
+ * User must choose the question to be answered.
+ * User must select answer-question button.
+
+**Basic Flow:**
+ * User types the answer on the provided blank box.  
+ * User provides media(picture, video, sound etc...)(optional)
+ * User adds tags(optional)
+ * User creates a relation with other question or topics(optional)
+
+**Post-conditions:** 
+
+ * New answer can be seen by other users.
+ * Owner of the question can tick the answer in order to show correct asnwer.
+ * System shall connect the answer with specified questions or topics by provided information(tags, relations)
+ 
