@@ -66,14 +66,30 @@
  * If there are too many results, the system shall sort and group these results with some parameters (like popularity, rating or relevance).
 
 
-##Use Case 4   
-**Name:**     
-**Description:**    
-**Actor:**    
-**Pre-conditions:**    
-**Basic Flow:**    
-**Post-conditions:**    
-**Alternate Flows :**    
+##Use Case 4    
+**Name:** Asking Questions     
+
+**Description:** Asking questions under a specific topic.
+       
+**Actor:** Member
+    
+**Pre-conditions:**  The user must have logged in.
+
+ * User must be on the related topic.
+ * User must select ask-question button.
+
+**Basic Flow:**
+ * User types the question on the blank box.  
+ * User provides media(picture, video, sound etc...)(optional)
+ * User adds tags(optional)
+ * User labels his/her question as urgent, collective, or comprehensive(optional)
+ * User creates a relation with other question or topics(optional)
+
+**Post-conditions:** 
+
+ * New question can be seen by other users and answered by other members. 
+ * System shall connect the question with specified questions or topics by provided information(tags, relations)
+    
 
 ##Use Case 5    
 **Name:**     
