@@ -32,6 +32,31 @@ You can look at out Use Case Diagram [here](https://www.lucidchart.com/invitatio
 
 
 ##Use Case 2    
+**Name:** Relation     
+
+**Description:** Adding a Relation Between 2 Different Topics 
+       
+**Actor:** Registered User
+    
+**Pre-conditions:**
+
+ * User must be registered and logged in.
+ * The topics to be related must exist.   
+
+**Basic Flow:**
+ * User clicks "Create a Relation" button.
+ * System prompts the user to enter the topics.
+ * User enters related topics.
+ * User clicks the "Submit" button. 
+
+**Post-conditions:** 
+
+ * Topics become related.
+ * The relationship is shown in the graph with a line   
+ * This activity of relating two different topics is added to user's action history. 
+
+
+##Use Case 3    
 **Name:**  Sign-in   
 
 **Description:**  Logging into the system  
@@ -52,7 +77,7 @@ You can look at out Use Case Diagram [here](https://www.lucidchart.com/invitatio
  * If given user name/ e-mail address doesn't exist in the database, the system returns with a message saying that not registered user name/ e-mail address 
  * If given user name/ e-mail address exists in the system but the password does not match , the system returns with a message saying wrong password.  
 
-##Use Case 3    
+##Use Case 4    
 **Name:** Search 
 
 **Description:** Searching by topic, member or tag. 
@@ -72,7 +97,7 @@ You can look at out Use Case Diagram [here](https://www.lucidchart.com/invitatio
  * If there are too many results, the system shall sort and group these results with some parameters (like popularity, rating or relevance).
 
 
-##Use Case 4    
+##Use Case 5    
 **Name:** Asking Question     
 
 **Description:** Asking questions under a specific topic.
@@ -97,7 +122,7 @@ You can look at out Use Case Diagram [here](https://www.lucidchart.com/invitatio
  * System shall connect the question with specified questions or topics by provided information(tags, relations)
     
 
-##Use Case 5    
+##Use Case 6    
 **Name:** Answering Question     
 
 **Description:** Answering a specific question
