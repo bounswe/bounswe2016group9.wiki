@@ -1,3 +1,6 @@
+You can look at out Use Case Diagram [here](https://www.lucidchart.com/invitations/accept/9ad1f28a-3d16-4acd-a960-2f3e488c8e8d)
+
+
 ##Use Case 1    
 **Name:** Sign-up     
 
