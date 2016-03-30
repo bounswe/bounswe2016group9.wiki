@@ -21,6 +21,9 @@
 
 ![](https://www.lucidchart.com/publicSegments/view/1f3b21f3-35f9-4b54-9c79-66d11859544e/image.jpeg)
 
-### Diagram 2 : Relations
+##Sequence Diagram 2
 
 ![](https://www.lucidchart.com/publicSegments/view/9272cf9b-3138-422e-90df-1f02c0412d57/image.png)
+
+##Sequence Diagram 3
+![](https://www.lucidchart.com/publicSegments/view/69d97193-9eb3-4336-9971-9a02299391d0/image.png)
