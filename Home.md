@@ -38,3 +38,4 @@ We are the team of CMPE Junior students who come together to develop a project f
 +    [Use Cases and Use Case Diagram] (Use Cases)
 +    [Class Diagram] (Class Diagram)
 +    [Sequence Diagram] (Sequence Diagram)
++    [Activity Diagram] (Activity Diagram)
