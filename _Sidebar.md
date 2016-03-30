@@ -18,6 +18,10 @@
 +    [Communication Plan] (Communication Plan)
 +    [Requirements] (Requirements)
 +    [Responsibility Assignment Matrix] (Responsibility Assignment Matrix)
++    [Use Cases and Use Case Diagram] (Use Cases)
++    [Class Diagram] (Class Diagram)
++    [Sequence Diagram] (Sequence Diagram)
++    [Activity Diagram] (Activity Diagram)
 
 ##Tutorials
 
