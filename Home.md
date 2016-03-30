@@ -33,3 +33,8 @@ We are the team of CMPE Junior students who come together to develop a project f
 +    [Requirements] (Requirements)
 +    [Project Plan]  (../blob/master/InfoGrappo.pod?raw="true")
 +    [Communication Plan] (Communication Plan)
+
+## Assignment 4 
++    [Use Cases and Use Case Diagram] (Use Cases)
++    [Class Diagram] (Class Diagram)
++    [Sequence Diagram] (Sequence Diagram)
