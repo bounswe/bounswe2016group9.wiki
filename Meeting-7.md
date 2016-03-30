@@ -1,4 +1,4 @@
-**Time  :** 29/03/16 - Tuesday, 8:30 pm - 13:30 pm     
+**Time  :** 29/03/16 - Tuesday, 8:30 pm -  30/03/16 Wednesday, 1:30 am     
    
 **Location :** BM-Cati
    
