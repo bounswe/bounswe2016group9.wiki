@@ -22,7 +22,7 @@
 +    [Class Diagram] (Class Diagram)
 +    [Sequence Diagram] (Sequence Diagram)
 +    [Activity Diagram] (Activity Diagram)
-+    [Mock-ups] (Mockups)
++    [Mockups] (Mockups)
 
 ##Tutorials
 
