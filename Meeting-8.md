@@ -1,4 +1,4 @@
-**Time  :** 05/05/16 - Tuesday, 6:30 pm - 10:30 am     
+**Time  :** 05/04/16 - Tuesday, 6:30 pm - 10:30 am     
    
 **Location :** Somewhere in KB 
    
