@@ -40,3 +40,7 @@ We are the team of CMPE Junior students who come together to develop a project f
 +    [Class Diagram] (Class Diagram)
 +    [Sequence Diagram] (Sequence Diagram)
 +    [Activity Diagram] (Activity Diagram)
+
+## Assignment 5 
++    [Mock-ups] (Mockups)
++    [Peer Review] (PeerReview)
