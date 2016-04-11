@@ -21,7 +21,7 @@
 ## Details About Meeting
 +    From now on, we're sure about project is on track and parallel to description.
 +    Some blur details about project is cleared.
-+    We demonstrated a simple demo for project.
+
 +    Group members and customers settled that there can be more than one relationship between topics together.
 +    We learned semantic concepts in detail.
 +    We discussed about criteria about which topics should more explicit in graph.
