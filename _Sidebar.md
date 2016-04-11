@@ -41,4 +41,5 @@
 +    [Week 6 Meeting - 03/22/16] (Meeting 6)
 +    [Week 7 Meeting - 03/29/16] (Meeting 7)
 +    [Week 8 Meeting - 04/05/16] (Meeting 8)
++    [Customer Meeting 2 - 04/11/16] (Customer Meeting 2)
 
