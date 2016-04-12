@@ -21,7 +21,8 @@ We are the team of CMPE Junior students who come together to develop a project f
 +    [Week 6 Meeting - 03/22/16 Tuesday EspressoLab] (Meeting 6)
 +    [Week 7 Meeting - 03/29/16 Tuesday BM-Cati] (Meeting 7)
 +    [Week 8 Meeting - 04/05/16 Tuesday Somewhere in KB] (Meeting 8)
-+    [Customer Meeting 2 - 04/11/16 - 04/11/16 Monday BM-A2/A3] (Customer Meeting 2)
++    [Customer Meeting 2 - 04/11/16 - 04/11/16 Monday BM A3- A2] (Customer Meeting 2)
+
 ## Assignment 2
 
 +    [Project Description] (Project Description)
