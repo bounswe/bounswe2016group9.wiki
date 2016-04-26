@@ -1,4 +1,4 @@
-**Time  :** 26/04/16 - Tuesday, 7:00 pm - 11:30 pm     
+**Time  :** 26/04/16 - Tuesday, 8:00 pm - 12:30 am    
    
 **Location :** BM-Cati
    
