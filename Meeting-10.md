@@ -2,7 +2,7 @@
    
 **Location :** BM-Cati
    
-**Subject:** Setting Development Enviroment and Determining Test Cases
+**Subject:** Installing Development Enviroment and Compating Test Cases
      
 **Participants**    
 ---
