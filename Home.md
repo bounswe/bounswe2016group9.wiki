@@ -23,7 +23,7 @@ We are the team of CMPE Junior students who come together to develop a project f
 +    [Week 8 Meeting - 04/05/16 Tuesday Somewhere in KB] (Meeting 8)
 +    [Customer Meeting 2 - 04/11/16 - 04/11/16 Monday BM A3- A2] (Customer Meeting 2)
 +    [Week 9 Meeting - 04/25/16 Monday BM-Çatı] (Meeting 9)
-+    [Week 9 Meeting-2 - 04/26/16 Monday BM-Çatı] (Meeting 10)
++    [Week 9 Meeting-2 - 04/26/16 Tuesday BM-Çatı] (Meeting 10)
 
 ## Assignment 2
 
