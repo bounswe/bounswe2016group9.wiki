@@ -1,0 +1,1 @@
+Our programming enviroment setup tutorial is [here](https://docs.google.com/document/d/12RjdHAkqxlqlr1tMTpNxD8qI8DevLCcW5vDn_HjzYuk/edit?usp=sharing)
