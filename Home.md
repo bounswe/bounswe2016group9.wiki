@@ -50,3 +50,4 @@ We are the team of CMPE Junior students who come together to develop a project f
 
 ## Assignment 6 
 +    [Test Plan] (TestPlan)
++    [Tutorial for Programming Enviroment] (Setup Tutorial)
