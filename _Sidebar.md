@@ -23,6 +23,7 @@
 +    [Sequence Diagram] (Sequence Diagram)
 +    [Activity Diagram] (Activity Diagram)
 +    [Mockups] (Mockups)
++    [Test Plan] (TestPlan)
 
 ##Tutorials
 
@@ -30,6 +31,7 @@
 +    [Issue System] (https://guides.github.com/features/issues)
 +    [How to Write User Stories] (UserStoryWriting)
 +    [Requirements: What & How ?] (HowToRequirements)
++    [Tutorial for Programming Enviroment] (Setup Tutorial)
 
 ##Meetings
 
