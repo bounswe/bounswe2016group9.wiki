@@ -48,5 +48,5 @@ We are the team of CMPE Junior students who come together to develop a project f
 +    [Mock-ups] (Mockups)
 +    [Peer Review] (PeerReview)
 
-## Assignment 5 
+## Assignment 6 
 +    [Test Plan] (TestPlan)
