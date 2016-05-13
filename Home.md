@@ -19,6 +19,7 @@ We are the team of CMPE Junior students who come together to develop a project f
 +    [Week 4 Meeting-2 - 03/08/16 Tuesday BM-Cati] (Meeting 4)
 +    [Week 5 Meeting - 03/14/16 Monday CoffeeLand] (Meeting 5)
 +    [Week 6 Meeting - 03/22/16 Tuesday EspressoLab] (Meeting 6)
++    [Customer Meeting 2- 03/28/16] (Customer Meeting 1)
 +    [Week 7 Meeting - 03/29/16 Tuesday BM-Cati] (Meeting 7)
 +    [Week 8 Meeting - 04/05/16 Tuesday Somewhere in KB] (Meeting 8)
 +    [Customer Meeting 2 - 04/11/16 - 04/11/16 Monday BM A3- A2] (Customer Meeting 2)
