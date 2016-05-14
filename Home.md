@@ -12,6 +12,11 @@ We are the team of CMPE Junior students who come together to develop a project f
 +    [Seha Yiğit Güryol] (Seha Yiğit)
 +    [Haluk Aydın] (Haluk Aydın)
 
+## Milestones 
+
++    [Milestone 1] (Milestone 1)
++    [Milestone 2] (Milestone 2)
+
 ## Meetings
 +    [Week 1 Meeting - 02/16/16 Tuesday ETA/B] (Meeting 1) 
 +    [Week 2 Meeting - 02/22/16 Tuesday BM-Cati] (Meeting 2) 
