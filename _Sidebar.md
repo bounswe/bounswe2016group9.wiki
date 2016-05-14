@@ -25,6 +25,10 @@
 +    [Mockups] (Mockups)
 +    [Test Plan] (TestPlan)
 
+##Milestones
+
++ [Milestone 1] (Milestone 1)
+
 ##Tutorials
 
 +    [Git Versioning System] (Git Versioning System)
