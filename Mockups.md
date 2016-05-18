@@ -32,11 +32,11 @@
 
 ###Home
 
-![Home](http://i66.tinypic.com/34pl83k.jpg)
+![Home](https://raw.githubusercontent.com/bounswe/bounswe2016group9/master/images/Android%20-%20Home.png)
 
 ###Profile
 
-![Home](http://i68.tinypic.com/2zxv76t.jpg)
+![Home](https://raw.githubusercontent.com/bounswe/bounswe2016group9/master/images/Android%20-%20Profile.png)
 
 ###Comment
 
