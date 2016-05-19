@@ -50,5 +50,6 @@
 +    [Week 7 Meeting - 03/29/16] (Meeting 7)
 +    [Week 8 Meeting - 04/05/16] (Meeting 8)
 +    [Customer Meeting 2 - 04/11/16] (Customer Meeting 2)
-+    [Week 9 Meeting - 04/26/16] (Meeting 9)
++    [Week 9 Meeting - 04/25/16] (Meeting 9)
++    [Week 9 Meeting 2 - 04/26/16] (Meeting 10)
 +    [Week 11 Meeting - 05/10/16] (Meeting 11)
