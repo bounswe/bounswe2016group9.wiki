@@ -1,7 +1,7 @@
 #Welcome to the Homepage of Group9 
 
 ##About Us   
-We are the team of CMPE Junior students who come together to develop a project for Cmpe 352 Fundamentals of Software Engineering Course. 
+We are the team of CMPE Junior students who come together to develop a project for Cmpe 352&451 Fundamentals of Software Engineering Course. 
 
 ## Team Members
 +    [Mehmet Doğan](Mehmet Doğan)
@@ -11,6 +11,9 @@ We are the team of CMPE Junior students who come together to develop a project f
 +    [Abdulmenaf Kasap] (Abdulmenaf Kasap)
 +    [Seha Yiğit Güryol] (Seha Yiğit)
 +    [Haluk Aydın] (Haluk Aydın)
++    [Serpil Kuzu] (Serpil Kuzu)
++    [Uğur Taş](Uğur Taş)
++    [Mert Even](Mert Even)
 
 ## Milestones 
 
