@@ -15,7 +15,9 @@
 +    Abdulmenaf Kasap
 +    Seha Yiğit Güryol
 +    Mehmet Doğan
-
++    Serpil Kuzu
++    Uğur Taş
++    Mert Even
 #What We Have Done ?
 +    We reviewed the last week's assignment and criticised for our wiki page.
 +    We shared our earlier information and some researches about Software Development Process.
