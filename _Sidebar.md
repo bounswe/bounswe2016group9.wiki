@@ -3,10 +3,12 @@
 +    [Mehmet Doğan](Mehmet Doğan)
 +    [Işıl Kurt](Işıl Kurt)
 +    [Ömer Faruk Tayfur] (Ömer Faruk Tayfur)
-+    [Ali Kireçligöl] (Ali Kireç)
 +    [Abdulmenaf Kasap] (Abdulmenaf Kasap)
 +    [Seha Yiğit Güryol] (Seha Yiğit)
 +    [Haluk Aydın] (Haluk Aydın)
++    [Serpil Kuzu] (Serpil Kuzu)
++    [Uğur Taş] (Uğur Taş)
++    [Mert Even] (Mert Even)
 
 ##Project
 
