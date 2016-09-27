@@ -40,7 +40,11 @@
 +    [Requirements: What & How ?] (HowToRequirements)
 +    [Tutorial for Programming Enviroment] (Setup Tutorial)
 
-##Meetings
+##Meetings (451)
+
++    [Week 1 Meeting - 09/26/16 ] (Meeting1 451) 
+
+##Meetings (352)
 
 +    [Week 1 Meeting - 02/16/16 ] (Meeting 1) 
 +    [Week 2 Meeting - 02/22/16 ] (Meeting 2) 
