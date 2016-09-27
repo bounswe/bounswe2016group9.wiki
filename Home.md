@@ -20,7 +20,12 @@ We are the team of CMPE Junior students who come together to develop a project f
 +    [Milestone 1] (Milestone 1)
 +    [Milestone 2] (Milestone 2)
 
-## Meetings
+##Meetings (451)
+
++    [Week 1 Meeting - 09/26/16 Monday Ağaç Ev] (Meeting1 451) 
+
+## Meetings (352)
+
 +    [Week 1 Meeting - 02/16/16 Tuesday ETA/B] (Meeting 1) 
 +    [Week 2 Meeting - 02/22/16 Tuesday BM-Cati] (Meeting 2) 
 +    [Week 4 Meeting - 03/04/16 Friday BM-Cati] (Meeting 3)
