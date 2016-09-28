@@ -58,28 +58,28 @@
 
 ###  1.5 Search Topics And Users
 ```
-   * 1.5.1. The system shall provide a searching algorithm.					
-     ** 1.5.1.1. Searching algorithm should be able to process according to the topics.					
-     ** 1.5.1.2. Searching algorithm should be able to process according to the users					
-     ** 1.5.1.3. Searching algorithm should be able to process according to the content of the topics					
-     ** 1.5.1.4. Searching algorithm should be accessible for both guests and users.					
-     ** 1.5.1.5. Searching algorithm should show the results according to similarity such as if bmw is searced, mercedes should be shown above dogs. 
-     ** 1.5.1.6. Searching algorithm should be able to sort result according to date, rate or popularity.
-   * 1.5.2. The system shall suggest related topics according to the query if the content is not found					
-   * 1.5.3. The system shall record the searches that have done by users					
-   * 1.5.4. The system shall show the search results with filters					
-     ** 1.5.4.1. The system shall provide filtering according to update date of topics 					
-     ** 1.5.4.2. The system shall provide filtering from the most related to least related, vice versa.	 
+   1.5.1. The system shall provide a searching algorithm.					
+     1.5.1.1. Searching algorithm should be able to process according to the topics.					
+     1.5.1.2. Searching algorithm should be able to process according to the users					
+     1.5.1.3. Searching algorithm should be able to process according to the content of the topics					
+     1.5.1.4. Searching algorithm should be accessible for both guests and users.					
+     1.5.1.5. Searching algorithm should show the results according to similarity such as if bmw is searced, mercedes should be shown above dogs. 
+     1.5.1.6. Searching algorithm should be able to sort result according to date, rate or popularity.
+   1.5.2. The system shall suggest related topics according to the query if the content is not found					
+   1.5.3. The system shall record the searches that have done by users					
+   1.5.4. The system shall show the search results with filters					
+     1.5.4.1. The system shall provide filtering according to update date of topics 					
+     1.5.4.2. The system shall provide filtering from the most related to least related, vice versa.	 
 ```				
 					
 ###  1.6 Profile Page
 ```
-   * 1.6.1. A registered user shall have a profile page.					
-     ** 1.6.1.1. A registered user shall have a profile picture in his/her profile page.				
-     ** 1.6.1.2. A registered user shall be able to change his/her profile information except the username.				
-   * 1.6.2. A registered user shall be able to see his/her activity history such as his/her past answers, questions, posts.	
-   * 1.6.3. A registered user shall be able to see followers.	
-   * 1.6.4. Any user shall be able to see others’ profile pages.
+   1.6.1. A registered user shall have a profile page.					
+     1.6.1.1. A registered user shall have a profile picture in his/her profile page.				
+     1.6.1.2. A registered user shall be able to change his/her profile information except the username.				
+   1.6.2. A registered user shall be able to see his/her activity history such as his/her past answers, questions, posts.	
+   1.6.3. A registered user shall be able to see followers.	
+   1.6.4. Any user shall be able to see others’ profile pages.
 ```				
 					
 ###  1.7 Visualization					
