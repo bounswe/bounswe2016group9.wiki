@@ -12,4 +12,4 @@ I have had experience on web programming for 1 year.
 
 ## Contact me
 + serpil.kuzu@boun.edu.tr
-+ ![](https://media.licdn.com/mpr/mpr/shrinknp_400_400/AAEAAQAAAAAAAACwAAAAJDYyYjg3MDFjLTc0MGEtNDQ3Ni05Y2ZmLTFjMGNkOGQ0MjE4MQ.jpg)
++ [LinkedIn] (https://www.linkedin.com/in/serpil-kuzu-245a50b1)
