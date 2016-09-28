@@ -25,13 +25,12 @@
 					
 ###  1.2 Rating				
 ```					
-  * 1.2.1. Members shall be able to rate any posts.					
+  * 1.2.1. Members shall be able to rate any posts and comments.					
     ** 1.2.1.1. Members and guests shall be able to see rating of any post.					
   * 1.2.2. Members shall be able to rate relationships of subjects whether relationships are related or not					
   * 1.2.3. Members shall be able to select one of emotion in a given list in order to express his/her feelings.					
   * 1.2.4. Members shall be able to report any post.					
     ** 1.2.4.1. Members shall be able to imply the reason of report.					
-  * 1.2.5. Members shall be able to mark topics as important.					
 ```					
 					
 ###  1.3 Topics and Posts
@@ -53,7 +52,8 @@
      ** 1.4.1.1. The system shall show comments under the posts.				
      ** 1.4.3.2. The system shall show comments according to post time.				
      ** 1.4.3.3. The system shan't let registered user comment to closed topic.											
-   * 1.4.3. A registered user shall be able to vote for an comment.	
+   * 1.4.2. A registered user shall be able to vote for an comment.
+   * 1.4.3. A registered user shall be able to add tag to an comment.	
 ```
 
 ###  1.5 Search Topics And Users
