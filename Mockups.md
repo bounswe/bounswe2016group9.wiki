@@ -32,7 +32,7 @@ _The user can create content on this page and add Tags over this page. After use
 
 ###Search   
 
-_The user can search any page in our website. When the user hovers over the search panel, some options for detailed search appears. Such as searching for user, topic or Content. _   
+_The user can search any page in our website. When the user hovers over the search panel, some options for detailed search appears. Such as searching for user, topic or Content._   
 
 ![Search](http://i67.tinypic.com/2iqc23b.png)
 
