@@ -94,25 +94,25 @@
 ```		
 ###  1.8 Semantic Tag Content		
 ```  		
-  * 1.8.1 The system shall semantically tag the contents.    
-    ** 1.8.1.1 The system shall use a semantic tagging engine to add semantic tags to contents.				
-  * 1.8.2 The system shall relate the contents, having common semantic tags, in the database.
+  1.8.1 The system shall semantically tag the contents.    
+    1.8.1.1 The system shall use a semantic tagging engine to add semantic tags to contents.				
+  1.8.2 The system shall relate the contents, having common semantic tags, in the database.
 ```	
 
 ### 1.9 Tag Content
 ```
-   * 1.9.1 The System shall let users add tags to contents.
-     ** 1.9.1.1 The system shall let owner of a post tag the post.
-     ** 1.9.1.2 The system shall let users reading content tag content.
-   * 1.9.2 The system shall recommend tags to the users who want tag a content.
+   1.9.1 The System shall let users add tags to contents.
+     1.9.1.1 The system shall let owner of a post tag the post.
+     1.9.1.2 The system shall let users reading content tag content.
+   1.9.2 The system shall recommend tags to the users who want tag a content.
 ```
 ### 1.10 Subject Tracking
 ```
-   * 1.10.1 The system shall keep the contents in subjects.
-     ** 1.10.1.1 The system shall collect contents corresponding the same subject in a group.
-     ** 1.10.1.2 The system shall let a content being in different subjects.
-   * 1.10.2 The system shall keep information about statistics about subjects.
-   * 1.10.3 The system shall let creator of a subject see statistics about the subject.
+   1.10.1 The system shall keep the contents in subjects.
+     1.10.1.1 The system shall collect contents corresponding the same subject in a group.
+     1.10.1.2 The system shall let a content being in different subjects.
+   1.10.2 The system shall keep information about statistics about subjects.
+   1.10.3 The system shall let creator of a subject see statistics about the subject.
 ```
 
 					
@@ -124,19 +124,19 @@
 ```	
 ###2.2. Availability
 ```	
-   * 2.2.1 The system shall be implemented as both web and Android application.
-   * 2.2.2 The system shall be supported by latest versions of Mozilla Firefox, Google Chrome, Internet Explorer, Opera and Safari. 
+   2.2.1 The system shall be implemented as both web and Android application.
+   2.2.2 The system shall be supported by latest versions of Mozilla Firefox, Google Chrome, Internet Explorer, Opera and Safari. 
 ```	
 
 ###2.3. Languages
 ```	
-   * 2.3.1 Default language of the system shall be English 
-   * 2.3.2 The system shall provide a language selection section to user.
+   2.3.1 Default language of the system shall be English 
+   2.3.2 The system shall provide a language selection section to user.
 ```	
 ###2.4. Usability
 ```	
-   * 2.4.1 The system shall provide a well-structured user manual for newcomers.
-   * 2.4.2 The system shall have an interface in which the system elements within the system including human elements interact with each other easily according to **IEEE 9.4.7** 
+   2.4.1 The system shall provide a well-structured user manual for newcomers.
+   2.4.2 The system shall have an interface in which the system elements within the system including human elements interact with each other easily according to **IEEE 9.4.7** 
    	
 					
 ```					
