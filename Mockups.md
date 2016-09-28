@@ -1,30 +1,42 @@
 ##Website Mockups##
 
-###NewsFeed
+###NewsFeed   
 
+When the user visits the page and after logging in to the system, he/she is directed to the newsfeed of him/her. In this page he/she sees the contributions of people he/she follows and trending topic of the day. When he/she click to go to map button, the user is redirected to the map that contains all content of the page. 
 ![NewsFeed](http://i63.tinypic.com/mtxmwz.jpg)
 
-###Relations Map
+###Relations Map   
 
+The user takes a glance at the map and clicks the topic which he/she is interested in. Over this map the user can add relation by using the add relation button. Moreover the user can contribute after clicking.
 ![Relations Map](http://i64.tinypic.com/2luca5v.jpg)
 
-###Profile
+###Profile   
+
+The user clicks his/her profile page. In his/her profile page, he/she can edit own profile information by clciking "edit profile". The user may get around the contributions that he/she has done before by clicking the topics' header
 
 ![Profile](http://i64.tinypic.com/dpv1h5.jpg)
 
-###Comment on Content   
+###Comment on Content  
+
+The user not only can comment into the topic that he/she is interested in, but also the user can rate the topic.
 
 ![Comment](http://i63.tinypic.com/k13oxv.png)
 
 ###Create Content 
 
+The user can create content on this page and add Tags over this page. After user created the content, our system offers some tags to the topic. When the user clicks "share", it's directly posted and added to the map. 
+
 ![Create Content](http://i68.tinypic.com/2eq6lnq.png)
 
-###Search
+###Search   
+
+The user can search any page in our website. When the user hovers over the search panel, some options for detailed search appears. Such as searching for user, topic or Content. 
 
 ![Search](http://i67.tinypic.com/2iqc23b.png)
 
 ###Search Results with semantic annotation
+
+The result of the search is created according to semantic annotation. The results are shown in a tabular format.
 
 ![Search Results](http://i68.tinypic.com/bdw194.png)
 
