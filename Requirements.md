@@ -50,8 +50,8 @@
 ```	
    1.4.1. The system shall let registered user add their comments to any topics.
      1.4.1.1. The system shall show comments under the posts.				
-     1.4.3.2. The system shall show comments according to post time.				
-     1.4.3.3. The system shan't let registered user comment to closed topic.											
+     1.4.1.2. The system shall show comments according to post time.				
+     1.4.1.3. The system shan't let registered user comment to closed topic.											
    1.4.2. A registered user shall be able to vote for an comment.
    1.4.3. A registered user shall be able to add tag to an comment.	
 ```
