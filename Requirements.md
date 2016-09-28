@@ -48,12 +48,12 @@
 ```
 ###  1.4 Comment 
 ```	
-   * 1.4.1. The system shall let registered user add their comments to any topics.
-     ** 1.4.1.1. The system shall show comments under the posts.				
-     ** 1.4.3.2. The system shall show comments according to post time.				
-     ** 1.4.3.3. The system shan't let registered user comment to closed topic.											
-   * 1.4.2. A registered user shall be able to vote for an comment.
-   * 1.4.3. A registered user shall be able to add tag to an comment.	
+   1.4.1. The system shall let registered user add their comments to any topics.
+     1.4.1.1. The system shall show comments under the posts.				
+     1.4.3.2. The system shall show comments according to post time.				
+     1.4.3.3. The system shan't let registered user comment to closed topic.											
+   1.4.2. A registered user shall be able to vote for an comment.
+   1.4.3. A registered user shall be able to add tag to an comment.	
 ```
 
 ###  1.5 Search Topics And Users
@@ -84,13 +84,13 @@
 					
 ###  1.7 Visualization					
 ```
-   * 1.7.1. The application should look like a great graph which related topics are connected with strings.					
-     ** 1.7.1.1 Topics should look like a giant dot, unless clicking on it. 					
-     ** 1.7.1.2 If a user clicks on a topic, the system shall show its related contents.					
-     ** 1.7.1.3 Each relation should be in different HEX color depending on relation type.	
-     ** 1.7.1.4 Relations can be unidirectional or bi-directional.	
-     ** 1.7.1.5 There can be many relations between two topic/content. 	The system shows the relation with high rating.		
-    * 1.7.2. Contributor, rating and emotions of a post should be connected to post with strings. 					
+   1.7.1. The application should look like a great graph which related topics are connected with strings.					
+     1.7.1.1 Topics should look like a giant dot, unless clicking on it. 					
+     1.7.1.2 If a user clicks on a topic, the system shall show its related contents.					
+     1.7.1.3 Each relation should be in different HEX color depending on relation type.	
+     1.7.1.4 Relations can be unidirectional or bi-directional.	
+     1.7.1.5 There can be many relations between two topic/content. 	The system shows the relation with high rating.		
+    1.7.2. Contributor, rating and emotions of a post should be connected to post with strings. 					
 ```		
 ###  1.8 Semantic Tag Content		
 ```  		
@@ -119,8 +119,8 @@
 ##2. NONFUNCTIONAL REQUIREMENTS
 ###2.1. Security
 ```					
-   * 2.1.1 Information of users shall not be shared with any person or third party companies.
-   * 2.1.2 Password of users shall be stored as encrypted using RSA crypto system. 
+   2.1.1 Information of users shall not be shared with any person or third party companies.
+   2.1.2 Password of users shall be stored as encrypted using RSA crypto system. 
 ```	
 ###2.2. Availability
 ```	
