@@ -17,34 +17,34 @@
 ## 1 FUNCTIONAL REQUIREMENTS 
 ###  1.1 Sign In-Up		
 ```  		
-  * 1.1.1 The system shall let guest user register with an unregistered, an username e-mail and a proper password.
-  * 1.1.2 The system shall let registered users sign in providing her\his correct e-mail and password				
-  * 1.1.3 The system shall let user have an option to request a new password in case of that s/he forgets her/his password
+  1.1.1 The system shall let guest user register with an unregistered, an username e-mail and a proper password.
+  1.1.2 The system shall let registered users sign in providing her\his correct e-mail and password				
+  1.1.3 The system shall let user have an option to request a new password in case of that s/he forgets her/his password
 ```
     				
 					
 ###  1.2 Rating				
 ```					
-  * 1.2.1. Members shall be able to rate any posts and comments.					
-    ** 1.2.1.1. Members and guests shall be able to see rating of any post.					
-  * 1.2.2. Members shall be able to rate relationships of subjects whether relationships are related or not					
-  * 1.2.3. Members shall be able to select one of emotion in a given list in order to express his/her feelings.					
-  * 1.2.4. Members shall be able to report any post.					
-    ** 1.2.4.1. Members shall be able to imply the reason of report.					
+  1.2.1. Members shall be able to rate any posts and comments.					
+    1.2.1.1. Members and guests shall be able to see rating of any post.					
+  1.2.2. Members shall be able to rate relationships of subjects whether relationships are related or not					
+  1.2.3. Members shall be able to select one of emotion in a given list in order to express his/her feelings.					
+  1.2.4. Members shall be able to report any post.					
+    1.2.4.1. Members shall be able to imply the reason of report.					
 ```					
 					
 ###  1.3 Topics and Posts
 ```					
-   * 1.3.1. The system shall let registered user create a topic.					
-     ** 1.3.1.1. The system shall let registered user approve the topics before they are posted. 				
-     ** 1.3.1.2. The system shan't let a creation of a topic with same title.				
-   * 1.3.2. The system shall let registered user relate a topic to earlier topics with relationship.	
-   * 1.3.3. The system shall let registered user add tags to her/his topics.			
-   * 1.3.4. The system shall let registered user create a content under a topic.	
-     ** 1.3.4.1. A registered user shall be able to add a media to the post.
-     ** 1.3.4.2. A registered user shall be able to specify a header name. 
-     ** 1.3.4.3. A registered user shall be able to create relation between his/her post and another post or topic.		
-     ** 1.3.4.4. A registered user shall be able to add tags to his/her post.
+   1.3.1. The system shall let registered user create a topic.					
+     1.3.1.1. The system shall let registered user approve the topics before they are posted. 				
+     1.3.1.2. The system shan't let a creation of a topic with same title.				
+   1.3.2. The system shall let registered user relate a topic to earlier topics with relationship.	
+   1.3.3. The system shall let registered user add tags to her/his topics.			
+   1.3.4. The system shall let registered user create a content under a topic.	
+     1.3.4.1. A registered user shall be able to add a media to the post.
+     1.3.4.2. A registered user shall be able to specify a header name. 
+     1.3.4.3. A registered user shall be able to create relation between his/her post and another post or topic.		
+     1.3.4.4. A registered user shall be able to add tags to his/her post.
 ```
 ###  1.4 Comment 
 ```	
