@@ -17,7 +17,7 @@
 ## 1 FUNCTIONAL REQUIREMENTS 
 ###  1.1 Sign In-Up		
 ```  		
-  1.1.1 The system shall let guest user register with an unregistered, an username e-mail and a proper password.
+  1.1.1 The system shall let guest users register with an unused username, an e-mail and a proper password.
   1.1.2 The system shall let registered users sign in providing her\his correct e-mail and password				
   1.1.3 The system shall let user have an option to request a new password in case of that s/he forgets her/his password
 ```
@@ -27,7 +27,7 @@
 ```					
   1.2.1. Members shall be able to rate any posts and comments.					
     1.2.1.1. Members and guests shall be able to see rating of any post.					
-  1.2.2. Members shall be able to rate relationships of subjects whether relationships are related or not					
+  1.2.2. Members shall be able to rate relationships of subjects whether relationships are related or not.					
   1.2.3. Members shall be able to select one of emotion in a given list in order to express his/her feelings.					
   1.2.4. Members shall be able to report any post.					
     1.2.4.1. Members shall be able to imply the reason of report.					
