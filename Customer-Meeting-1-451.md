@@ -19,6 +19,9 @@
 
 
 ## Agenda
++    Requirements
++    Mockups
++    Visualization part
 
 ## Meeting Objectives
 
