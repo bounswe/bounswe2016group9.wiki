@@ -1,9 +1,11 @@
 **Time:** 29/06/2016 - Thursday, 1:00 am - 2:00 am
+
 **Location:** BM A2
+
 **Subject:**
 
 
-## Participants
+**Participants**
 ---
 +    Ömer Faruk Tayfur
 +    Işıl Kurt
