@@ -23,7 +23,7 @@ We are the team of CMPE Junior students who come together to develop a project f
 ##Meetings (451)
 
 +    [Week 1 Meeting - 09/26/16 Monday Ağaç Ev] (Meeting1 451) 
-+    [Customer Meeting 1 - 09/29/16 Thursday BM-A2] (Customer Meeting 1)
++    [Customer Meeting 1 - 09/29/16 Thursday BM-A2] (Customer1 451)
 
 ## Meetings (352)
 
