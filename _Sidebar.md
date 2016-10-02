@@ -43,7 +43,7 @@
 ##Meetings (451)
 
 +    [Week 1 Meeting - 09/26/16 ] (Meeting1 451) 
-+    [Customer Meeting 1 - 09/29/16 ] (Customer Meeting 1)
++    [Customer Meeting 1 - 09/29/16 ] (Customer Meeting 1 451)
 
 ##Meetings (352)
 
