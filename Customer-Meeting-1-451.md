@@ -22,9 +22,12 @@
 +    Requirements
 +    Mockups
 +    Visualization part
++    New group members
 
 ## Meeting Objectives
-
++    Review of the project requirements
++    Get feedback on mockups (web and mobile designs)
++    Adaptation of new members
 
 ## What will be done ? 
 +   Add agenda to meeting notes.
