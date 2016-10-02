@@ -32,4 +32,6 @@
 +   Create a heading for 'Relationship'.
 +   Decide on 'News Feed' part. Will it be included in the project? Remove it from mockups or add the requirements for this part.
 +   In case 'News Feed' is included, make contents clear.
-+   
++   Determine the details of general map and zoomed map.
++   Decide: Do we show the posts on general map or zoomed map?
++   Decide on visualization part of the project. (Mobile vs Web)
