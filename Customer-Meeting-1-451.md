@@ -2,9 +2,6 @@
 
 **Location:** BM A2
 
-**Subject:**
-
-
 **Participants**
 ---
 +    Ömer Faruk Tayfur
