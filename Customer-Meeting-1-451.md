@@ -1,4 +1,4 @@
-**Time:** 29/06/2016 - Thursday, 1:00 am - 2:00 am
+**Time:** 29/06/2016 - Thursday, 1:00 pm - 2:00 pm
 
 **Location:** BM A2
 
