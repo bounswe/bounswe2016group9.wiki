@@ -103,10 +103,11 @@
 
 ### 1.9 Tag Content
 ```
-   1.9.1 The System shall let users add tags to contents.
+   1.9.1 The system shall let users add tags to posts.
      1.9.1.1 The system shall let owner of a post tag the post.
-     1.9.1.2 The system shall let users reading content tag content.
-   1.9.2 The system shall recommend tags to the users who want tag a content.
+     1.9.1.2 The system shall let users reading post tag the post.
+   1.9.2 The system shall recommend tags to the users who want to tag a content.
+   1.9.3 The system shall let members add tags to topics.
 ```
 ### 1.10 Subject Tracking
 ```
