@@ -19,9 +19,9 @@
 ## 1 FUNCTIONAL REQUIREMENTS 
 ###  1.1 Sign In-Up		
 ```  		
-  1.1.1 The system shall let guest users register with an unused username, an e-mail and a proper password.
-  1.1.2 The system shall let registered users sign in providing her\his correct e-mail and password				
-  1.1.3 The system shall let user have an option to request a new password in case of that s/he forgets her/his password
+  1.1.1 The system shall let guest users register with an unique username, an e-mail and a proper password.
+  1.1.2 The system shall let registered users sign in providing her\his correct e-mail and password.				
+  1.1.3 The system shall let user have an option to reset password in case of that s/he forgets her/his password.
 ```
     				
 					
