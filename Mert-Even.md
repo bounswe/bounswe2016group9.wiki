@@ -5,5 +5,3 @@ My name is Mert Even. I'm a senior computer engineering student in Bogazici Univ
 ## Contact
 
 mert.even@boun.edu.tr
-
-Test
