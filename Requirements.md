@@ -4,13 +4,15 @@
 **Member:** A user that is registered to the system.	
 **Guest User:**  A user that is not registered to the system.	
 **Sign In:** Entering the system as a member with a correct username or e-mail address and a password.	
-**Sign Up:** Registering the system as a member by providing an unregistered e-mail address and a proper password with 6-127 characters. 	
-**Topic:** A subject that you talk or write about.	
-**Rate:** Judging the quality or ability of someone or something.	
-**Relationship:** A connection between two or more topics.	
-**Answer and Comment:** Adding an opinion or information related to a topic or a question under that post.	
-**Profile Page:** Section that includes a user's personal information, profile picture and contribution of his\her.  	
-**Emotion :** A button that included set of feelings in order to express.	
+**Sign Up:** Registering the system as a member by providing an unregistered e-mail address and a proper password with 6-127 characters.	
+**Topic:** A subject that you talk or write about. Topics and their relations are shown in graph.        
+**Post:** Writings about a specific topic. Posts can include media.                 
+**Comment:** Adding an opinion  related to a specific post.        	
+**Rate:** Judging the quality of topics, posts, comments and relations between topics.	
+**Relation:** A connection between two topics. 	
+**Profile Page:** Section that includes a user's personal information, profile picture and his\her activity in system.   	
+**Emotion :** An option for expressing thoughts to a post in a given set of feelings.
+  	
 
 
 # REQUIREMENTS
