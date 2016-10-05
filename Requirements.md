@@ -20,8 +20,8 @@
 ###  1.1 Sign In-Up		
 ```  		
   1.1.1 The system shall let guest users register with an unique username, an e-mail and a proper password.
-  1.1.2 The system shall let registered users sign in providing her\his correct e-mail and password.				
-  1.1.3 The system shall let user have an option to reset password in case of that s/he forgets her/his password.
+  1.1.2 The system shall let member sign in providing her\his correct e-mail and password.				
+  1.1.3 The system shall let member have an option to reset password in case of that s/he forgets her/his password.
 ```
     				
 					
@@ -50,12 +50,12 @@
 ```
 ###  1.4 Comment 
 ```	
-   1.4.1. The system shall let registered user add their comments to any topics.
+   1.4.1. The system shall let members add their comments to any topics.
      1.4.1.1. The system shall show comments under the posts.				
-     1.4.1.2. The system shall show comments according to post time.				
-     1.4.1.3. The system shan't let registered user comment to closed topic.											
-   1.4.2. A registered user shall be able to vote for an comment.
-   1.4.3. A registered user shall be able to add tag to an comment.	
+     1.4.1.2. The system shall show comments according to written time.				
+     1.4.1.3. The system shall not let registered user comment to closed topic.											
+   1.4.2. A member shall be able to vote for an comment.
+   1.4.3. A member shall be able to add tag to an comment.	
 ```
 
 ###  1.5 Search Topics And Users
