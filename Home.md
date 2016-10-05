@@ -7,7 +7,6 @@ We are the team of CMPE Junior students who come together to develop a project f
 +    [Mehmet Doğan](Mehmet Doğan)
 +    [Işıl Kurt](Işıl Kurt)
 +    [Ömer Faruk Tayfur] (Ömer Faruk Tayfur)
-+    [Ali Kireçligöl] (Ali Kireç)
 +    [Abdulmenaf Kasap] (Abdulmenaf Kasap)
 +    [Seha Yiğit Güryol] (Seha Yiğit)
 +    [Haluk Aydın] (Haluk Aydın)
