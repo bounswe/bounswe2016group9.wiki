@@ -5,5 +5,6 @@ User
 Member   
 Guest   
 Rate   
-Relation 
-Emotion   
+Relation   
+Emotion    
+Activity   
