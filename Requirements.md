@@ -29,7 +29,7 @@
 ```					
   1.2.1. Members shall be able to rate any posts and comments.					
     1.2.1.1. Members and guests shall be able to see rating of any post.					
-  1.2.2. Members shall be able to rate relationships of subjects whether relationships are related or not.					
+  1.2.2. Members shall be able to rate relationships.					
   1.2.3. Members shall be able to select one of emotion in a given list in order to express his/her feelings.					
   1.2.4. Members shall be able to report any post.					
     1.2.4.1. Members shall be able to imply the reason of report.					
