@@ -57,7 +57,8 @@
      1.4.1.1. A registered user shall be able to add a media to the post.			
      1.4.4.2. A registered user shall be able to add tags to his/her post.
    1.4.2. The system shall let registered user add tags to posts.
-
+   1.4.3. The system shall let registered user add posts to his/her favorites.
+   1.4.4. The system shall let registered user close his/her post.
 ```
 
 ###  1.5 Comment 
