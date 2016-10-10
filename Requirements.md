@@ -9,7 +9,7 @@
 **Post:** Writings about a specific topic. Posts can include media.                 
 **Comment:** Adding an opinion  related to a specific post.        	
 **Rate:** Judging the quality of topics, posts, comments and relations between topics / posts.	
-**Relation:** A connection between two topics / posts.  
+**Relation:** A connection between two topics.  
 **Profile Page:** Section that includes a user's personal information, profile picture and his\her activity in system.   	
 **Emotion:** An option for expressing thoughts to a post in a given set of feelings.	    
 **Trending:** Topics that have contributions most often on website or application at a particular time.	    
@@ -55,10 +55,8 @@
 ```					
    1.4.1. The system shall let member create a post under a topic.				
      1.4.1.1. A registered user shall be able to add a media to the post.			
-     1.4.1.2. A registered user shall be able to create relation between his/her post and another post or topic.
-     1.4.4.3. A registered user shall be able to add tags to his/her post.
-   1.4.2. The system shall let registered user relate a post to earlier topics or posts with relationship.
-   1.4.3. The system shall let registered user add tags to posts.
+     1.4.4.2. A registered user shall be able to add tags to his/her post.
+   1.4.2. The system shall let registered user add tags to posts.
 ```
 
 ###  1.5 Comment 
@@ -136,9 +134,9 @@
 
 ### 1.12 Relationships
 ```
-   1.12.1 The system shall be able to add a relation among topics and posts.
+   1.12.1 The system shall be able to add a relation among topics.
       1.12.1.1 Relations can be unidirectional or bi-directional.	
-      1.12.1.2 There can be many relations between two topic/content.
+      1.12.1.2 There can be many relations between two topic.
    1.12.4 Members shall be able to rate relationships.
 ```
 					
