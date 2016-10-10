@@ -18,7 +18,7 @@
 **Notification :** Information alerts for new posts that added to topics that are in favorites by user or new comments that are entered to a post that is posted by user.	    
 **Summary :** A post that generally explains the topic and take some parts of others posts and summarize them.	    
 **Following:** The user that you want to follow his/her activities.	    
-**Favorite:** The topic that you like.	    
+**Favorite:** The post that you like.	    
 **Activity:** Any contribution of a user or rating, adding relation, following a user.	    
 **Tag:**.	    
 **Semantic Tag :**
@@ -57,6 +57,7 @@
      1.4.1.1. A registered user shall be able to add a media to the post.			
      1.4.4.2. A registered user shall be able to add tags to his/her post.
    1.4.2. The system shall let registered user add tags to posts.
+
 ```
 
 ###  1.5 Comment 
