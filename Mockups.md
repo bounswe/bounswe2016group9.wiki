@@ -1,69 +1,85 @@
 ##Website Mockups##
 
-###NewsFeed   
-
-   _When the user visits the page and after logging in to the system, he/she is directed to the newsfeed of him/her. In this page he/she sees the contributions of people he/she follows and trending topic of the day. When he/she click to go to map button, the user is redirected to the map that contains all content of the page._    
-
-![NewsFeed](http://i63.tinypic.com/mtxmwz.jpg)
-
-###Relations Map   
-
-   _The user takes a glance at the map and clicks the topic which he/she is interested in. Over this map the user can add relation by using the add relation button. Moreover the user can contribute after clicking._   
-
-![Relations Map](http://i64.tinypic.com/2luca5v.jpg)
-
 ###Profile   
 
-_The user clicks his/her profile page. In his/her profile page, he/she can edit own profile information by clciking "edit profile". The user may get around the contributions that he/she has done before by clicking the topics' header_  
+_The user clicks his/her profile page. The user may get around the contributions that he/she has done before by clicking the topics' header and s/he can see his/her favorites topics and users. The user can also check his/her following users and followers _  
 
-![Profile](http://i64.tinypic.com/dpv1h5.jpg)
+![Profile](http://i66.tinypic.com/dcr2bc.png)
 
-###Comment on Content  
+###Home Page   
 
-_The user not only can comment into the topic that he/she is interested in, but also the user can rate the topic._   
+_On home page, the user sees recent contributions made by users that s/he follows _  
 
-![Comment](http://i63.tinypic.com/k13oxv.png)
+![Home Page](http://i67.tinypic.com/30cafcz.png)
 
-###Create Content 
+###Notification   
 
-_The user can create content on this page and add Tags over this page. After user created the content, our system offers some tags to the topic. When the user clicks "share", it's directly posted and added to the map._   
+_The user get notified when other users' actions or contributions related to him/her are made_  
 
-![Create Content](http://i68.tinypic.com/2eq6lnq.png)
+![Notification](http://i67.tinypic.com/33to7ew.png)
 
-###Search   
+###What's Going On   
 
-_The user can search any page in our website. When the user hovers over the search panel, some options for detailed search appears. Such as searching for user, topic or Content._   
+_The user clicks on "What's Going On" button. Then s/he sees trending topics on the map without links _  
 
-![Search](http://i67.tinypic.com/2iqc23b.png)
+![What's Going On](http://i66.tinypic.com/1zqsq2t.png)
 
-###Search Results with semantic annotation
+###Relations   
 
-_The result of the search is created according to semantic annotation. The results are shown in a tabular format._   
+_The user takes a glance at the map and clicks the topic which he/she is interested in. Over this map the user see relations by clicking the link between two topics_  
 
-![Search Results](http://i68.tinypic.com/bdw194.png)
+![Relations](http://i65.tinypic.com/vmyvsj.png)
 
-##Android Mockups##
+###Add Relations   
 
-###Home
+_The user clicks "Add Relation" button then enters topics which s/he wants to relate and describes the relation briefly_  
 
-![Home](https://raw.githubusercontent.com/bounswe/bounswe2016group9/master/images/Android%20-%20Home.png)
+![Add Relations](http://i64.tinypic.com/11u7xu0.png)
 
-###Profile
+###More Relations   
 
-![Home](https://raw.githubusercontent.com/bounswe/bounswe2016group9/master/images/Android%20-%20Profile.png)
+_The user clicks on "Daha Fazla Göster" button. Then all the relations are shown on the new page. Trending, newest or most rated relations can be seen under the tabs_  
 
-###Comment
+![More Relations](http://i67.tinypic.com/23uod8j.png)
 
- ![comment](http://i64.tinypic.com/2wqsluf.jpg)
+###Map Focus   
 
-###Create Content
+_The user clicks on a topic on the map. Then the map focused on this topic shows most related topics _  
 
-![Create Content](http://i66.tinypic.com/r02ibn.jpg)
+![Map Focus](http://i67.tinypic.com/2ivcpqc.png)
 
-###Search 
+###Map Zoom   
 
-![](http://i67.tinypic.com/vqgrhi.jpg)
+_Extended map zoom for trending topic_  
 
-###Search Results 
+![Map Zoom](http://i63.tinypic.com/2nc0vwm.png)
 
-![](http://i65.tinypic.com/x26xko.jpg)
+###Create Topic   
+
+_The user clicks "Create Topic" button then enters name and tags of the topic. Then the topic is created and the map focuses on this topic_  
+
+![Create Topic](http://i65.tinypic.com/34si8t3.png)
+
+
+###Topic Header Page  
+
+_The user clicks on the topic when the map already focused on the topic. Then s/he see all posts of that topic in order _  
+
+![Topic Header Page](http://i64.tinypic.com/wgyp0k.png)
+
+
+###Create Post   
+
+_The user clicks on "Create post" button on the topics header page. Then enters needed information to create a post_  
+
+![Create Post](http://i64.tinypic.com/24but1k.png)
+
+
+###Create Comment   
+
+_The user clicks on "Add comment" button under the post on the topics header page. Then enters a comment to create a post_  
+
+![Create Comment](http://i66.tinypic.com/f1ik4n.png)
+
+
+
