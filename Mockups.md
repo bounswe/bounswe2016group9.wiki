@@ -14,7 +14,7 @@ _On home page, the user sees recent contributions made by users that s/he follow
 
 ###Notification   
 
-_The user get notified when other users' actions or contributions related to him/her are made_  
+_The user gets notified when other users related to him/her makes any actions or contributions._  
 
 ![Notification](http://i67.tinypic.com/33to7ew.png)
 
@@ -26,7 +26,7 @@ _The user clicks on "What's Going On" button. Then s/he sees trending topics on 
 
 ###Relations   
 
-_The user takes a glance at the map and clicks the topic which he/she is interested in. Over this map the user see relations by clicking the link between two topics_  
+_The user takes a glance at the map and clicks the topic which he/she is interested in. Over this map the user sees relations by clicking the link between two topics_  
 
 ![Relations](http://i65.tinypic.com/vmyvsj.png)
 
@@ -38,7 +38,7 @@ _The user clicks "Add Relation" button then enters topics which s/he wants to re
 
 ###More Relations   
 
-_The user clicks on "Daha Fazla Göster" button. Then all the relations are shown on the new page. Trending, newest or most rated relations can be seen under the tabs_  
+_The user clicks on "Show More" button. Then all the relations are shown on the new page. Trending, newest or most rated relations can be seen under the tabs_  
 
 ![More Relations](http://i67.tinypic.com/23uod8j.png)
 
@@ -63,7 +63,7 @@ _The user clicks "Create Topic" button then enters name and tags of the topic. T
 
 ###Topic Header Page  
 
-_The user clicks on the topic when the map already focused on the topic. Then s/he see all posts of that topic in order _  
+_The user clicks on the topic when the map already focused on the topic. Then s/he sees all posts of that topic in order _  
 
 ![Topic Header Page](http://i64.tinypic.com/wgyp0k.png)
 
@@ -77,7 +77,7 @@ _The user clicks on "Create post" button on the topics header page. Then enters 
 
 ###Create Comment   
 
-_The user clicks on "Add comment" button under the post on the topics header page. Then enters a comment to create a post_  
+_The user clicks on "Add comment" button under the post on the topics header page. Then s/he enters a comment to create a post_  
 
 ![Create Comment](http://i66.tinypic.com/f1ik4n.png)
 
