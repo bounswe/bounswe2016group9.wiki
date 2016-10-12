@@ -2,13 +2,13 @@
 
 ###Profile   
 
-_The user clicks his/her profile page. The user may get around the contributions that he/she has done before by clicking the topics' header and s/he can see his/her favorites topics and users. The user can also check his/her following users and followers _  
+_The user clicks his/her profile page. The user may get around the contributions that he/she has done before by clicking the topics' header and s/he can see his/her favorites topics and users. The user can also check his/her following users and followers_  
 
 ![Profile](http://i66.tinypic.com/dcr2bc.png)
 
 ###Home Page   
 
-_On home page, the user sees recent contributions made by users that s/he follows _  
+_On home page, the user sees recent contributions made by users that s/he follows_  
 
 ![Home Page](http://i67.tinypic.com/30cafcz.png)
 
@@ -20,7 +20,7 @@ _The user gets notified when other users related to him/her makes any actions or
 
 ###What's Going On   
 
-_The user clicks on "What's Going On" button. Then s/he sees trending topics on the map without links _  
+_The user clicks on "What's Going On" button. Then s/he sees trending topics on the map without links_  
 
 ![What's Going On](http://i66.tinypic.com/1zqsq2t.png)
 
@@ -44,7 +44,7 @@ _The user clicks on "Show More" button. Then all the relations are shown on the 
 
 ###Map Focus   
 
-_The user clicks on a topic on the map. Then the map focused on this topic shows most related topics _  
+_The user clicks on a topic on the map. Then the map focused on this topic shows most related topics_  
 
 ![Map Focus](http://i67.tinypic.com/2ivcpqc.png)
 
@@ -63,7 +63,7 @@ _The user clicks "Create Topic" button then enters name and tags of the topic. T
 
 ###Topic Header Page  
 
-_The user clicks on the topic when the map already focused on the topic. Then s/he sees all posts of that topic in order _  
+_The user clicks on the topic when the map already focused on the topic. Then s/he sees all posts of that topic in order_  
 
 ![Topic Header Page](http://i64.tinypic.com/wgyp0k.png)
 
