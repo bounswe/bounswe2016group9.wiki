@@ -1,85 +1,130 @@
-##Website Mockups##
-
-###Profile   
-
-_The user clicks his/her profile page. The user may get around the contributions that he/she has done before by clicking the topics' header and s/he can see his/her favorites topics and users. The user can also check his/her following users and followers_  
-
-![Profile](http://i66.tinypic.com/dcr2bc.png)
+#Website Mockups
 
 ###Home Page   
 
-_On home page, the user sees recent contributions made by users that s/he follows_  
+_The user login to the system and directed to home page. On home page the user sees recent contributions made by users that s/he follows._  
 
-![Home Page](http://i67.tinypic.com/30cafcz.png)
+![Home Page](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/1%20-%20Home.png)
 
-###Notification   
+###Profile   
+
+_The user clicks his/her profile page. The user may get around the contributions that he/she has done before by clicking the topics' header and s/he can see his/her favourites topics and users. The user can also check his/her following users and followers._  
+
+![Profile](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/2%20-%20Profile.png)
+
+###Notifications   
 
 _The user gets notified when other users related to him/her makes any actions or contributions._  
 
-![Notification](http://i67.tinypic.com/33to7ew.png)
+![Notifications](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/3%20-%20Notification.png)
 
-###What's Going On   
+###Grappi   
 
-_The user clicks on "What's Going On" button. Then s/he sees trending topics on the map without links_  
+_The user clicks on "Grappi" button. Then s/he sees trending topics on the map without relations._  
 
-![What's Going On](http://i66.tinypic.com/1zqsq2t.png)
+![Grappi](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/4%20-%20Grappi.png)
+
+###Topic Map 
+
+_The user clicks on a topic on Grappi then the map focuses on this topic and shows most related topics._  
+
+![Topic Map](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/5%20-%20Topic%20Map.png)
+
+###Change Topic
+
+_The user changes topic and focuses on another topic._  
+
+![Change Topic](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/6%20-%20Change%20Topic.png)
 
 ###Relations   
 
-_The user takes a glance at the map and clicks the topic which he/she is interested in. Over this map the user sees relations by clicking the link between two topics_  
+_The user takes a glance at the topic map and clicks the topic which he/she is interested in. Over this map the user sees relations by clicking the link between two topics._  
 
-![Relations](http://i65.tinypic.com/vmyvsj.png)
-
-###Add Relations   
-
-_The user clicks "Add Relation" button then enters topics which s/he wants to relate and describes the relation briefly_  
-
-![Add Relations](http://i64.tinypic.com/11u7xu0.png)
+![Relations](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/7%20-%20Relations.png)
 
 ###More Relations   
 
-_The user clicks on "Show More" button. Then all the relations are shown on the new page. Trending, newest or most rated relations can be seen under the tabs_  
+_The user clicks on "See more..." then all the relations are shown on the new page._  
 
-![More Relations](http://i67.tinypic.com/23uod8j.png)
-
-###Map Focus   
-
-_The user clicks on a topic on the map. Then the map focused on this topic shows most related topics_  
-
-![Map Focus](http://i67.tinypic.com/2ivcpqc.png)
-
-###Map Zoom   
-
-_Extended map zoom for trending topic_  
-
-![Map Zoom](http://i63.tinypic.com/2nc0vwm.png)
+![More Relations](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/8%20-%20More%20Relations.png)
 
 ###Create Topic   
 
-_The user clicks "Create Topic" button then enters name and tags of the topic. Then the topic is created and the map focuses on this topic_  
+_The user clicks "Create Topic" button then enters name and tags of the topic. Then the topic is created and the map focuses on this topic._  
 
-![Create Topic](http://i65.tinypic.com/34si8t3.png)
+![Create Topic](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/9%20-%20Create%20Topic.png)
 
+###Add Relation
 
-###Topic Header Page  
+_The user clicks "Add Relation" button then enters topics which s/he wants to relate and describes the relation briefly._  
 
-_The user clicks on the topic when the map already focused on the topic. Then s/he sees all posts of that topic in order_  
+![Add Relation](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/10%20-%20Add%20Relation.png)
 
-![Topic Header Page](http://i64.tinypic.com/wgyp0k.png)
+###Topic Page  
 
+_The user clicks on the topic when the map already focused on the topic. Then s/he sees all posts of that topic in order._  
+
+![Topic Page](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/11%20-%20Topic%20Page.png)
 
 ###Create Post   
 
-_The user clicks on "Create post" button on the topics header page. Then enters needed information to create a post_  
+_The user clicks on "Create post" button on the topics header page. Then enters needed information to create a post._  
 
-![Create Post](http://i64.tinypic.com/24but1k.png)
+![Create Post](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/12%20-%20Create%20Post.png)
 
+###Comment   
 
-###Create Comment   
+_The user clicks on "Add comment" button under the post on the topics header page. Then s/he enters a comment to make a comment._  
 
-_The user clicks on "Add comment" button under the post on the topics header page. Then s/he enters a comment to create a post_  
-
-![Create Comment](http://i66.tinypic.com/f1ik4n.png)
-
+![Comment](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/web/13%20-%20Comment%20.png)
 
 
+#Android Mockups
+
+###Home Page, Side Bar and Grappi   
+
+![Home Page and Grappi](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/1-%20Android%20-%20Home%20-%20Grappi.png)
+
+###Profile   
+
+![Profile](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/2%20-%20Android%20-%20Profile.png)
+
+###Notifications   
+
+![Notifications](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/3%20-%20Android%20-%20Notification.png)
+
+###Topic Map 
+
+![Topic Map](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/5%20-%20Android%20-%20Topic%20Map.png)
+
+###Change Topic
+
+![Change Topic](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/6%20-%20Android%20-%20Change%20Topic.png)
+
+###Relations   
+
+![Relations](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/7%20-%20Android%20-%20Relations.png)
+
+###More Relations   
+
+![More Relations](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/8%20-%20Android%20-%20More%20Relations.png)
+
+###Create Topic   
+
+![Create Topic](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/9%20-%20Android%20-%20Create%20Topic.png)
+
+###Add Relation
+
+![Add Relation](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/10%20-%20Android%20-%20Add%20Relation.png)
+
+###Topic Page  
+
+![Topic Page](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/11%20-%20Android%20-%20Topic%20Page.png)
+
+###Create Post     
+
+![Create Post](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/12%20-%20Android%20-%20Create%20Post.png)
+
+###Comment   
+
+![Comment](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/13%20-%20Android%20-%20Comment.png)
