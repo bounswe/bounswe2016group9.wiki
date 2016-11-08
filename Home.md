@@ -27,6 +27,8 @@ We are the team of CMPE Junior students who come together to develop a project f
 
 ## Meetings (352)
 
++    [CMPE 352 Meeting Notes]
+
 +    [Week 1 Meeting - 02/16/16 Tuesday ETA/B] (Meeting 1) 
 +    [Week 2 Meeting - 02/22/16 Tuesday BM-Cati] (Meeting 2) 
 +    [Week 4 Meeting - 03/04/16 Friday BM-Cati] (Meeting 3)
