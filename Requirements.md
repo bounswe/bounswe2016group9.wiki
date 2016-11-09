@@ -12,13 +12,14 @@
 **Relation:** A connection between two topics.  
 **Profile Page:** Section that includes a user's personal information, profile picture and his\her activity in the system.   	
 **Emotion:** Expressing thoughts to a post in a given set of feelings.	    
-**Grappi:** Topics that have contributions most often on website or application at a particular time.	    
-**Creating Topic:** Adding a new topic to system.	    
+**Grappi:** Topics that have contributions most often on website or application at recent times.	    
+**Create Topic:** Adding a new topic to the system.	 
+**Add Relation:** Connecting two topics.   
 **Contribution :** Everything that users produce and add to application such as topic, post or comment.	    
-**Notification :** Information alerts for new posts that added to topics that are in favorites by user or new comments that are entered to a post that is posted by user.	    
-**Summary :** A post that generally explains the topic and take some parts of others posts and summarize them.	    
+**Notification :** Alerts for actions of followed users and favourited topics. 
+**Summary :** A post that generally explains the topic and take some parts of others posts and summarise them.	    
 **Following:** The user that you want to follow his/her activities.	    
-**Favorite:** The post that user likes.	    
+**Favourite:** The topics that user likes.	    
 **Activity:** Any contribution of a user or rating, adding relation, following a user.	    
 **Tag:**.  
 **Semantic Tag :**
