@@ -38,8 +38,10 @@
 					
 ###  1.2 Rating				
 ```					
-  1.2.1. Members shall be able to rate any posts and comments.					
-    1.2.1.1. Members and guests shall be able to see rating of any post.		
+  1.2.1. Members shall be able to rate posts.					
+    1.2.1.1. Members and guests shall be able to see rating of any post.	
+  1.2.2. Members shall be able to rate comments 	
+    1.2.2.1. Members and guests shall be able to see rating of any comment.	
   1.2.2. Members shall be able to rate relationships.					
   1.2.3. Members shall be able to select one of emotion in a given list in order to express his/her feelings.			
 ```					
