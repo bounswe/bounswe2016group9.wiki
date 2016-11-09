@@ -5,22 +5,22 @@
 **Guest User:**  A user that is not registered to the system.	   
 **Sign In:** Entering the system as a member with a correct username or e-mail address and a password.	
 **Sign Up:** Registering the system as a member by providing an unregistered e-mail address and a proper password with 6-127 characters.	    
-**Topic:** A subject that you talk or write about. Topics and their relations are shown in graph.        
-**Post:** Writings about a specific topic. Posts can include media.                 
-**Comment:** Adding an opinion  related to a specific post.        	
-**Rate:** Judging the quality of topics, posts, comments and relations between topics / posts.	
+**Topic:** A subject that you talk or write about.       
+**Post:** Writings about a specific topic.              
+**Comment:** An opinion related to a specific post.        	
+**Rate:** Judging the quality of topics, posts, comments and relations between topics.	
 **Relation:** A connection between two topics.  
-**Profile Page:** Section that includes a user's personal information, profile picture and his\her activity in system.   	
-**Emotion:** An option for expressing thoughts to a post in a given set of feelings.	    
-**Trending:** Topics that have contributions most often on website or application at a particular time.	    
+**Profile Page:** Section that includes a user's personal information, profile picture and his\her activity in the system.   	
+**Emotion:** Expressing thoughts to a post in a given set of feelings.	    
+**Grappi:** Topics that have contributions most often on website or application at a particular time.	    
 **Creating Topic:** Adding a new topic to system.	    
 **Contribution :** Everything that users produce and add to application such as topic, post or comment.	    
 **Notification :** Information alerts for new posts that added to topics that are in favorites by user or new comments that are entered to a post that is posted by user.	    
 **Summary :** A post that generally explains the topic and take some parts of others posts and summarize them.	    
 **Following:** The user that you want to follow his/her activities.	    
-**Favorite:** The post that you like.	    
+**Favorite:** The post that user likes.	    
 **Activity:** Any contribution of a user or rating, adding relation, following a user.	    
-**Tag:**.	    
+**Tag:**.  
 **Semantic Tag :**
   	
 
