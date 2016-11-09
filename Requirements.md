@@ -51,7 +51,8 @@
      1.3.1.1.  The system shall let member create topic with unique title.				
      1.3.1.2. The system shall let create topic with an existing title if member adds semantic tag.
    1.3.2. The system shall let member relate a topic to earlier topics with relationship.	
-   1.3.3. The system shall let member add tags to her/his topics.			
+   1.3.3. The system shall let member add tags to her/his topics.
+   1.3.4. The system shall let member add location to topic.			
 ```
 ###  1.4 Posts
 ```					
