@@ -16,13 +16,13 @@
 **Create Topic:** Adding a new topic to the system.	 
 **Add Relation:** Connecting two topics.   
 **Contribution :** Everything that users produce and add to application such as topic, post or comment.	    
-**Notification :** Alerts for actions of followed users and favourited topics. 
+**Notification :** Alerts for actions of followed users and favourited topics.  
 **Summary :** A post that generally explains the topic and take some parts of others posts and summarise them.	    
 **Following:** The user that you want to follow his/her activities.	    
 **Favourite:** The topics that user likes.	    
 **Activity:** Any contribution of a user or rating, adding relation, following a user.	    
-**Tag:**.  
-**Semantic Tag :**
+**Tag:** A label that specifies the topic or post.  
+**Semantic Tag :** Distinguishing tag that specifies topic or post.
   	
 
 
@@ -42,15 +42,15 @@
     1.2.1.1. Members and guests shall be able to see rating of any post.	
   1.2.2. Members shall be able to rate comments 	
     1.2.2.1. Members and guests shall be able to see rating of any comment.	
-  1.2.2. Members shall be able to rate relationships.					
-  1.2.3. Members shall be able to select one of emotion in a given list in order to express his/her feelings.			
+  1.2.3. Members shall be able to rate relationships.					
 ```					
 					
 ###  1.3 Topics
 ```					
-   1.3.1. The system shall let member create a topic.					
-     1.3.1.1. The system shall let member approve the topic before they are posted. 	
-     1.3.1.2. The system shall not allow a creation of a topic with same title.			
+   1.3.1. The system shall let member create a topic.	
+     1.3.1.1  The system shall let user create topic with unique title.				
+     1.3.1.1. The system shall let create topic with an existing title if member adds semantic tag.
+     1.3.1.2. The system shall 
    1.3.2. The system shall let registered user relate a topic to earlier topics with relationship.	
    1.3.3. The system shall let registered user add tags to her/his topics.			
 ```
@@ -60,7 +60,7 @@
      1.4.1.1. A registered user shall be able to add a media to the post.			
      1.4.4.2. A registered user shall be able to add tags to his/her post.
    1.4.2. The system shall let registered user add tags to posts.
-   1.4.3. The system shall let registered user add posts to his/her favorites.
+   1.4.3. The system shall let registered user add posts to his/her favourites.
    1.4.4. The system shall let registered user close his/her post.
 ```
 
