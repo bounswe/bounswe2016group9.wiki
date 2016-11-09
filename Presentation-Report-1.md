@@ -8,9 +8,9 @@
 
 ### What we represent
 * What is InfoGrappo?
-* How we do?
-* Why people should use?
-* Mockups
+* What will we use to make InfoGrappo project?
+* Why should people use InfoGrappo?
+* Scenarios with mockups
 
 ### Feedback
 * We should emphasize the main ideas of the project.
