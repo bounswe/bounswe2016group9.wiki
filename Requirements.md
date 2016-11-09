@@ -10,7 +10,7 @@
 **Comment:** An opinion related to a specific post.        	
 **Rate:** Judging the quality of topics, posts, comments and relations between topics.	
 **Relation:** A connection between two topics.  
-**Profile Page:** Section that includes a user's personal information, profile picture and his\her activity in the system.   	
+**Profile Page:** Section that includes personal information, profile picture and activities of the member in the system.   	
 **Emotion:** Expressing thoughts to a post in a given set of feelings.	    
 **Grappi:** Topics that have contributions most often on website or application at recent times.	    
 **Create Topic:** Adding a new topic to the system.	 
@@ -22,7 +22,7 @@
 **Favourite:** The topics that user likes.	    
 **Activity:** Any contribution of a user or rating, adding relation, following a user.	    
 **Tag:** A label that specifies the topic or post.  
-**Semantic Tag :** Distinguishing tag that specifies topic or post.
+**Semantic Tag :** Distinguishing tag that specifies the topics with the same title.
   	
 
 
@@ -57,10 +57,8 @@
 ```					
    1.4.1. The system shall let member create a post under a topic.				
      1.4.1.1. A registered user shall be able to add a media to the post.			
-     1.4.4.2. A registered user shall be able to add tags to his/her post.
    1.4.2. The system shall let registered user add tags to posts.
    1.4.3. The system shall let registered user add posts to his/her favourites.
-   1.4.4. The system shall let registered user close his/her post.
 ```
 
 ###  1.5 Comment 
