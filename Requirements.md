@@ -82,9 +82,9 @@
 ###  1.6 Comment 
 ```	
    1.6.1 The system shall let members add their comments to any posts.			
-     1.5.6.1 The system shall show comments according to written time.			
-     1.5.6.2 The system shall not allow members comment to closed post.	     
-     1.5.6.3 The system shall let members to order comments by ratings.		
+   1.6.2 The system shall show comments according to written time.			
+   1.6.3 The system shall not allow members comment to closed post.	     
+   1.6.4 The system shall let members to order comments by ratings.		
 ```
 					
 ###  1.7 Rating				
