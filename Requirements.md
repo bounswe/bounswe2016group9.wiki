@@ -34,41 +34,40 @@
   1.1.2 The system shall let member sign in providing her\his correct e-mail and password.				
   1.1.3 The system shall let member have an option to reset password in case of that s/he forgets her/his password.
 ```
-    				
-					
-###  1.2 Rating				
+    									
+###  1.2 Topics
 ```					
-  1.2.1. Members shall be able to rate posts.					
-    1.2.1.1. Members and guests shall be able to see rating of any post.	
-  1.2.2. Members shall be able to rate comments 	
-    1.2.2.1. Members and guests shall be able to see rating of any comment.	
-  1.2.3. Members shall be able to rate relationships.					
-```					
-					
-###  1.3 Topics
-```					
-   1.3.1. The system shall let member create a topic.	
-     1.3.1.1.  The system shall let member create topic with unique title.				
-     1.3.1.2. The system shall let create topic with an existing title if member adds semantic tag.
-   1.3.2. The system shall let member relate a topic to earlier topics with relationship.	
-   1.3.3. The system shall let member add tags to her/his topics.
-   1.3.4. The system shall let member add location to topic.			
+   1.2.1. The system shall let member create a topic.	
+     1.2.1.1. The system shall let member create a topic with unique title.				
+     1.2.1.2. The system shall let member create a topic with an existing title if member adds semantic tag.
+   1.2.2. The system shall let member relate the topics.	
+   1.2.3. The system shall let member add tags to the topics.
+   1.2.4. The system shall let member add a location to the topics.			
 ```
-###  1.4 Posts
+###  1.3 Posts
 ```					
-   1.4.1. The system shall let member create a post under a topic.				
-     1.4.1.1. A registered user shall be able to add a media to the post.			
-   1.4.2. The system shall let registered user add tags to posts.
-   1.4.3. The system shall let registered user add posts to his/her favourites.
+   1.3.1. The system shall let member create a post under a topic.				
+     1.3.1.1. A registered user shall be able to add a media to the post.			
+   1.3.2. The system shall let registered user add tags to posts.
+   1.3.3. The system shall let registered user add posts to his/her favourites.
 ```
 
-###  1.5 Comment 
+###  1.4 Comment 
 ```	
-   1.5.1. The system shall let members add their comments to any posts.			
-     1.5.1.1. The system shall show comments according to written time.				
-     1.5.1.2. The system shall not allow registered user comment to closed post.			
-   1.5.2. A member shall be able to vote for a comment.
+   1.4.1. The system shall let members add their comments to any posts.			
+     1.4.1.1. The system shall show comments according to written time.				
+     1.4.1.2. The system shall not allow registered user comment to closed post.			
+   1.4.2. A member shall be able to vote for a comment.
 ```
+					
+###  1.5 Rating				
+```					
+  1.5.1. Members shall be able to rate posts.					
+    1.5.1.1. Members and guests shall be able to see rating of any post.	
+  1.5.2. Members shall be able to rate comments 	
+    1.5.2.1. Members and guests shall be able to see rating of any comment.	
+  1.5.3. Members shall be able to rate relationships.					
+```					
 
 ###  1.6 Search Topics And Users
 ```
@@ -77,7 +76,7 @@
      1.6.1.2. Searching algorithm should be able to process according to the users.					
      1.6.1.3. Searching algorithm should be able to process according to the content of the topics.					
      1.6.1.4. Searching algorithm should be accessible for both guests and users.					
-     1.6.1.5. Searching algorithm should show the results according to similarity such as if bmw is searced, mercedes should be shown above dogs. 
+     1.6.1.5. Searching algorithm should show the results according to similarity. 
      1.6.1.6. Searching algorithm should be able to sort result according to date, rate or popularity.
    1.6.2. The system shall suggest related topics according to the query if searched words are not found.					
    1.6.3. The system shall record the searches that have done by users.					
