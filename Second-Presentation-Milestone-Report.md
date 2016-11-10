@@ -19,6 +19,9 @@
 * [Mert Even](Mert Even)
  
 ### Objectives of Milestone
+* Create test plan
+* Create project plan
+
 
 ### Major work associated with milestone
 
