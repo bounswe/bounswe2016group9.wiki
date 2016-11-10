@@ -21,9 +21,17 @@
 ### Objectives of Milestone
 * Create test plan
 * Create project plan
+* Integrate the back-end, front-end and android environments
+* Design the project
+* Develop main functions of the project
+* Code unit test
+* Code documentation
+* Make project executable at Amazon servers
+* Publish project as web application
 
 
 ### Major work associated with milestone
+* Develop the project and 
 
 ### Deliverables of the milestone
 
