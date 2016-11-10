@@ -14,7 +14,7 @@
 
 ### Feedback
 * We should emphasize the main ideas of the project.
-* We should clearify searching by semantic tag.
+* We should clarify searching by semantic tag.
 
 ### What we will do
 * We will do project plan
