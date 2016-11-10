@@ -26,7 +26,9 @@
 **Semantic Tag :** Distinguishing tag that specifies the topics with the same title.  
 **Close Post :** When the creator of post close the post, nomore users are eligible to comment about post.   
 **Location :** It's an optional property of topic, the creator can directly state location to let other users who are around the given location to see topics that may concern them.  
-**Tracking :** Following the user actions in our system. 
+**Tracking :** Following the user actions in our system.    
+**Trending Topic :** Topics that have contributions most often on website or application at a particular time    
+
   	
 
 
