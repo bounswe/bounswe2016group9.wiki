@@ -10,7 +10,7 @@
 * What is InfoGrappo?
 * What will we use to make InfoGrappo project?
 * Why should people use InfoGrappo?
-* Scenarios with mockups
+* Scenario with mockups
 
 ### Feedback
 * We should emphasize the main ideas of the project.
