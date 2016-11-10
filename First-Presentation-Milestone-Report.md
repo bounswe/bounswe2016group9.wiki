@@ -55,7 +55,9 @@
 
 ### Brief description of next milestone
 
-* Name: Second Presentation Milestone
+* Name: [Second Presentation Milestone](https://github.com/bounswe/bounswe2016group9/wiki/Second-Presentation-Milestone-Report)
 * Date: 17 November 2016   
 * Objectives :   
- - Second Presentation Milestone Objectives  
+ - Updating project plan
+ - Reviewing test cases 
+ - Making InfoGrappo as a working project with minimal requirements
