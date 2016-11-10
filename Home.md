@@ -6,8 +6,8 @@
 
 ##Milestone Reports
 
-+ [Customer Milestone 1 Report] (CustomerMS1)
-+ [Customer Milestone 2 Report] (CustomerMS2)
++ [First Presentation Milestone Report] (First-Presentation-Milestone-Report)
++ [Second Presentation Milestone Report] (Second-Presentation-Milestone-Report)
 
 
 ##Project
