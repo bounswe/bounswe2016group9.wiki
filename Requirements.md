@@ -60,12 +60,12 @@
 ```
    1.2.1 The system shall be able to add a relation among topics.
       1.2.1.1 Relations can be unidirectional or bi-directional.	
-      1.2.1.2 There can be many relations between two topic.
+      1.2.1.2 There can be many relations between two topics.
    1.2.3 Members shall be able to rate relationships.
 ```
 ###  1.3 Visualization					
 ```
-     1.3.1 The system shall show trending topics on grappi   
+     1.3.1 The system shall show trending topics on grappi.   
      1.3.2 The system shall show related topics of topics that is focused. 
      1.3.3 The system shall show relations with directions.   
      1.3.4 The system shows the relation with high rating when there are many relations.	
@@ -75,7 +75,7 @@
 ```					
    1.4.1 The system shall let member create a post under a topic.				
    1.4.2 A member shall be able to add a media to the post.			
-   1.4.3 The system shall let registered user add posts to his/her favourites.    
+   1.4.3 The system shall let member add posts to his/her favourites.    
    1.4.4 The system shall let member to view posts according to rated,recent or trending criteria
 ```
 
@@ -83,7 +83,7 @@
 ```	
    1.5.1 The system shall let members add their comments to any posts.			
      1.5.1.1 The system shall show comments according to written time.			
-     1.5.1.2 The system shall not allow registered user comment to closed post.	     
+     1.5.1.2 The system shall not allow members comment to closed post.	     
      1.5.1.3 The system shall let members to order comments by ratings.		
 ```
 					
