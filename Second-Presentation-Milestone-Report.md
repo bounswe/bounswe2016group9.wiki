@@ -31,7 +31,7 @@
 
 
 ### Major work associated with milestone
-* Develop the project and 
+* Develop the project to run on Amazon server
 
 ### Deliverables of the milestone
 
