@@ -10,6 +10,11 @@
 +    [Uğur Taş] (Uğur Taş)
 +    [Mert Even] (Mert Even)
 
+##Milestone Reports
+
++ [First Presentation Milestone Report] (First-Presentation-Milestone-Report)
++ [Second Presentation Milestone Report] (Second-Presentation-Milestone-Report)
+
 ##Project
 
 +    [Project Description] (Project Description)
@@ -27,17 +32,14 @@
 +    [Mockups] (Mockups)
 +    [Test Plan] (TestPlan)
 
+##Presentations
++ [First Presentation] (https://github.com/bounswe/bounswe2016group9/wiki/First-Presentation)
 
 ##Meetings (451)
 
 +    [Week 1 Meeting - 09/26/16 ] (Meeting1 451) 
 +    [Customer Meeting 1 - 09/29/16 ] (Customer Meeting 1 451)
 +    [Week 2 Meeting - 10/04/16] (Meeting 2 451)
-
-##MileStones
-
-+    [Customer Milestone 1 Report] (CustomerMS1)
-+    [Customer Milestone 2 Report] (CustomerMS2)
 
 ##Tutorials
 
