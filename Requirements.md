@@ -74,7 +74,7 @@
    1.4.1 The system shall let member create a post under a topic.				
    1.4.2 A member shall be able to add a media to the post.			
    1.4.3 The system shall let registered user add posts to his/her favourites.    
-   1.4.4 The system shall let member to view posts according to rated,recent or trending criterias.
+   1.4.4 The system shall let member to view posts according to rated,recent or trending criteria
 ```
 
 ###  1.5 Comment 
@@ -99,10 +99,12 @@
    1.7.1 The system shall provide a searching algorithm.	
      1.7.1.1 Searching algorithm shall be accessible for both guests and users.					
      1.7.1.2 Searching algorithm shall be able to process around topics and post of topics.	
-     1.7.1.3 Searching algorithm shall return results with priority to topics and later tags of posts and later contents of posts.			
+     1.7.1.3 Searching algorithm shall return results with priority to topics and later tags   
+             of posts and later contents of posts.			
      1.7.1.4 Searching algorithm should show the results according to similarity. 
      1.7.1.5 Searching algorithm should be able to sort result according to date, rate or popularity.
-   1.7.2 The system shall suggest semantically related topics according to the query if searched words are not found.					
+   1.7.2 The system shall suggest semantically related topics according to the query if searched       
+         words are not found.					
    1.7.3 The system shall store the searches that have done by users.					
    1.7.4 The system shall show the search results with filters.					
      1.7.4.1 The system shall provide filtering according to update date of topics. 					
@@ -121,14 +123,17 @@
 ```	
 						
 
-###  1.9 Semantic Tag Content		
+###  1.9 Semantic Tag		
 ```  		
-   1.9.1 The system shall provide semantic tags to topics. For example; when the topic "java" is added, since it's an instance of programming languages, this semantic tag will also be added to "java" topic.    
+   1.9.1 The system shall provide semantic tags to topics. For example; when the topic "java" is added,   
+         since it's an instance of programming languages, this semantic tag will also be added to "java" topic.    
      1.9.1.1 The system shall use an API to add semantic tags to topics.
-   1.9.2 The system shall relate the contents that have common semantic tags in the database.For example, both "java" and "python" is an instance of programming languages so that there is an absolute relation and when a search is occurred, both python and java will appear when someone looks for programming languages.
+   1.9.2 The system shall relate the contents that have common semantic tags in the database.For example,   
+         both "java" and "python" is an instance of programming languages so that there is an absolute relation   
+         and when a search is occurred, both python and java will appear when someone looks for programming languages.
 ```	
 
-### 1.10 Tag Content
+### 1.10 Tag
 ```
    1.10.1 The system shall let users add tags to posts.
      1.10.1.1 The system shall let owner of a post tag the post.
@@ -155,7 +160,8 @@
 ###2.2. Availability
 ```	
    2.2.1 The system shall be implemented as both web and Android application.
-   2.2.2 The system shall be supported by latest versions of Mozilla Firefox, Google Chrome, Internet Explorer and Safari and it will be responsive. 
+   2.2.2 The system shall be supported by latest versions of Mozilla Firefox, Google Chrome, Internet Explorer    
+         and Safari and it will be responsive. 
 ```	
 
 ###2.3. Languages
@@ -167,6 +173,7 @@
 ###2.4. Usability
 ```	
    2.4.1 The system shall provide a well-structured user manual for newcomers.
-   2.4.2 The system shall have an interface in which the system elements within the system including human elements interact with each other easily according to **IEEE 9.4.7** 			
+   2.4.2 The system shall have an interface in which the system elements within the system including human     
+         elements interact with each other easily according to **IEEE 9.4.7** 			
 ```					
 		
