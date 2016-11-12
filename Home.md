@@ -1,5 +1,6 @@
 #Welcome to the Homepage of Group9 
 
+<img src="https://raw.githubusercontent.com/bounswe/bounswe2016group9/master/logo/GeneralLogo.png" height="400" width="440">
 
 ##Presentations
 + [First Presentation] (https://github.com/bounswe/bounswe2016group9/wiki/First-Presentation)
