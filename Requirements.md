@@ -21,7 +21,7 @@
 **Summary :** A post that generally explains the topic and take some parts of others posts and summarise them.	    
 **Following:** The user that you want to follow his/her activities.	    
 **Favourite:** The topics that user likes.	    
-**Activity:** Any contribution of a user or rating, adding relation, following a user.	    
+**Activity:** Any contribution of a user such as rating, adding relation, following a user etc.	    
 **Tag:** A label that specifies the topic or post.  
 **Semantic Tag :** Distinguishing tag that specifies the topics with the same title.  
 **Close Post :** When the creator of post close the post, nomore users are eligible to comment about post.   
