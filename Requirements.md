@@ -6,7 +6,7 @@
 **Sign In:** Entering the system as a member with a correct username or e-mail address and a password.	
 **Sign Up:** Registering the system as a member by providing an unregistered e-mail address and a proper password with 6-127 characters.	    
 **Topic:** A subject that you talk or write about.       
-**Post:** Writings about a specific topic.
+**Post:** Writings about a specific topic.                  
 **Content:** The text or media which is involved in writings(Post)              
 **Comment:** An opinion related to a specific post.        	
 **Rate:** Judging the quality of topics, posts, comments and relations between topics.	
