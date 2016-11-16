@@ -61,7 +61,11 @@
 All technologies we have decided to use were adequate to raise the system. 
 
 #### Execution of Plan
+We were behind the plan at first. Yet, we reviewed our requirements and mockups to come up with a good scenerio on time which we did. According to the feedbacks given after the presentation and necessary changes we adopted the plan accordingly and needed to accelerate a little bit to stay on track. We are planning to keep it up and be ready for the second presentation with a working project with basic functionalities.
 
+#### Team Process Management
+After implementing Zenhub we started to track everyone's duty easily. We have been using the issue system to assign some tasks and check if they are done. So far we managed our time and other resources to complete our tasks while continuously keeping in touch and communicating in case we miss something. 
+ 
 #### Alignment With Customer
 By means of customer meetings, we specified ambiguous points and confirmed on project requirements.
 
