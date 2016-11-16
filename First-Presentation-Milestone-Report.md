@@ -56,7 +56,6 @@
 * Angularjs
 * HTML5, CSS
 * Bootstrap
-* Android Studio
 
 All technologies we have decided to use were adequate to raise the system. 
 
@@ -70,6 +69,10 @@ After implementing Zenhub we started to track everyone's duty easily. We have be
 By means of customer meetings, we specified ambiguous points and confirmed on project requirements.
 
 ### Actions Planned Based on Our Assessments
+-Finalyzing the requirements, mockups and plan according to the feedbacks.
+-Setting up the tools and technologies for every teammember.
+-Starting implementing asap in accordence with the plan.
+-Getting the system ready to work with core functionalities until the second presentation.
 
 ### Brief description of next milestone
 
