@@ -44,8 +44,19 @@
 ### Assessment of Milestone
 
 #### How well the objectives were met
+* Front-end, back-end and android environments are created
+* Reviewed requirements
+* Updated mockups according to requirements update
 
 #### Tools and Technologies
+* Java
+* Java Spring Framework
+* Maven
+* Tomcat
+* Angularjs
+* HTML5, CSS
+* Bootstrap
+* Android Studio
 
 #### Execution of Plan
 
