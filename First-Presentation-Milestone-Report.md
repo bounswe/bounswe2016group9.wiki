@@ -58,9 +58,12 @@
 * Bootstrap
 * Android Studio
 
+All technologies we have decided to use were adequate to raise the system. 
+
 #### Execution of Plan
 
 #### Alignment With Customer
+By means of customer meetings, we specified ambiguous points and confirmed on project requirements.
 
 ### Actions Planned Based on Our Assessments
 
