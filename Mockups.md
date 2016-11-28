@@ -87,7 +87,7 @@ _The user clicks on "Add comment" button under the post on the topics header pag
 
 ###Action Button
 
-![Action Button](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/a4%20-%20Android-%20ActionButton%20-%20Opened.png)
+![Action Button](https://github.com/bounswe/bounswe2016group9/blob/master/mockups/android/a4%20-%20Android%20-Action%20Button%20Opened.png)
 
 ###Profile   
 
