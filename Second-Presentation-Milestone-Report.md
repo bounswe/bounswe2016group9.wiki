@@ -53,6 +53,9 @@ We are more or less on the same page with our plan. We are a little bit behind r
 We didn't really get any feedback yet. However, during the presentation they seemed to be satisfied in general.  
 
 ### Actions Planned Based on Our Assessments
+* Android team will speed up and make Android ready for demonstration during the next presentation.
+* We will keep up the good work and finalize all the main functionalities
+* Visual issues will be discussed and actions will be taken accordingly.
 
 ### Brief description of next milestone
 
