@@ -44,6 +44,7 @@
 ### Deliverables of the milestone
 * You can see our source code [here](https://github.com/bounswe/bounswe2016group9)
 * You can see our video [here] (https://www.youtube.com/watch?v=H9VY0oGJ04o&t=27s)
+* [ User Manual For REST API ] (https://docs.google.com/document/d/160Z3E4xbA2ldueN2L4koVshHyXlMNtJMWHKGmYWlDbg/edit?usp=sharing)   
 * Project up and running on Amazon with main functionalities
 
 ### Assessment of Milestone
