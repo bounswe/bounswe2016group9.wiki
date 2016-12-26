@@ -14,6 +14,7 @@
 
 + [First Presentation Milestone Report] (First-Presentation-Milestone-Report)
 + [Second Presentation Milestone Report] (Second-Presentation-Milestone-Report)
++ [Final Presentation Milestone Report] (Final-Presentation-Milestone-Report)
 
 ##Project
 
@@ -32,9 +33,6 @@
 +    [Mockups] (Mockups)
 +    [Test Plan] (TestPlan)
 
-##Presentations
-+ [First Presentation] (https://github.com/bounswe/bounswe2016group9/wiki/First-Presentation)
-
 ##Meetings (451)
 
 +    [Week 1 Meeting - 09/26/16 Monday Ağaç Ev] (Meeting1 451) 
@@ -50,7 +48,7 @@
 +    [Issue System] (https://guides.github.com/features/issues)
 +    [How to Write User Stories] (UserStoryWriting)
 +    [Requirements: What & How ?] (HowToRequirements)
-+    [Tutorial for Programming Enviroment] (Setup Tutorial)
++    [Tutorial for Programming Environment] (Setup Tutorial)
 
 
 
