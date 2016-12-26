@@ -31,6 +31,9 @@
 * Update project plan according to development progress
 * Complete web application
 * Complete mobile application
+* Prepare a video about InfoGrappo
+* Create dummy data via InfoGrappo applications to show in demo
+* Present the project through a user scenario
 
 ### Major work associated with milestone
 * Complete web application of the project
@@ -40,6 +43,7 @@
 
 ### Deliverables of the milestone
 * You can see our source code [here](https://github.com/bounswe/bounswe2016group9)
+* [Project Video] (https://www.youtube.com/watch?v=H9VY0oGJ04o&t=27s)
 * Project up and running on Amazon with main functionalities
 
 ### Assessment of Milestone
