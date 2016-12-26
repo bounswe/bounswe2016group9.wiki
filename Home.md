@@ -4,9 +4,6 @@
 ##USER MANUAL    
 + [ User Manual For REST API ] (https://docs.google.com/document/d/160Z3E4xbA2ldueN2L4koVshHyXlMNtJMWHKGmYWlDbg/edit?usp=sharing)   
 
-##Presentations
-+ [First Presentation] (https://github.com/bounswe/bounswe2016group9/wiki/First-Presentation)
-
 ##Milestone Reports
 
 + [First Presentation Milestone Report] (First-Presentation-Milestone-Report)
