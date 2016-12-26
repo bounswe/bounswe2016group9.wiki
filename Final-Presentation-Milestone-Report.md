@@ -43,20 +43,21 @@
 
 ### Deliverables of the milestone
 * You can see our source code [here](https://github.com/bounswe/bounswe2016group9)
-* [Project Video] (https://www.youtube.com/watch?v=H9VY0oGJ04o&t=27s)
+* You can see our video [here] (https://www.youtube.com/watch?v=H9VY0oGJ04o&t=27s)
 * Project up and running on Amazon with main functionalities
 
 ### Assessment of Milestone
 
 #### How well the objectives were met
-We created a strong database which satisfies all data needs. Back-end part is developed in MVC structure properly. All HTML pages with css file are created according to mockups. All main functionalities are completed on web application project. On the other hand, we had restricted time to complete additional functions like user following. Unit tests are written using JUnit test framework and all test cases are completed. 
+We created a strong database which satisfies all data needs. Back-end part is developed in MVC structure properly. All HTML pages with CSS file are created according to mockups. All main functionalities are completed on web application project. On the other hand, we had restricted time to complete additional functions like user following. Unit tests are written using JUnit test framework and all test cases are completed. 
 Semantic tags are added and reached via autocomplete options.
 We developed an Android project. It does not support all requirements we aimed to develop.
+We prepared a video to explain InfoGrappo project.
 
 #### Tools and Technologies
 * Java
 * Java Spring Framework
-* JUnit
+* JUnit Test Framework
 * MySQL
 * Maven
 * Tomcat
