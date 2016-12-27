@@ -1,6 +1,14 @@
 #Welcome to the Homepage of Group9 
 
 <img src="https://raw.githubusercontent.com/bounswe/bounswe2016group9/master/logo/GeneralLogo.png" height="400" width="440">
+
++ [ Visit our web page ] (http://52.67.44.90:8080/index.html)    
+   
+Username : mehmet     
+
+Password : 123456789    
+    
+
 ##USER MANUAL    
 + [ User Manual For REST API ] (https://docs.google.com/document/d/160Z3E4xbA2ldueN2L4koVshHyXlMNtJMWHKGmYWlDbg/edit?usp=sharing)   
 
